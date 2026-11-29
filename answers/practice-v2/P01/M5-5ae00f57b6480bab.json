@@ -1,0 +1,39 @@
+{
+ "fingerprint": "5ae00f57b6480bab",
+ "attempts": 2,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked Mireille through the cost audit",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.5",
+    "status": "promised",
+    "line": 6,
+    "quote": "roster w/ work emails: Tobiah back tmrw, will send"
+   },
+   {
+    "request": "F2.3",
+    "status": "promised",
+    "line": 6,
+    "quote": "roster w/ work emails: Tobiah back tmrw, will send"
+   },
+   {
+    "request": "F3.3",
+    "status": "promised",
+    "line": 6,
+    "quote": "roster w/ work emails: Tobiah back tmrw, will send"
+   }
+  ]
+ }
+}

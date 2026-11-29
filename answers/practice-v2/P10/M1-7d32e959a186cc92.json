@@ -1,0 +1,44 @@
+{
+ "fingerprint": "7d32e959a186cc92",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "4",
+    "line": 6,
+    "quote": "4 W-2 employees",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Leocadia Tregarthen",
+    "line": 8,
+    "quote": "Leocadia Tregarthen",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 8,
+    "quote": "title CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Anselm Haverkamp",
+    "line": 10,
+    "quote": "Anselm Haverkamp (cc'd) runs payroll",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

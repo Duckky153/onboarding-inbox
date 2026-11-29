@@ -1,0 +1,339 @@
+{
+ "fingerprint": "0463590ac313a338",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 50,
+    "quote": "New hires wait until the 1st of the month after 30 days, I think?",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 38,
+    "quote": "Richmond, VA",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 43,
+    "quote": "Durham, NC",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 4,
+    "name": "Jolyon Kilbride",
+    "type": "w2",
+    "email": "jolyon@tidewick.example"
+   },
+   {
+    "line": 5,
+    "name": "Henrike Ashcombe",
+    "type": "w2",
+    "email": "henrike@tidewick.example"
+   },
+   {
+    "line": 6,
+    "name": "Wrenna Quaife",
+    "type": "w2",
+    "email": "wrenna@tidewick.example"
+   },
+   {
+    "line": 7,
+    "name": "Aurelio Garside",
+    "type": "w2",
+    "email": "aurelio@tidewick.example"
+   },
+   {
+    "line": 8,
+    "name": "Cosima Netherwood",
+    "type": "w2",
+    "email": "cosima@tidewick.example"
+   },
+   {
+    "line": 9,
+    "name": "Emrys Balogun",
+    "type": "w2",
+    "email": "emrys@tidewick.example"
+   },
+   {
+    "line": 10,
+    "name": "Fenella Iyengar",
+    "type": "w2",
+    "email": "fenella@tidewick.example"
+   },
+   {
+    "line": 11,
+    "name": "Hesper Arakawa",
+    "type": "w2",
+    "email": "hesper@tidewick.example"
+   },
+   {
+    "line": 12,
+    "name": "Isolde Cisneros",
+    "type": "w2",
+    "email": "isolde@tidewick.example"
+   },
+   {
+    "line": 13,
+    "name": "Jory Penhallow",
+    "type": "w2",
+    "email": "jory@tidewick.example"
+   },
+   {
+    "line": 14,
+    "name": "Kerensa Udeh",
+    "type": "w2",
+    "email": "kerensa@tidewick.example"
+   },
+   {
+    "line": 15,
+    "name": "Leocadia Furukawa",
+    "type": "w2",
+    "email": "leocadia.f@tidewick.example"
+   },
+   {
+    "line": 16,
+    "name": "Mabyn Deshpande",
+    "type": "w2",
+    "email": "mabyn@tidewick.example"
+   },
+   {
+    "line": 17,
+    "name": "Nerys Jaramillo",
+    "type": "w2",
+    "email": "nerys@tidewick.example"
+   },
+   {
+    "line": 18,
+    "name": "Orrin Sedgwick",
+    "type": "w2",
+    "email": "orrin@tidewick.example"
+   },
+   {
+    "line": 19,
+    "name": "Pelham Chukwu",
+    "type": "w2",
+    "email": "pelham@tidewick.example"
+   },
+   {
+    "line": 20,
+    "name": "Quilla Truong",
+    "type": "w2",
+    "email": "quilla@tidewick.example"
+   },
+   {
+    "line": 21,
+    "name": "Sabela Kulkarni",
+    "type": "w2",
+    "email": "sabela@tidewick.example"
+   },
+   {
+    "line": 22,
+    "name": "Thibault Yelverton",
+    "type": "w2",
+    "email": "thibault@tidewick.example"
+   },
+   {
+    "line": 23,
+    "name": "Vashti Ogawa",
+    "type": "w2",
+    "email": "vashti@tidewick.example"
+   },
+   {
+    "line": 24,
+    "name": "Wystan Lozano",
+    "type": "w2",
+    "email": "wystan@tidewick.example"
+   },
+   {
+    "line": 25,
+    "name": "Xanthe Mossop",
+    "type": "w2",
+    "email": "xanthe@tidewick.example"
+   },
+   {
+    "line": 26,
+    "name": "Yannick Danjuma",
+    "type": "w2",
+    "email": "yannick@tidewick.example"
+   },
+   {
+    "line": 27,
+    "name": "Zuleika Hamasaki",
+    "type": "w2",
+    "email": "zuleika@tidewick.example"
+   },
+   {
+    "line": 28,
+    "name": "Anouk Echeverria",
+    "type": "w2",
+    "email": "anouk@tidewick.example"
+   },
+   {
+    "line": 29,
+    "name": "Bronagh Kalu",
+    "type": "w2",
+    "email": "bronagh@tidewick.example"
+   },
+   {
+    "line": 30,
+    "name": "Calla Wagle",
+    "type": "w2",
+    "email": "calla@tidewick.example"
+   },
+   {
+    "line": 31,
+    "name": "Eudora Pacheco",
+    "type": "w2",
+    "email": "eudora@tidewick.example"
+   },
+   {
+    "line": 32,
+    "name": "Gwilym Huynh",
+    "type": "w2",
+    "email": "gwilym@tidewick.example"
+   },
+   {
+    "line": 33,
+    "name": "Jessamy Rane",
+    "type": "w2",
+    "email": "jessamy@tidewick.example"
+   },
+   {
+    "line": 34,
+    "name": "Lowri Benavides",
+    "type": "w2",
+    "email": "lowri@tidewick.example"
+   },
+   {
+    "line": 35,
+    "name": "Rafferty Ichikawa",
+    "type": "w2"
+   },
+   {
+    "line": 36,
+    "name": "Seraphina Dinh",
+    "type": "w2",
+    "email": "seraphina@tidewick.example"
+   },
+   {
+    "line": 37,
+    "name": "Ulric Fashola",
+    "type": "w2",
+    "email": "ulric@tidewick.example"
+   },
+   {
+    "line": 38,
+    "name": "Teodora Mbanefo",
+    "state": "VA",
+    "type": "w2",
+    "email": "teodora@tidewick.example"
+   },
+   {
+    "line": 39,
+    "name": "Amadou Stanbridge",
+    "state": "VA",
+    "type": "w2",
+    "email": "amadou@tidewick.example"
+   },
+   {
+    "line": 40,
+    "name": "Gaspard Nishimura",
+    "state": "VA",
+    "type": "w2",
+    "email": "gaspard@tidewick.example"
+   },
+   {
+    "line": 41,
+    "name": "Lindiwe Carrow",
+    "state": "VA",
+    "type": "w2",
+    "email": "lindiwe@tidewick.example"
+   },
+   {
+    "line": 42,
+    "name": "Dagny Quintanilla",
+    "state": "VA",
+    "type": "w2",
+    "email": "dagny@tidewick.example"
+   },
+   {
+    "line": 43,
+    "name": "Ikenna Vosper",
+    "state": "NC",
+    "type": "w2",
+    "email": "ikenna@tidewick.example"
+   },
+   {
+    "line": 44,
+    "name": "Rhiannon Sowande",
+    "state": "NC",
+    "type": "w2",
+    "email": "rhiannon@tidewick.example"
+   },
+   {
+    "line": 45,
+    "name": "Takumi Abernant",
+    "state": "NC",
+    "type": "w2",
+    "email": "takumi@tidewick.example"
+   },
+   {
+    "line": 46,
+    "name": "Ottavio Lathbury",
+    "state": "NC",
+    "type": "w2",
+    "email": "ottavio@tidewick.example"
+   },
+   {
+    "line": 47,
+    "name": "Zinnia Olmedo",
+    "type": "w2",
+    "start_date": "2026-11-16"
+   },
+   {
+    "line": 48,
+    "name": "Haruki Saldana",
+    "type": "contractor",
+    "email": "haruki.saldana@tidewick.example"
+   },
+   {
+    "line": 49,
+    "name": "Folasade Eskdale",
+    "type": "contractor"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "here's the full list, straight out of Rippling, contractors included."
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 51,
+    "quote": "Census: still chasing Pellwright for it, will send the minute it lands."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 50,
+    "quote": "New hires wait until the 1st of the month after 30 days, I think?"
+   }
+  ]
+ }
+}

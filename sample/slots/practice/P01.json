@@ -1,0 +1,58 @@
+{
+ "band": "5 to 10",
+ "client": "P01",
+ "set": "practice",
+ "w2_current": 5,
+ "upcoming_hires": 0,
+ "contractors": 1,
+ "states": [
+  "CA",
+  "UT"
+ ],
+ "payroll_tool": "Gusto",
+ "lines": [
+  "medical",
+  "dental",
+  "vision"
+ ],
+ "day0": "2026-10-06",
+ "renewal_date": "2027-01-01",
+ "messages": [
+  "kickoff",
+  "notice_forward",
+  "reply",
+  "reply",
+  "call_notes",
+  "signed_letter"
+ ],
+ "cases": [
+  {
+   "case": "missing",
+   "fact": "payroll.schedule"
+  },
+  {
+   "case": "missing",
+   "fact": "bor.current_broker"
+  },
+  {
+   "case": "fact_elsewhere"
+  },
+  {
+   "case": "s125_not_sure"
+  }
+ ],
+ "decoys": [
+  "notice_date",
+  "quoted_old",
+  "hypothetical"
+ ],
+ "date_formats": [
+  "2027-03-01",
+  "March 1st",
+  "the 1st"
+ ],
+ "audit_call": "held",
+ "signed_letter": true,
+ "clean": false,
+ "writer": "claude"
+}

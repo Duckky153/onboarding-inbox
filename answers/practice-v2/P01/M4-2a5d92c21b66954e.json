@@ -1,0 +1,24 @@
+{
+ "fingerprint": "2a5d92c21b66954e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 8,
+    "quote": "go through the signed contracts folder this week and get you the name."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "go through the signed contracts folder this week and get you the name."
+   }
+  ]
+ }
+}

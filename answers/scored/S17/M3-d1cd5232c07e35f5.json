@@ -1,0 +1,105 @@
+{
+ "fingerprint": "d1cd5232c07e35f5",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.admin_name",
+    "value": "Romilda Tennick",
+    "line": 16,
+    "line_end": 17,
+    "quote": "Payroll is run by our outside bookkeeper, Romilda Tennick.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 6,
+    "quote": "Nadira Pemberthy | SF | W-2 | nadira@lindgrove.example |",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NV",
+    "line": 11,
+    "quote": "Jarrah Maffei | Reno NV | W-2 | jarrah@lindgrove.example |",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Nadira Pemberthy",
+    "state": "CA",
+    "type": "w2",
+    "email": "nadira@lindgrove.example"
+   },
+   {
+    "line": 7,
+    "name": "Auberon Valcourt",
+    "state": "CA",
+    "type": "w2",
+    "email": "auberon@lindgrove.example"
+   },
+   {
+    "line": 8,
+    "name": "Ferris Quarrie",
+    "state": "CA",
+    "type": "w2",
+    "email": "ferris@lindgrove.example"
+   },
+   {
+    "line": 9,
+    "name": "Clio Nygaard",
+    "state": "CA",
+    "type": "w2",
+    "email": "clio@lindgrove.example"
+   },
+   {
+    "line": 10,
+    "name": "Bertil Scholes",
+    "state": "CA",
+    "type": "w2",
+    "email": "bertil@lindgrove.example"
+   },
+   {
+    "line": 11,
+    "name": "Jarrah Maffei",
+    "state": "NV",
+    "type": "w2",
+    "email": "jarrah@lindgrove.example"
+   },
+   {
+    "line": 12,
+    "name": "Sabeen Albescu",
+    "state": "CA",
+    "type": "w2"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Here's everyone, straight from our payroll system plus our one open offer."
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 19,
+    "quote": "Re the census: I asked Calderbank for the one they used last year. Will forward it"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 16,
+    "quote": "Payroll is run by our outside bookkeeper, Romilda Tennick."
+   }
+  ]
+ }
+}

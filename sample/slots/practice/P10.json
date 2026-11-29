@@ -1,0 +1,38 @@
+{
+ "band": "1 to 4",
+ "client": "P10",
+ "set": "practice",
+ "w2_current": 4,
+ "upcoming_hires": 0,
+ "contractors": 0,
+ "states": [
+  "CA"
+ ],
+ "payroll_tool": "Gusto",
+ "lines": [
+  "medical",
+  "vision"
+ ],
+ "day0": "2026-09-14",
+ "renewal_date": "2027-02-01",
+ "messages": [
+  "kickoff",
+  "notice_forward",
+  "team_list",
+  "call_notes"
+ ],
+ "cases": [],
+ "decoys": [
+  "broker_contact",
+  "call_booked"
+ ],
+ "date_formats": [
+  "1 Mar 2027",
+  "2027-03-01",
+  "next Friday"
+ ],
+ "audit_call": "booked",
+ "signed_letter": false,
+ "clean": true,
+ "writer": "claude"
+}

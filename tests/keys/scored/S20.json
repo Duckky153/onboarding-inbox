@@ -1,0 +1,429 @@
+{
+  "client": "S20",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "payroll.admin_name",
+          "line": 4,
+          "text": "Kenver Inchbald",
+          "value": "Kenver Inchbald",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.w2_count",
+          "line": 18,
+          "text": "2 of us on W-2",
+          "value": 2,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 19,
+          "text": "Dunmarrow Health",
+          "value": "Dunmarrow Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 20,
+          "text": "2/1/27",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 21,
+          "text": "ADP",
+          "value": "ADP",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.schedule",
+          "line": 21,
+          "text": "15th and last day of the month",
+          "value": "twice a month",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 6,
+          "text": "What's the order of things from here, do you need all our paperwork before a first call?",
+          "kind": "setup"
+        }
+      ],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.renewal_notice",
+          "line": 11,
+          "text": "Group renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-10-15"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 15,
+          "text": "Dunmarrow Health",
+          "value": "Dunmarrow Health",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 15,
+          "text": "02/01/2027",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 18,
+          "text": "Medical     group no. DM8841207",
+          "value": "medical:DM8841207",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 19,
+          "text": "Dental      group no. DD8841215",
+          "value": "dental:DD8841215",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 20,
+          "text": "Vision      group no. DV8841223",
+          "value": "vision:DV8841223",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "payroll.admin_email",
+          "line": 10,
+          "text": "payroll@pewterlark.example",
+          "value": "payroll@pewterlark.example",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 6,
+          "name": "Senara Vellacott",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "senara@pewterlark.example"
+        },
+        {
+          "line": 7,
+          "name": "Kenver Inchbald",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "kenver@pewterlark.example"
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "employee_list",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R1",
+          "ask": "admin_email",
+          "status": "answered",
+          "line": 10
+        }
+      ]
+    },
+    "M4": {
+      "facts": [],
+      "employees": [],
+      "questions": [
+        {
+          "line": 2,
+          "text": "when does the payroll part kick in, and does Kenver have to set anything up for it now?",
+          "kind": "setup"
+        }
+      ],
+      "answers": []
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "bor.signer_name",
+          "line": 5,
+          "text": "Senara Vellacott",
+          "value": "Senara Vellacott",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 5,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 6,
+          "text": "the first of the month after 60 days",
+          "value": "first of month after 60 days",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 7,
+          "text": "not sure",
+          "value": "not sure",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "signer",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R2",
+          "ask": "waiting_period",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R2",
+          "ask": "section125",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R2",
+          "ask": "legal_name",
+          "status": "promised",
+          "line": 9
+        }
+      ]
+    },
+    "M6": {
+      "facts": [],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R3",
+          "ask": "current_broker",
+          "status": "promised",
+          "line": 6
+        },
+        {
+          "request": "R3",
+          "ask": "census",
+          "status": "promised",
+          "line": 6
+        },
+        {
+          "request": "R3",
+          "ask": "legal_name",
+          "status": "promised",
+          "line": 9
+        }
+      ]
+    },
+    "M7": {
+      "facts": [],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M5",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "current_broker"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R4",
+      "after": "M6",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "current_broker"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "forwarded_kickoff",
+      "fact": null,
+      "message": "M1"
+    },
+    {
+      "case": "missing",
+      "fact": "bor.legal_name",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "audit.census",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "bor.current_broker",
+      "message": null
+    },
+    {
+      "case": "setup_question",
+      "fact": null,
+      "message": "M1"
+    },
+    {
+      "case": "setup_question",
+      "fact": null,
+      "message": "M4"
+    },
+    {
+      "case": "s125_not_sure",
+      "fact": "payroll.section125",
+      "message": "M5"
+    },
+    {
+      "case": "decoy:broker_contact",
+      "fact": "bor.current_broker",
+      "message": "M2"
+    },
+    {
+      "case": "decoy:quoted_old",
+      "fact": "audit.w2_count",
+      "message": "M6"
+    },
+    {
+      "case": "decoy:odd_number",
+      "fact": "bor.group_numbers",
+      "message": "M2"
+    },
+    {
+      "case": "decoy:call_booked",
+      "fact": "audit.call_held",
+      "message": "M7"
+    }
+  ]
+}

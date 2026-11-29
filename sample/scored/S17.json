@@ -1,0 +1,222 @@
+{
+  "client": "S17",
+  "set": "scored",
+  "note": "Sample data. Every company, person, number and message here is made up.",
+  "company": "Lindgrove Instruments",
+  "domain": "lindgrove.example",
+  "day0": "2026-11-02",
+  "contact": "Nadira Pemberthy",
+  "specialist": "Lucy",
+  "messages": [
+    {
+      "id": "M1",
+      "kind": "kickoff",
+      "channel": "email",
+      "from_name": "Nadira Pemberthy",
+      "from_email": "nadira@lindgrove.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Ferris Quarrie"
+      ],
+      "date": "2026-11-02T09:14",
+      "subject": "switching brokers",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Nadira from Lindgrove. We're leaving our broker, Calderbank Benefit Partners, mostly",
+        "becuase getting anyone there on the phone takes a week. Quick rundown to start:",
+        "",
+        "- six of us on W-2 right now incl. me, plus one person joining soon",
+        "- health plan is with Coastmere, renews 1 May 2027",
+        "- everyone's in the Bay Area except Jarrah, who works from Reno",
+        "- payroll is in Rippling, we run it every other Friday",
+        "",
+        "Ferris (cc'd) keeps all our paperwork, so he'll get you the renewal notice and a",
+        "team list. I'm around most afternoons this week if a call is easier.",
+        "",
+        "Thanks,",
+        "Nadira"
+      ]
+    },
+    {
+      "id": "M2",
+      "kind": "notice_forward",
+      "channel": "email",
+      "from_name": "Ferris Quarrie",
+      "from_email": "ferris@lindgrove.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Nadira Pemberthy"
+      ],
+      "date": "2026-11-02T14:37",
+      "subject": "Fwd: Group renewal notice",
+      "attachments": [
+        "Coastmere-renewal-May2027.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Renewal notice is below and the full renewal PDF is attached. Team list tomorrow,",
+        "I'm still chasing one row.",
+        "",
+        "Ferris",
+        "",
+        "---------- Forwarded message ---------",
+        "From: Coastmere Health Plan <group.renewals@coastmere.example>",
+        "Date: Mon, Oct 26, 2026 at 7:02 AM",
+        "Subject: Group renewal notice",
+        "",
+        "To the plan administrator for Lindgrove Instruments, Inc.,",
+        "",
+        "Your group coverage with Coastmere Health Plan renews on 2027-05-01. These lines of",
+        "coverage renew for the new plan year:",
+        "",
+        "Medical - group no. CM4072158",
+        "Dental - group no. CD7715043",
+        "",
+        "New hires: coverage starts on the first of the month after 30 days of employment.",
+        "",
+        "Details for the new plan year are in the attached renewal. Please tell us about any",
+        "changes to your group before the renewal date.",
+        "",
+        "Coastmere Health Plan",
+        "Group Renewals"
+      ]
+    },
+    {
+      "id": "M3",
+      "kind": "team_list",
+      "channel": "email",
+      "from_name": "Ferris Quarrie",
+      "from_email": "ferris@lindgrove.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Nadira Pemberthy"
+      ],
+      "date": "2026-11-03T10:22",
+      "subject": "team list",
+      "attachments": [],
+      "lines": [
+        "Lucy,",
+        "",
+        "Here's everyone, straight from our payroll system plus our one open offer.",
+        "",
+        "name | location | type | work email | start date",
+        "Nadira Pemberthy | SF | W-2 | nadira@lindgrove.example |",
+        "Auberon Valcourt | Oakland | W-2 | auberon@lindgrove.example |",
+        "Ferris Quarrie | SF | W-2 | ferris@lindgrove.example |",
+        "Clio Nygaard | Berkeley | W-2 | clio@lindgrove.example |",
+        "Bertil Scholes | San Jose | W-2 | bertil@lindgrove.example |",
+        "Jarrah Maffei | Reno NV | W-2 | jarrah@lindgrove.example |",
+        "Sabeen Albescu | SF | W-2 (offer signed) | | tbd",
+        "",
+        "Sabeen hasn't picked a first day yet, and her work email isn't set up either.",
+        "",
+        "Payroll is run by our outside bookkeeper, Romilda Tennick. She isn't staff, which is why",
+        "she's not on the list.",
+        "",
+        "Re the census: I asked Calderbank for the one they used last year. Will forward it",
+        "once they send it over.",
+        "",
+        "Ferris"
+      ]
+    },
+    {
+      "id": "M4",
+      "kind": "question",
+      "channel": "chat",
+      "from_name": "Nadira Pemberthy",
+      "from_email": "nadira@lindgrove.example",
+      "role": "client",
+      "to": "you",
+      "cc": [],
+      "date": "2026-11-03T15:48",
+      "subject": "Chat",
+      "attachments": [],
+      "lines": [
+        "hey Lucy, one thing I keep forgetting to ask",
+        "is it smarter to stay with our current carrier at renewal or shop around this time?"
+      ]
+    },
+    {
+      "id": "M5",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Ferris Quarrie",
+      "from_email": "ferris@lindgrove.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Nadira Pemberthy"
+      ],
+      "date": "2026-11-04T11:05",
+      "subject": "Re: Lindgrove onboarding",
+      "attachments": [
+        "lindgrove-census-2026.xlsx",
+        "Lindgrove-Section125-plan.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Calderbank came through, census attached. The rest of what I can answer today:",
+        "",
+        "- Nadira Pemberthy signs for us, title is CEO",
+        "- Section 125: yes, we have a plan doc, attahced too",
+        "- IT set up Sabeen's email this morning: sabeen@lindgrove.example",
+        "- her first day still isn't settled. I'll send it by next Friday",
+        "",
+        "Small correction to Nadira's first email: we stopped paying every other Friday back in",
+        "the spring. It's twice a month now, the 15th and the last day.",
+        "",
+        "Ferris"
+      ]
+    },
+    {
+      "id": "M6",
+      "kind": "call_notes",
+      "channel": "call_notes",
+      "from_name": "Lucy",
+      "from_email": "lucy@broker.example",
+      "role": "specialist",
+      "to": "you",
+      "cc": [],
+      "date": "2026-11-06T14:20",
+      "subject": "Call notes - Lindgrove",
+      "attachments": [],
+      "lines": [
+        "Call w/ Nadira P. + Ferris Q., Fri 11/6, ~30 min",
+        "",
+        "- walked Nadira and Ferris through the cost audit, renewal PDF + census as the base",
+        "- F. asked: can Jarrah stay on our plan even though he's out of state?",
+        "- that one + N.'s carrier q from Tue go to the broker",
+        "- N. wants to move ahead. BOR letter out to her for e-signature right after the call",
+        "- N. on the road most of next wk",
+        "- open: Sabeen's first day (F. by next Fri), Romilda's email for payroll"
+      ]
+    },
+    {
+      "id": "M7",
+      "kind": "signed_letter",
+      "channel": "esign",
+      "from_name": "Signing service",
+      "from_email": "no-reply@sign.example",
+      "role": "service",
+      "to": "you",
+      "cc": [],
+      "date": "2026-11-10T08:41",
+      "subject": "Completed: Broker of record letter",
+      "attachments": [
+        "BOR-letter-signed.pdf"
+      ],
+      "lines": [
+        "All parties have signed.",
+        "Signed by Auberon Valcourt on Nov 10, 2026.",
+        "The signed copy is attached."
+      ]
+    }
+  ]
+}

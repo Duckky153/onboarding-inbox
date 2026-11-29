@@ -1,0 +1,63 @@
+{
+ "fingerprint": "f688afd2b7a3bc37",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked them through the cost audit",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 5,
+    "quote": "once I sign, how soon can you start dealing with Quellbrook for us?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.5",
+    "status": "promised",
+    "line": 6,
+    "quote": "legal name still open, Y. pulling it off the plan docs, said Wed"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 6,
+    "quote": "legal name still open, Y. pulling it off the plan docs, said Wed"
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 6,
+    "quote": "legal name still open, Y. pulling it off the plan docs, said Wed"
+   },
+   {
+    "request": "F4.2",
+    "status": "promised",
+    "line": 6,
+    "quote": "legal name still open, Y. pulling it off the plan docs, said Wed"
+   },
+   {
+    "request": "F3.4",
+    "status": "promised",
+    "line": 8,
+    "quote": "Sigrid's email once she starts Fri"
+   },
+   {
+    "request": "F4.3",
+    "status": "promised",
+    "line": 8,
+    "quote": "Sigrid's email once she starts Fri"
+   }
+  ]
+ }
+}

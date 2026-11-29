@@ -1,0 +1,701 @@
+{
+  "client": "P03",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 5,
+          "text": "23 W-2 employees",
+          "value": 23,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 6,
+          "text": "Oakland",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 6,
+          "text": "Minnesota",
+          "value": "MN",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 7,
+          "text": "Quellbrook Health",
+          "value": "Quellbrook Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 8,
+          "text": "April 1st",
+          "value": "2027-04-01",
+          "sure": false,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 9,
+          "text": "Gusto",
+          "value": "Gusto",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 9,
+          "text": "Pascoe Lusk",
+          "value": "Pascoe Lusk",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.current_broker",
+          "line": 10,
+          "text": "Fenwright Benefits Group",
+          "value": "Fenwright Benefits Group",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.census",
+          "line": 4,
+          "text": "attached the census file",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_notice",
+          "line": 12,
+          "text": "Renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-09-28"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 16,
+          "text": "Quellbrook Health",
+          "value": "Quellbrook Health",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 17,
+          "text": "1 Apr 2027",
+          "value": "2027-04-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 19,
+          "text": "Medical - group number QB7730418",
+          "value": "medical:QB7730418",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 21,
+          "text": "first of the month after 30 days",
+          "value": "first of month after 30 days",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "renewal_notice",
+          "status": "answered",
+          "line": 3
+        },
+        {
+          "request": "R1",
+          "ask": "census",
+          "status": "answered",
+          "line": 4
+        },
+        {
+          "request": "R1",
+          "ask": "renewal_date",
+          "status": "answered",
+          "line": 17
+        },
+        {
+          "request": "R1",
+          "ask": "group_numbers",
+          "status": "answered",
+          "line": 19
+        },
+        {
+          "request": "R1",
+          "ask": "waiting_period",
+          "status": "answered",
+          "line": 21
+        }
+      ]
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "payroll.admin_name",
+          "line": 1,
+          "text": "Radka Dobrava",
+          "value": "Radka Dobrava",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.schedule",
+          "line": 34,
+          "text": "every other Friday",
+          "value": "every two weeks",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 35,
+          "text": "payroll@pellowmark.example",
+          "value": "payroll@pellowmark.example",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 6,
+          "name": "Ysolde Ferreday",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "ysolde@pellowmark.example"
+        },
+        {
+          "line": 7,
+          "name": "Pascoe Lusk",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "pascoe@pellowmark.example"
+        },
+        {
+          "line": 8,
+          "name": "Radka Dobrava",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "radka@pellowmark.example"
+        },
+        {
+          "line": 9,
+          "name": "Priyanka Venn",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "priyanka@pellowmark.example"
+        },
+        {
+          "line": 10,
+          "name": "Caius Nettlefold",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "caius@pellowmark.example"
+        },
+        {
+          "line": 11,
+          "name": "Eluned Kimura",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "eluned@pellowmark.example"
+        },
+        {
+          "line": 12,
+          "name": "Ozias Bramwell",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "ozias@pellowmark.example"
+        },
+        {
+          "line": 13,
+          "name": "Lavinia Ormsby",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "lavinia@pellowmark.example"
+        },
+        {
+          "line": 14,
+          "name": "Benedek Horvath",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "benedek@pellowmark.example"
+        },
+        {
+          "line": 15,
+          "name": "Yusra Nasser",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "yusra@pellowmark.example"
+        },
+        {
+          "line": 16,
+          "name": "Torvald Sundqvist",
+          "state": "MN",
+          "type": "w2",
+          "start_date": null,
+          "email": "torvald@pellowmark.example"
+        },
+        {
+          "line": 17,
+          "name": "Florentin Gauthier",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "florentin@pellowmark.example"
+        },
+        {
+          "line": 18,
+          "name": "Esmeralda Ibarra",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "esmeralda@pellowmark.example"
+        },
+        {
+          "line": 19,
+          "name": "Magnhild Tuominen",
+          "state": "MN",
+          "type": "w2",
+          "start_date": null,
+          "email": "magnhild@pellowmark.example"
+        },
+        {
+          "line": 20,
+          "name": "Kolya Lefebvre",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "kolya@pellowmark.example"
+        },
+        {
+          "line": 21,
+          "name": "Jolanda Pilbeam",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "jolanda@pellowmark.example"
+        },
+        {
+          "line": 22,
+          "name": "Idris Thakkar",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "idris@pellowmark.example"
+        },
+        {
+          "line": 23,
+          "name": "Kristof Wojcik",
+          "state": "MN",
+          "type": "w2",
+          "start_date": null,
+          "email": "kristof@pellowmark.example"
+        },
+        {
+          "line": 24,
+          "name": "Saskia Rattray",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "saskia@pellowmark.example"
+        },
+        {
+          "line": 25,
+          "name": "Cosimo Desrosiers",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "cosimo@pellowmark.example"
+        },
+        {
+          "line": 26,
+          "name": "Mireya Boateng",
+          "state": "MN",
+          "type": "w2",
+          "start_date": null,
+          "email": "mireya@pellowmark.example"
+        },
+        {
+          "line": 27,
+          "name": "Romilly Asante",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "romilly@pellowmark.example"
+        },
+        {
+          "line": 28,
+          "name": "Nils Halvorsrud",
+          "state": "MN",
+          "type": "w2",
+          "start_date": null,
+          "email": "nils@pellowmark.example"
+        },
+        {
+          "line": 29,
+          "name": "Sigrid Venables",
+          "state": "MN",
+          "type": "w2",
+          "start_date": "2026-10-16",
+          "email": null
+        },
+        {
+          "line": 30,
+          "name": "Umberto Cardew",
+          "state": "CA",
+          "type": "w2",
+          "start_date": "2027-01-04",
+          "email": "umberto@pellowmark.example"
+        },
+        {
+          "line": 31,
+          "name": "Imke Mabry",
+          "state": "CA",
+          "type": "contractor",
+          "start_date": null,
+          "email": "imke.mabry@pellowmark.example"
+        },
+        {
+          "line": 32,
+          "name": "Joris Kittredge",
+          "state": "MN",
+          "type": "contractor",
+          "start_date": null,
+          "email": null
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "employee_list",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R2",
+          "ask": "schedule",
+          "status": "answered",
+          "line": 34
+        },
+        {
+          "request": "R2",
+          "ask": "admin_email",
+          "status": "answered",
+          "line": 35
+        }
+      ]
+    },
+    "M4": {
+      "facts": [],
+      "employees": [],
+      "questions": [
+        {
+          "line": 1,
+          "text": "once the broker letter is signed do you let Fenwright know, or is that on us?",
+          "kind": "setup"
+        }
+      ],
+      "answers": []
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "bor.signer_name",
+          "line": 5,
+          "text": "Ysolde Ferreday",
+          "value": "Ysolde Ferreday",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 5,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 6,
+          "text": "yes",
+          "value": "yes",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R3",
+          "ask": "signer",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R3",
+          "ask": "section125",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R3",
+          "ask": "legal_name",
+          "status": "promised",
+          "line": 8
+        },
+        {
+          "request": "R3",
+          "ask": "work_emails",
+          "status": "promised",
+          "line": 9
+        }
+      ]
+    },
+    "M6": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked them through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 5,
+          "text": "once I sign, how soon can you start dealing with Quellbrook for us?",
+          "kind": "setup"
+        }
+      ],
+      "answers": []
+    },
+    "M7": {
+      "facts": [
+        {
+          "fact": "bor.signed_letter",
+          "line": 2,
+          "text": "Signed by Ysolde Ferreday",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 2,
+          "text": "Ysolde Ferreday",
+          "value": "Ysolde Ferreday",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M1",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [
+        {
+          "fact": "audit.renewal_date",
+          "value": "2027-04-01"
+        }
+      ],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Sigrid Venables"
+          ]
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [
+        {
+          "fact": "payroll.admin_name",
+          "values": [
+            "Pascoe Lusk",
+            "Radka Dobrava"
+          ]
+        }
+      ],
+      "broker_line": false
+    },
+    {
+      "id": "R4",
+      "after": "M5",
+      "asks": [
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Sigrid Venables"
+          ]
+        }
+      ],
+      "confirm": [],
+      "two_answers": [
+        {
+          "fact": "payroll.admin_name",
+          "values": [
+            "Pascoe Lusk",
+            "Radka Dobrava"
+          ]
+        }
+      ],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "missing",
+      "fact": "bor.legal_name",
+      "message": null
+    },
+    {
+      "case": "unsure",
+      "fact": "audit.renewal_date",
+      "message": "M1"
+    },
+    {
+      "case": "two_answers",
+      "fact": "payroll.admin_name",
+      "message": "M3"
+    },
+    {
+      "case": "partial_reply",
+      "fact": null,
+      "message": "M5"
+    },
+    {
+      "case": "decoy:quoted_old",
+      "fact": "audit.w2_count",
+      "message": "M5"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+ "fingerprint": "1422e7c90df3f461",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 18,
+    "quote": "we pay on the 1st and the 15th of every month",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@siltmoor.example",
+    "line": 19,
+    "quote": "send payroll stuff to payroll@siltmoor.example, that inbox is mine",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 20,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 6,
+    "quote": "Tovah Esterhuizen | San Francisco | W-2 |  | tovah@siltmoor.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "UT",
+    "line": 10,
+    "quote": "Henna Toivonen | Salt Lake City, UT | W-2 |  | henna@siltmoor.example",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Tovah Esterhuizen",
+    "state": "CA",
+    "type": "w2",
+    "email": "tovah@siltmoor.example"
+   },
+   {
+    "line": 7,
+    "name": "Folke Szabados",
+    "state": "CA",
+    "type": "w2",
+    "email": "folke@siltmoor.example"
+   },
+   {
+    "line": 8,
+    "name": "Zdenka Ruskova",
+    "state": "CA",
+    "type": "w2",
+    "email": "zdenka@siltmoor.example"
+   },
+   {
+    "line": 9,
+    "name": "Isidro Fairbrother",
+    "state": "CA",
+    "type": "w2",
+    "email": "isidro@siltmoor.example"
+   },
+   {
+    "line": 10,
+    "name": "Henna Toivonen",
+    "state": "UT",
+    "type": "w2",
+    "email": "henna@siltmoor.example"
+   },
+   {
+    "line": 11,
+    "name": "Arvo Strathearn",
+    "state": "UT",
+    "type": "w2",
+    "email": "arvo@siltmoor.example"
+   },
+   {
+    "line": 12,
+    "name": "Liesbeth Dellacroce",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-10-19",
+    "email": "liesbeth@siltmoor.example"
+   },
+   {
+    "line": 13,
+    "name": "Yuval Hallworth",
+    "state": "UT",
+    "type": "w2",
+    "start_date": "2026-11-02",
+    "email": "yuval@siltmoor.example"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

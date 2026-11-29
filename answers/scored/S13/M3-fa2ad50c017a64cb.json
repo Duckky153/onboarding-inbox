@@ -1,0 +1,117 @@
+{
+ "fingerprint": "fa2ad50c017a64cb",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Thessaly Uriarte",
+    "line": 6,
+    "quote": "Signer for the BOR letter will be me, Thessaly Uriarte, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 6,
+    "quote": "Signer for the BOR letter will be me, Thessaly Uriarte, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 7,
+    "quote": "Section 125: yes, we have a POP plan document from 2024.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 5,
+    "quote": "Census attached, same file our old broker had us fill in last fall.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "Census attached, same file our old broker had us fill in last fall."
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "Census attached, same file our old broker had us fill in last fall."
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 6,
+    "quote": "Signer for the BOR letter will be me, Thessaly Uriarte, CEO."
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 6,
+    "quote": "Signer for the BOR letter will be me, Thessaly Uriarte, CEO."
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 7,
+    "quote": "Section 125: yes, we have a POP plan document from 2024."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "Section 125: yes, we have a POP plan document from 2024."
+   },
+   {
+    "request": "F1.1",
+    "status": "promised",
+    "line": 8,
+    "quote": "Team list: I'd like to send it once both new hires are fully onboarded, so early"
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 8,
+    "quote": "Team list: I'd like to send it once both new hires are fully onboarded, so early"
+   },
+   {
+    "request": "F1.9",
+    "status": "promised",
+    "line": 10,
+    "quote": "The two payroll items I handed to Eulalia. She's out til Thursday and will send them"
+   },
+   {
+    "request": "F2.4",
+    "status": "promised",
+    "line": 10,
+    "quote": "The two payroll items I handed to Eulalia. She's out til Thursday and will send them"
+   },
+   {
+    "request": "F1.10",
+    "status": "promised",
+    "line": 10,
+    "quote": "The two payroll items I handed to Eulalia. She's out til Thursday and will send them"
+   },
+   {
+    "request": "F2.5",
+    "status": "promised",
+    "line": 10,
+    "quote": "The two payroll items I handed to Eulalia. She's out til Thursday and will send them"
+   }
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "client": "O07",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Pine Lattice Labs",
+ "domain": "pinelatticelabs.example",
+ "day0": "2026-10-05",
+ "contact": "Nessa Vale",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Nessa Vale",
+   "from_email": "nessa@pinelatticelabs.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Ivo Kett"
+   ],
+   "date": "2026-10-05T09:12",
+   "subject": "Broker move, finally",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "We're 18 W-2s now, I think. Tiny team, big spreadsheet.",
+    "Already on group plans with a broker; moving over to you.",
+    "Can we drop vision if hardly anyone uses it?",
+    "Nessa"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Ivo Kett",
+   "from_email": "ivo@pinelatticelabs.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Nessa Vale"
+   ],
+   "date": "2026-10-06T11:26",
+   "subject": "Fwd: Renewal materials for Pine Lattice Labs, Inc.",
+   "attachments": [
+    "renewal-packet.pdf"
+   ],
+   "lines": [
+    "Forwarding what came in, details are in the attachment.",
+    "---------- Forwarded message ---------",
+    "From: Mira at Alderline Benefits <mira@alderline.example>",
+    "Date: August 28, 2026",
+    "Subject: Renewal materials for Pine Lattice Labs, Inc.",
+    "",
+    "Pine Lattice Labs, Inc. medical coverage, carrier Juniper",
+    "Harbor Health, group number M7Q4N82K. Dental coverage,",
+    "group number DENTAL: 8841027. Vision coverage, group",
+    "number VISION: 22641809. Medical renews February 1, 2027.",
+    "New hires are eligible the first of the month after hire.",
+    "Mailing reference 771204. Service: 555-0138.",
+    "Mira Sol, Alderline Benefits"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "email",
+   "from_name": "Ivo Kett",
+   "from_email": "ivo@pinelatticelabs.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-07T14:03",
+   "subject": "Roster from ops",
+   "attachments": [],
+   "lines": [
+    "Here is the team list from our sheet.",
+    "Name | Type | Location | Start | Work email",
+    "Nessa Vale | W-2 | Oakland CA | | nessa@pinelatticelabs.example",
+    "Ivo Kett | W-2 | Berkeley CA | | ivo@pinelatticelabs.example",
+    "Pella Norn | FT | CA | | pella@pinelatticelabs.example",
+    "Jori Elm | W-2 | Oakland CA | | jori@pinelatticelabs.example",
+    "Tavi Sorn | W-2 | CA | | tavi@pinelatticelabs.example",
+    "Minna Fen | W-2 | Oakland CA | | minna@pinelatticelabs.example",
+    "Aven Quill | W-2 | CA | | aven@pinelatticelabs.example",
+    "Miro Berge | W-2 | Berkeley CA | | miro@pinelatticelabs.example",
+    "Sela Brin | W-2 | CA | | sela@pinelatticelabs.example",
+    "Oren Vask | W-2 | Oakland CA | | oren@pinelatticelabs.example",
+    "Davi Rell | W-2 | CA | | davi@pinelatticelabs.example",
+    "Kiri Aune | W-2 | CA | | kiri@pinelatticelabs.example",
+    "Noora Engen | contractor | Nevada | | noora@pinelatticelabs.example",
+    "Toma Venn | W-2 | CA | Nov 2, 2026 | toma@pinelatticelabs.example",
+    "Yuli Kes | W-2 | CA | | yuli@pinelatticelabs.example",
+    "Renn Pavo | W-2 | CA | | renn@pinelatticelabs.example",
+    "Uma Dorr | W-2 | CA | |",
+    "Cato Wynn | W-2 | CA | | cato@pinelatticelabs.example"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-08T15:10",
+   "subject": "Call notes",
+   "attachments": [],
+   "lines": [
+    "- Walked Nessa and Ivo through the cost audit on call.",
+    "- Ivo says renewal is March 1, not February 1.",
+    "- Nessa asked, \"Would a higher deductible usually lower our cost?\"",
+    "- Boris Noll, CFO, is signer; sent BOR letter for e-sign.",
+    "- Current broker is Alderline Benefits."
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Nessa Vale",
+   "from_email": "nessa@pinelatticelabs.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Ivo Kett"
+   ],
+   "date": "2026-10-12T10:24",
+   "subject": "A couple of corrections",
+   "attachments": [
+    "census-oct.xlsx"
+   ],
+   "lines": [
+    "Thanks, a couple fixes: 16 W-2 employees today, not 18.",
+    "Actually renewal is February 1, 2027, per the notice.",
+    "Census file attached, that's what Alderline used.",
+    "Waiting rule is first of month after 30 days.",
+    "Our legal name is Pine Lattice Labs, Inc.",
+    "Ivo runs payroll in Rippling, every other Friday.",
+    "Use ivo@pinelatticelabs.example for payroll.",
+    "Section 125? not sure. Boris will sign tonight.",
+    "Is 30 days standard for a new hire to wait?"
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "signed_letter",
+   "channel": "esign",
+   "from_name": "Signing service",
+   "from_email": "no-reply@sign.example",
+   "role": "service",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-13T08:41",
+   "subject": "Completed: Broker of record letter",
+   "attachments": [
+    "BOR-letter-signed.pdf"
+   ],
+   "lines": [
+    "All parties have signed.",
+    "Signed by Boris Noll on October 13, 2026.",
+    "The signed copy is attached."
+   ]
+  }
+ ]
+}

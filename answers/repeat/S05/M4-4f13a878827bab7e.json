@@ -1,0 +1,17 @@
+{
+ "fingerprint": "4f13a878827bab7e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "can our out-of-state people stay on the same medical plan as everyone else once we switch?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

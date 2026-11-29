@@ -1,0 +1,107 @@
+{
+ "fingerprint": "436e605f51a009f9",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Nadira Pemberthy",
+    "line": 5,
+    "quote": "Nadira Pemberthy signs for us, title is CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "Nadira Pemberthy signs for us, title is CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan doc",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 11,
+    "quote": "It's twice a month now, the 15th and the last day.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 3,
+    "quote": "census attached",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Sabeen",
+    "email": "sabeen@lindgrove.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 3,
+    "quote": "census attached"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "census attached"
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "Nadira Pemberthy signs for us, title is CEO"
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "Nadira Pemberthy signs for us, title is CEO"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan doc"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan doc"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 7,
+    "quote": "IT set up Sabeen's email this morning: sabeen@lindgrove.example"
+   },
+   {
+    "request": "F2.4",
+    "status": "promised",
+    "line": 8,
+    "quote": "I'll send it by next Friday"
+   }
+  ]
+ }
+}

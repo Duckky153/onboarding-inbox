@@ -1,0 +1,39 @@
+{
+ "band": "1 to 4",
+ "client": "P06",
+ "set": "practice",
+ "w2_current": 2,
+ "upcoming_hires": 0,
+ "contractors": 0,
+ "states": [
+  "CA"
+ ],
+ "payroll_tool": "Deel",
+ "lines": [
+  "medical",
+  "dental",
+  "vision"
+ ],
+ "day0": "2026-09-28",
+ "renewal_date": "2027-02-01",
+ "messages": [
+  "kickoff",
+  "notice_forward",
+  "team_list",
+  "call_notes"
+ ],
+ "cases": [],
+ "decoys": [
+  "broker_contact",
+  "call_booked"
+ ],
+ "date_formats": [
+  "2027-03-01",
+  "first of March",
+  "1 Mar 2027"
+ ],
+ "audit_call": "booked",
+ "signed_letter": false,
+ "clean": true,
+ "writer": "claude"
+}

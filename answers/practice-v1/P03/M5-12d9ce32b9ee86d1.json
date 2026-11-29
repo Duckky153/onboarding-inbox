@@ -1,0 +1,102 @@
+{
+ "fingerprint": "12d9ce32b9ee86d1",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Ysolde Ferreday",
+    "line": 5,
+    "quote": "Signer for the broker letter is me, Ysolde Ferreday, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "Signer for the broker letter is me, Ysolde Ferreday, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 9,
+    "name": "Sigrid"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 5,
+    "quote": "Signer for the broker letter is me, Ysolde Ferreday, CEO."
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "Signer for the broker letter is me, Ysolde Ferreday, CEO."
+   },
+   {
+    "request": "F3.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "Signer for the broker letter is me, Ysolde Ferreday, CEO."
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F1.5",
+    "status": "promised",
+    "line": 8,
+    "quote": "I'll dig it out and send it by Wednesday."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "I'll dig it out and send it by Wednesday."
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "I'll dig it out and send it by Wednesday."
+   },
+   {
+    "request": "F3.4",
+    "status": "promised",
+    "line": 9,
+    "quote": "Sigrid's work email gets set up on her first day, I'll pass it along then."
+   }
+  ]
+ }
+}

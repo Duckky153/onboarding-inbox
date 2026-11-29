@@ -1,0 +1,237 @@
+{
+ "fingerprint": "15352581a20c31a5",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.current_broker",
+    "value": "Cairn Path Benefits",
+    "line": 1,
+    "quote": "Cairn Path Benefits is our current agency.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Veera Jahr",
+    "line": 2,
+    "quote": "Veera Jahr, operations lead, will sign the BOR.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "operations lead",
+    "line": 2,
+    "quote": "Veera Jahr, operations lead, will sign the BOR.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 3,
+    "quote": "Our rule is the first of the month after 30 days.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 4,
+    "quote": "Payroll is Gusto; I run it, sanni@quenmoor.example.com",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Sanni Voss",
+    "line": 4,
+    "quote": "I run it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "sanni@quenmoor.example",
+    "line": 4,
+    "quote": "sanni@quenmoor.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 5,
+    "quote": "Every two weeks.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 5,
+    "quote": "Section 125, not sure yet.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 6,
+    "quote": "Attached the census file.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "Attached the census file."
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 1,
+    "quote": "Cairn Path Benefits is our current agency."
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 2,
+    "quote": "Veera Jahr, operations lead, will sign the BOR."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 3,
+    "quote": "Our rule is the first of the month after 30 days."
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 4,
+    "quote": "Payroll is Gusto; I run it, sanni@quenmoor.example."
+   },
+   {
+    "request": "F1.12",
+    "status": "answered",
+    "line": 4,
+    "quote": "Payroll is Gusto; I run it, sanni@quenmoor.example."
+   },
+   {
+    "request": "F1.13",
+    "status": "answered",
+    "line": 5,
+    "quote": "Every two weeks."
+   },
+   {
+    "request": "F1.14",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125, not sure yet."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 6,
+    "quote": "Attached the census file."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 1,
+    "quote": "Cairn Path Benefits is our current agency."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 2,
+    "quote": "Veera Jahr, operations lead, will sign the BOR."
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 3,
+    "quote": "Our rule is the first of the month after 30 days."
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 4,
+    "quote": "Payroll is Gusto; I run it, sanni@quenmoor.example."
+   },
+   {
+    "request": "F2.9",
+    "status": "answered",
+    "line": 4,
+    "quote": "Payroll is Gusto; I run it, sanni@quenmoor.example."
+   },
+   {
+    "request": "F2.10",
+    "status": "answered",
+    "line": 5,
+    "quote": "Every two weeks."
+   },
+   {
+    "request": "F2.11",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125, not sure yet."
+   },
+   {
+    "request": "F3.2",
+    "status": "answered",
+    "line": 6,
+    "quote": "Attached the census file."
+   },
+   {
+    "request": "F3.3",
+    "status": "answered",
+    "line": 1,
+    "quote": "Cairn Path Benefits is our current agency."
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 2,
+    "quote": "Veera Jahr, operations lead, will sign the BOR."
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 3,
+    "quote": "Our rule is the first of the month after 30 days."
+   },
+   {
+    "request": "F3.6",
+    "status": "answered",
+    "line": 4,
+    "quote": "Payroll is Gusto; I run it, sanni@quenmoor.example."
+   },
+   {
+    "request": "F3.7",
+    "status": "answered",
+    "line": 4,
+    "quote": "Payroll is Gusto; I run it, sanni@quenmoor.example."
+   },
+   {
+    "request": "F3.8",
+    "status": "answered",
+    "line": 5,
+    "quote": "Every two weeks."
+   },
+   {
+    "request": "F3.9",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125, not sure yet."
+   }
+  ]
+ }
+}

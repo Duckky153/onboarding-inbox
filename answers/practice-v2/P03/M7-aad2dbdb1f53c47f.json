@@ -1,0 +1,28 @@
+{
+ "fingerprint": "aad2dbdb1f53c47f",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M7",
+  "facts": [
+   {
+    "fact": "bor.signed_letter",
+    "value": "received",
+    "line": 1,
+    "quote": "All parties have signed.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Ysolde Ferreday",
+    "line": 2,
+    "quote": "Signed by Ysolde Ferreday on Oct 14, 2026.",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

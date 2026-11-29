@@ -1,0 +1,26 @@
+{
+ "fingerprint": "7089ce612dc605fb",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 1,
+    "quote": "Tove and I walked through the cost audit on the call.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "Asked: could we add vision later if we decide to?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

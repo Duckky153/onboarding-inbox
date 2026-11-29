@@ -1,0 +1,945 @@
+{
+ "tag": "smoke",
+ "set": "practice",
+ "model": "claude-sonnet-5-5",
+ "clients": {
+  "P01": {
+   "client": "P01",
+   "messages": {
+    "M1": {
+     "checked": {
+      "facts": [
+       {
+        "fact": "audit.w2_count",
+        "value": 5,
+        "line": 5,
+        "quote": "we're 5 W-2 employees right now",
+        "sure": true,
+        "kind": "new",
+        "hedged": false
+       },
+       {
+        "fact": "audit.carrier",
+        "value": "Hollinmere Health",
+        "line": 7,
+        "quote": "medical is through Hollinmere Health",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "audit.renewal_date",
+        "value": "2027-01-01",
+        "line": 7,
+        "quote": "renews January 1st",
+        "sure": true,
+        "kind": "new",
+        "bare_month": false
+       },
+       {
+        "fact": "payroll.tool",
+        "value": "Gusto",
+        "line": 8,
+        "quote": "payroll is Gusto",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.admin_name",
+        "value": "Tobiah Gilvane",
+        "line": 8,
+        "quote": "Tobiah Gilvane (cc'd) runs it",
+        "sure": true,
+        "kind": "new"
+       }
+      ],
+      "employees": [
+       {
+        "line": 5,
+        "name": "Lorcan",
+        "type": "contractor"
+       },
+       {
+        "line": 6,
+        "name": "Ismay"
+       }
+      ],
+      "questions": [],
+      "requests": [],
+      "refused": []
+     },
+     "step": 1
+    },
+    "M2": {
+     "checked": {
+      "facts": [
+       {
+        "fact": "audit.carrier",
+        "value": "Hollinmere Health",
+        "line": 17,
+        "quote": "Your group coverage with Hollinmere Health renews on 2027-01-01.",
+        "sure": true,
+        "kind": "same"
+       },
+       {
+        "fact": "audit.renewal_date",
+        "value": "2027-01-01",
+        "line": 17,
+        "quote": "Your group coverage with Hollinmere Health renews on 2027-01-01.",
+        "sure": true,
+        "kind": "same",
+        "bare_month": false
+       },
+       {
+        "fact": "audit.renewal_notice",
+        "value": "received",
+        "line": 13,
+        "quote": "Notice date: 09/29/2026",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.legal_name",
+        "value": "Thistlecomb Labs, Inc.",
+        "line": 15,
+        "quote": "Dear Thistlecomb Labs, Inc.,",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.group_numbers",
+        "value": "medical:61MQ80473",
+        "line": 20,
+        "quote": "Medical - group no. 61MQ80473",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.group_numbers",
+        "value": "dental:61DQ80474",
+        "line": 21,
+        "quote": "Dental - group no. 61DQ80474",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.group_numbers",
+        "value": "vision:61VQ80475",
+        "line": 22,
+        "quote": "Vision - group no. 61VQ80475",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "setup.waiting_period",
+        "value": "first of month after hire",
+        "line": 24,
+        "quote": "New hires are eligible on the first of the month following date of hire.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.admin_email",
+        "value": "payroll@thistlecomb.example",
+        "line": 6,
+        "quote": "payroll inbox: payroll@thistlecomb.example",
+        "sure": false,
+        "kind": "new"
+       }
+      ],
+      "employees": [],
+      "questions": [],
+      "requests": [],
+      "refused": []
+     },
+     "step": 2
+    },
+    "M3": {
+     "checked": {
+      "facts": [
+       {
+        "fact": "audit.census",
+        "value": "received",
+        "line": 3,
+        "quote": "Census is attached, it's the one our old broker had us fill in last November.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.signer_name",
+        "value": "Mireille Quarshie",
+        "line": 4,
+        "quote": "Mireille Quarshie is signing the BOR letter, she's our CEO.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.signer_title",
+        "value": "CEO",
+        "line": 4,
+        "quote": "Mireille Quarshie is signing the BOR letter, she's our CEO.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.section125",
+        "value": "not sure",
+        "line": 6,
+        "quote": "Section 125 doc: not sure, honestly.",
+        "sure": true,
+        "kind": "new"
+       }
+      ],
+      "employees": [],
+      "questions": [],
+      "requests": [
+       {
+        "request": "F1.2",
+        "status": "answered",
+        "line": 3
+       },
+       {
+        "request": "F1.4",
+        "status": "answered",
+        "line": 4
+       },
+       {
+        "request": "F1.7",
+        "status": "answered",
+        "line": 6
+       },
+       {
+        "request": "F1.5",
+        "status": "promised",
+        "line": 9
+       }
+      ],
+      "refused": []
+     },
+     "step": 4
+    }
+   },
+   "followups": [
+    {
+     "id": "F1",
+     "date": "2026-10-06T17:30",
+     "asks": [
+      {
+       "group": "w2_count",
+       "kind": "two",
+       "facts": [
+        "audit.w2_count"
+       ],
+       "a": 5,
+       "b": 1,
+       "id": "F1.1",
+       "closed": false
+      },
+      {
+       "group": "census",
+       "kind": "ask",
+       "facts": [
+        "audit.census"
+       ],
+       "id": "F1.2",
+       "closed": true
+      },
+      {
+       "group": "current_broker",
+       "kind": "ask",
+       "facts": [
+        "bor.current_broker"
+       ],
+       "id": "F1.3",
+       "closed": false
+      },
+      {
+       "group": "signer",
+       "kind": "ask",
+       "facts": [
+        "bor.signer_name",
+        "bor.signer_title"
+       ],
+       "have_name": false,
+       "id": "F1.4",
+       "closed": true
+      },
+      {
+       "group": "work_emails",
+       "kind": "ask",
+       "facts": [
+        "setup.work_emails"
+       ],
+       "names": [
+        "Ismay"
+       ],
+       "id": "F1.5",
+       "closed": false
+      },
+      {
+       "group": "schedule",
+       "kind": "ask",
+       "facts": [
+        "payroll.schedule"
+       ],
+       "id": "F1.6",
+       "closed": false
+      },
+      {
+       "group": "section125",
+       "kind": "ask",
+       "facts": [
+        "payroll.section125"
+       ],
+       "id": "F1.7",
+       "closed": true
+      }
+     ],
+     "broker_line": false,
+     "text": [
+      "Hi Mireille,",
+      "",
+      "Thanks for the renewal notice and the team list.",
+      "1. We have two answers for your W-2 count: 5 and 1. Which is right?",
+      "2. Could you send the census file your current broker used?",
+      "3. Which agency is your current broker?",
+      "4. Who will sign the broker of record letter, and what is their title?",
+      "5. Could you send Ismay's work email? It's blank on the list.",
+      "6. How often do you run payroll?",
+      "7. Do you have a Section 125 plan document? If so, could you send it?",
+      "",
+      "Thank you.",
+      "Lucy"
+     ]
+    },
+    {
+     "id": "F2",
+     "date": "2026-10-08T17:30",
+     "asks": [
+      {
+       "group": "w2_count",
+       "kind": "two",
+       "facts": [
+        "audit.w2_count"
+       ],
+       "a": 5,
+       "b": 1,
+       "id": "F2.1"
+      },
+      {
+       "group": "current_broker",
+       "kind": "ask",
+       "facts": [
+        "bor.current_broker"
+       ],
+       "id": "F2.2"
+      },
+      {
+       "group": "work_emails",
+       "kind": "ask",
+       "facts": [
+        "setup.work_emails"
+       ],
+       "names": [
+        "Ismay"
+       ],
+       "id": "F2.3"
+      },
+      {
+       "group": "schedule",
+       "kind": "ask",
+       "facts": [
+        "payroll.schedule"
+       ],
+       "id": "F2.4"
+      }
+     ],
+     "broker_line": false,
+     "text": [
+      "Hi Mireille,",
+      "",
+      "Thanks for the census file.",
+      "1. We have two answers for your W-2 count: 5 and 1. Which is right?",
+      "2. Which agency is your current broker?",
+      "3. Could you send Ismay's work email? It's blank on the list.",
+      "4. How often do you run payroll?",
+      "",
+      "Thank you.",
+      "Lucy"
+     ]
+    }
+   ],
+   "questions": [],
+   "answers": [
+    {
+     "request": "F1.2",
+     "status": "answered",
+     "line": 3,
+     "msg": "M3",
+     "step": 4,
+     "group": "census"
+    },
+    {
+     "request": "F1.4",
+     "status": "answered",
+     "line": 4,
+     "msg": "M3",
+     "step": 4,
+     "group": "signer"
+    },
+    {
+     "request": "F1.7",
+     "status": "answered",
+     "line": 6,
+     "msg": "M3",
+     "step": 4,
+     "group": "section125"
+    },
+    {
+     "request": "F1.5",
+     "status": "promised",
+     "line": 9,
+     "msg": "M3",
+     "step": 4,
+     "group": "work_emails"
+    }
+   ],
+   "notread": [],
+   "refused": [],
+   "facts": {
+    "audit.w2_count": {
+     "key": "audit.w2_count",
+     "fid": "audit.w2_count",
+     "value": 5,
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 5,
+       "line_end": null,
+       "quote": "we're 5 W-2 employees right now",
+       "value": 5,
+       "step": 1,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Mireille Quarshie",
+     "step": 1
+    },
+    "audit.carrier": {
+     "key": "audit.carrier",
+     "fid": "audit.carrier",
+     "value": "Hollinmere Health",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 7,
+       "line_end": null,
+       "quote": "medical is through Hollinmere Health",
+       "value": "Hollinmere Health",
+       "step": 1,
+       "bare": false,
+       "hedged": false
+      },
+      {
+       "msg": "M2",
+       "line": 17,
+       "line_end": null,
+       "quote": "Your group coverage with Hollinmere Health renews on 2027-01-01.",
+       "value": "Hollinmere Health",
+       "step": 2,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Mireille Quarshie",
+     "step": 1
+    },
+    "audit.renewal_date": {
+     "key": "audit.renewal_date",
+     "fid": "audit.renewal_date",
+     "value": "2027-01-01",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 7,
+       "line_end": null,
+       "quote": "renews January 1st",
+       "value": "2027-01-01",
+       "step": 1,
+       "bare": false,
+       "hedged": false
+      },
+      {
+       "msg": "M2",
+       "line": 17,
+       "line_end": null,
+       "quote": "Your group coverage with Hollinmere Health renews on 2027-01-01.",
+       "value": "2027-01-01",
+       "step": 2,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Mireille Quarshie",
+     "step": 1
+    },
+    "payroll.tool": {
+     "key": "payroll.tool",
+     "fid": "payroll.tool",
+     "value": "Gusto",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 8,
+       "line_end": null,
+       "quote": "payroll is Gusto",
+       "value": "Gusto",
+       "step": 1,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Mireille Quarshie",
+     "step": 1
+    },
+    "payroll.admin_name": {
+     "key": "payroll.admin_name",
+     "fid": "payroll.admin_name",
+     "value": "Tobiah Gilvane",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 8,
+       "line_end": null,
+       "quote": "Tobiah Gilvane (cc'd) runs it",
+       "value": "Tobiah Gilvane",
+       "step": 1,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Mireille Quarshie",
+     "step": 1
+    },
+    "audit.renewal_notice": {
+     "key": "audit.renewal_notice",
+     "fid": "audit.renewal_notice",
+     "value": "received",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 13,
+       "line_end": null,
+       "quote": "Notice date: 09/29/2026",
+       "value": "received",
+       "step": 2,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 2
+    },
+    "bor.legal_name": {
+     "key": "bor.legal_name",
+     "fid": "bor.legal_name",
+     "value": "Thistlecomb Labs, Inc.",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 15,
+       "line_end": null,
+       "quote": "Dear Thistlecomb Labs, Inc.,",
+       "value": "Thistlecomb Labs, Inc.",
+       "step": 2,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 2
+    },
+    "bor.group_numbers:medical": {
+     "key": "bor.group_numbers:medical",
+     "fid": "bor.group_numbers",
+     "value": "medical:61MQ80473",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 20,
+       "line_end": null,
+       "quote": "Medical - group no. 61MQ80473",
+       "value": "medical:61MQ80473",
+       "step": 2,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 2
+    },
+    "bor.group_numbers:dental": {
+     "key": "bor.group_numbers:dental",
+     "fid": "bor.group_numbers",
+     "value": "dental:61DQ80474",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 21,
+       "line_end": null,
+       "quote": "Dental - group no. 61DQ80474",
+       "value": "dental:61DQ80474",
+       "step": 2,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 2
+    },
+    "bor.group_numbers:vision": {
+     "key": "bor.group_numbers:vision",
+     "fid": "bor.group_numbers",
+     "value": "vision:61VQ80475",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 22,
+       "line_end": null,
+       "quote": "Vision - group no. 61VQ80475",
+       "value": "vision:61VQ80475",
+       "step": 2,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 2
+    },
+    "setup.waiting_period": {
+     "key": "setup.waiting_period",
+     "fid": "setup.waiting_period",
+     "value": "first of month after hire",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 24,
+       "line_end": null,
+       "quote": "New hires are eligible on the first of the month following date of hire.",
+       "value": "first of month after hire",
+       "step": 2,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 2
+    },
+    "payroll.admin_email": {
+     "key": "payroll.admin_email",
+     "fid": "payroll.admin_email",
+     "value": "payroll@thistlecomb.example",
+     "state": "confirm",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 6,
+       "line_end": null,
+       "quote": "payroll inbox: payroll@thistlecomb.example",
+       "value": "payroll@thistlecomb.example",
+       "step": 2,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 2
+    },
+    "audit.census": {
+     "key": "audit.census",
+     "fid": "audit.census",
+     "value": "received",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 3,
+       "line_end": null,
+       "quote": "Census is attached, it's the one our old broker had us fill in last November.",
+       "value": "received",
+       "step": 4,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 4
+    },
+    "bor.signer_name": {
+     "key": "bor.signer_name",
+     "fid": "bor.signer_name",
+     "value": "Mireille Quarshie",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 4,
+       "line_end": null,
+       "quote": "Mireille Quarshie is signing the BOR letter, she's our CEO.",
+       "value": "Mireille Quarshie",
+       "step": 4,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 4
+    },
+    "bor.signer_title": {
+     "key": "bor.signer_title",
+     "fid": "bor.signer_title",
+     "value": "CEO",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 4,
+       "line_end": null,
+       "quote": "Mireille Quarshie is signing the BOR letter, she's our CEO.",
+       "value": "CEO",
+       "step": 4,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 4
+    },
+    "payroll.section125": {
+     "key": "payroll.section125",
+     "fid": "payroll.section125",
+     "value": "not sure",
+     "state": "held",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 6,
+       "line_end": null,
+       "quote": "Section 125 doc: not sure, honestly.",
+       "value": "not sure",
+       "step": 4,
+       "bare": false,
+       "hedged": false
+      }
+     ],
+     "by": "Tobiah Gilvane",
+     "step": 4
+    }
+   },
+   "rows": {
+    "Lorcan": {
+     "name": "Lorcan",
+     "state": null,
+     "type": "contractor",
+     "start_date": null,
+     "email": null,
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 5,
+       "step": 1
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 1
+    },
+    "Ismay": {
+     "name": "Ismay",
+     "state": null,
+     "type": "w2",
+     "start_date": null,
+     "email": null,
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 6,
+       "step": 1
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 1
+    }
+   },
+   "final": {
+    "audit.w2_count": {
+     "status": "two",
+     "value": 5
+    },
+    "audit.employee_list": {
+     "status": "in",
+     "value": 2
+    },
+    "audit.carrier": {
+     "status": "in",
+     "value": "Hollinmere Health"
+    },
+    "audit.renewal_date": {
+     "status": "in",
+     "value": "2027-01-01"
+    },
+    "audit.renewal_notice": {
+     "status": "in",
+     "value": "received"
+    },
+    "audit.census": {
+     "status": "in",
+     "value": "received"
+    },
+    "audit.call_held": {
+     "status": "missing",
+     "value": null
+    },
+    "bor.legal_name": {
+     "status": "in",
+     "value": "Thistlecomb Labs, Inc."
+    },
+    "bor.current_broker": {
+     "status": "missing",
+     "value": null
+    },
+    "bor.signer_name": {
+     "status": "in",
+     "value": "Mireille Quarshie"
+    },
+    "bor.signer_title": {
+     "status": "in",
+     "value": "CEO"
+    },
+    "bor.signed_letter": {
+     "status": "missing",
+     "value": null
+    },
+    "setup.waiting_period": {
+     "status": "in",
+     "value": "first of month after hire"
+    },
+    "payroll.tool": {
+     "status": "in",
+     "value": "Gusto"
+    },
+    "payroll.admin_name": {
+     "status": "in",
+     "value": "Tobiah Gilvane"
+    },
+    "payroll.admin_email": {
+     "status": "confirm",
+     "value": "payroll@thistlecomb.example"
+    },
+    "payroll.schedule": {
+     "status": "missing",
+     "value": null
+    },
+    "payroll.section125": {
+     "status": "held",
+     "value": "not sure"
+    },
+    "bor.group_numbers": {
+     "status": "in",
+     "value": {
+      "medical": "61MQ80473",
+      "dental": "61DQ80474",
+      "vision": "61VQ80475"
+     }
+    },
+    "setup.work_emails": {
+     "status": "blank",
+     "value": [
+      0,
+      1
+     ]
+    },
+    "setup.start_dates": {
+     "status": "in",
+     "value": null
+    },
+    "payroll.work_states": {
+     "status": "in",
+     "value": []
+    },
+    "setup.carriers_confirm": {
+     "status": "missing",
+     "value": null
+    },
+    "payroll.connected": {
+     "status": "missing",
+     "value": null
+    }
+   },
+   "stages": [
+    {
+     "n": 1,
+     "status": "open"
+    },
+    {
+     "n": 2,
+     "status": "open"
+    },
+    {
+     "n": 3,
+     "status": "open"
+    },
+    {
+     "n": 4,
+     "status": "open"
+    }
+   ]
+  }
+ }
+}

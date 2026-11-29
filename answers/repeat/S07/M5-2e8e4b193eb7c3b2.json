@@ -1,0 +1,28 @@
+{
+ "fingerprint": "2e8e4b193eb7c3b2",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked P and S through the cost audit",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 4,
+    "quote": "renewal is 2/1/27",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

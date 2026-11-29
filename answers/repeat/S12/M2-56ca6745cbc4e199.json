@@ -1,0 +1,68 @@
+{
+ "fingerprint": "56ca6745cbc4e199",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 15,
+    "quote": "Your group's renewal notice is below.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Thornwyck Health",
+    "line": 19,
+    "quote": "Carrier: Thornwyck Health",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 22,
+    "quote": "Plan year begins: 2027-03-01",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Fallowreach Systems, Inc.",
+    "line": 18,
+    "quote": "Employer: Fallowreach Systems, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical TWH8830215",
+    "line": 20,
+    "quote": "Medical group no.: TWH8830215",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision TWV4471906",
+    "line": 21,
+    "quote": "Vision group no.: TWV4471906",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Cobbleridge Benefits Group",
+    "line": 27,
+    "quote": "Account Manager, Cobbleridge Benefits Group",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

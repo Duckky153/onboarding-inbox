@@ -1,0 +1,111 @@
+{
+ "fingerprint": "579e3ae25ff75b44",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Clemency Dunsmore",
+    "line": 6,
+    "quote": "So the signer is Clemency Dunsmore, CEO.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 6,
+    "quote": "So the signer is Clemency Dunsmore, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "no",
+    "line": 8,
+    "quote": "We don't have a Section 125 document, never set one up.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 11,
+    "quote": "We renew first of March",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Honora",
+    "email": "honora@hazelbrine.example"
+   }
+  ],
+  "questions": [
+   {
+    "line": 12,
+    "quote": "What happens after I sign - do you send it to Cindervale or do I?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 11,
+    "quote": "We renew first of March"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 11,
+    "quote": "We renew first of March"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 9,
+    "quote": "I'll forward it then."
+   },
+   {
+    "request": "F2.3",
+    "status": "promised",
+    "line": 9,
+    "quote": "I'll forward it then."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "So the signer is Clemency Dunsmore, CEO."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "honora@hazelbrine.example"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "honora@hazelbrine.example"
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 8,
+    "quote": "We don't have a Section 125 document, never set one up."
+   },
+   {
+    "request": "F2.9",
+    "status": "answered",
+    "line": 8,
+    "quote": "We don't have a Section 125 document, never set one up."
+   }
+  ]
+ }
+}

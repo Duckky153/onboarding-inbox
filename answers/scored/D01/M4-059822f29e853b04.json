@@ -1,0 +1,81 @@
+{
+ "fingerprint": "059822f29e853b04",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Nikhil",
+    "line": 2,
+    "quote": "Nikhil is the signer on our side.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 3,
+    "quote": "Payroll runs every other Friday.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 4,
+    "quote": "not sure we have one, tbh.",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CO",
+    "line": 6,
+    "quote": "Rhys moved to Denver, CO last month",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Rhys",
+    "state": "CO"
+   }
+  ],
+  "questions": [
+   {
+    "line": 7,
+    "quote": "Can our part-time designer join, and which plan fits her?",
+    "kind": "advice"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 2,
+    "quote": "Nikhil is the signer on our side."
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 5,
+    "quote": "I'll send it when it is."
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 3,
+    "quote": "Payroll runs every other Friday."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 4,
+    "quote": "Section 125 doc: not sure we have one, tbh."
+   }
+  ]
+ }
+}

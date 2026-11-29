@@ -1,0 +1,84 @@
+{
+ "fingerprint": "a0518d30deb68dcf",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Hollinmere Health",
+    "line": 17,
+    "quote": "Your group coverage with Hollinmere Health renews on 2027-01-01.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 17,
+    "quote": "renews on 2027-01-01",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 13,
+    "quote": "Notice date: 09/29/2026",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Thistlecomb Labs, Inc.",
+    "line": 15,
+    "quote": "Dear Thistlecomb Labs, Inc.,",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical 61MQ80473",
+    "line": 20,
+    "quote": "Medical - group no. 61MQ80473",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental 61DQ80474",
+    "line": 21,
+    "quote": "Dental - group no. 61DQ80474",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision 61VQ80475",
+    "line": 22,
+    "quote": "Vision - group no. 61VQ80475",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 24,
+    "quote": "New hires are eligible on the first of the month following date of hire.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@thistlecomb.example",
+    "line": 6,
+    "quote": "payroll inbox: payroll@thistlecomb.example",
+    "sure": false,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

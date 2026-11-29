@@ -1,0 +1,462 @@
+{
+ "client": "O01",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "payroll.work_states",
+     "line": 2,
+     "text": "CA",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.w2_count",
+     "line": 2,
+     "text": "3 W-2 folks",
+     "value": 3,
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 4,
+     "text": "Feb 1, 2027",
+     "value": "2027-02-01",
+     "sure": false,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 5,
+     "text": "we should add vision while we're doing this?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.census",
+     "line": 1,
+     "text": "census",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_notice",
+     "line": 5,
+     "text": "renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-09-28"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 7,
+     "text": "Juniper Kite Labs, Inc.",
+     "value": "Juniper Kite Labs, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 8,
+     "text": "Medical group number: JKLM48291",
+     "value": "medical:JKLM48291",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 9,
+     "text": "Dental group number: JKDNT7731",
+     "value": "dental:JKDNT7731",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 10,
+     "text": "February 1, 2027",
+     "value": "2027-02-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 11,
+     "text": "the first of the month after hire",
+     "value": "first of month after hire",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "bor.current_broker",
+     "line": 1,
+     "text": "Harbor Fern Benefits",
+     "value": "Harbor Fern Benefits",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 1,
+     "line_end": 2,
+     "text": "Juniper Kite Labs, Inc.",
+     "value": "Juniper Kite Labs, Inc.",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 2,
+     "text": "Tove Solano",
+     "value": "Tove Solano",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 2,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 3,
+     "text": "Dental is JKDNT7731",
+     "value": "dental:JKDNT7731",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R2",
+     "ask": "current_broker",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R2",
+     "ask": "signer",
+     "status": "answered",
+     "line": 2
+    }
+   ]
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "audit.call_held",
+     "line": 1,
+     "text": "walked through the cost audit",
+     "value": "held",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 2,
+     "text": "could we add vision later if we decide to?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "payroll.tool",
+     "line": 1,
+     "text": "Rippling",
+     "value": "Rippling",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 1,
+     "text": "Arvid Rill",
+     "value": "Arvid Rill",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 2,
+     "text": "arvid@juniperkite.example",
+     "value": "arvid@juniperkite.example",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 2,
+     "text": "every other Friday",
+     "value": "every two weeks",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 3,
+     "text": "not sure",
+     "value": "not sure",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 3,
+     "text": "Would a new hire be covered",
+     "kind": "advice"
+    }
+   ],
+   "answers": [
+    {
+     "request": "R3",
+     "ask": "payroll_tool",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R3",
+     "ask": "admin_name",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R3",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 2
+    },
+    {
+     "request": "R3",
+     "ask": "section125",
+     "status": "answered",
+     "line": 3
+    }
+   ]
+  },
+  "M6": {
+   "facts": [
+    {
+     "fact": "bor.signed_letter",
+     "line": 2,
+     "text": "Signed by Tove Solano",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 2,
+     "text": "Tove Solano",
+     "value": "Tove Solano",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "carrier"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "current_broker"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.renewal_date",
+     "value": "2027-02-01"
+    }
+   ],
+   "two_answers": [],
+   "broker_line": true
+  },
+  {
+   "id": "R2",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "carrier"
+    },
+    {
+     "group": "current_broker"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "carrier"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R4",
+   "after": "M5",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "carrier"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": true
+  }
+ ],
+ "planted": [
+  {
+   "case": "unsure",
+   "fact": "audit.renewal_date",
+   "message": "M1"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M5"
+  },
+  {
+   "case": "s125_not_sure",
+   "fact": "payroll.section125",
+   "message": "M5"
+  },
+  {
+   "case": "missing",
+   "fact": "audit.carrier",
+   "message": null
+  },
+  {
+   "case": "missing",
+   "fact": "audit.employee_list",
+   "message": null
+  },
+  {
+   "case": "decoy:notice_date",
+   "fact": "audit.renewal_notice",
+   "message": "M2"
+  }
+ ]
+}

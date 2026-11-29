@@ -1,0 +1,39 @@
+{
+ "fingerprint": "465bb8295328ff46",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked O. and E. through the cost audit",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.4",
+    "status": "promised",
+    "line": 4,
+    "quote": "census still w/ Harrowgate, O. expects it next Fri"
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 4,
+    "quote": "census still w/ Harrowgate, O. expects it next Fri"
+   },
+   {
+    "request": "F3.1",
+    "status": "promised",
+    "line": 4,
+    "quote": "census still w/ Harrowgate, O. expects it next Fri"
+   }
+  ]
+ }
+}

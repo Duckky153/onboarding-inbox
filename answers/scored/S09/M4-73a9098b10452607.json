@@ -1,0 +1,135 @@
+{
+ "fingerprint": "73a9098b10452607",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Odessa Wrenfield",
+    "line": 5,
+    "quote": "Signer for the broker letter is me, Odessa Wrenfield, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "Signer for the broker letter is me, Odessa Wrenfield, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 6,
+    "quote": "coverage starts the 1st of the month after they're hired",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Eulalie Ketteridge",
+    "line": 9,
+    "quote": "Eulalie Ketteridge runs it.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "eulalie@kelderwick.example",
+    "line": 9,
+    "quote": "Use eulalie@kelderwick.example for that.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 10,
+    "quote": "He's in Pasadena",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 10,
+    "name": "Ansgar",
+    "state": "CA"
+   }
+  ],
+  "questions": [
+   {
+    "line": 15,
+    "quote": "Can she be added to our medical plan?",
+    "kind": "advice"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 5,
+    "quote": "Signer for the broker letter is me, Odessa Wrenfield, CEO."
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "Signer for the broker letter is me, Odessa Wrenfield, CEO."
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 6,
+    "quote": "coverage starts the 1st of the month after they're hired"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 6,
+    "quote": "coverage starts the 1st of the month after they're hired"
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 10,
+    "quote": "He's in Pasadena"
+   },
+   {
+    "request": "F1.4",
+    "status": "promised",
+    "line": 12,
+    "quote": "she says I'll have it by next Friday"
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 12,
+    "quote": "she says I'll have it by next Friday"
+   }
+  ]
+ }
+}

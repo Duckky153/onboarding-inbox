@@ -1,0 +1,79 @@
+{
+ "fingerprint": "b6c6c54eea306372",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Lindenholm Health Plans",
+    "line": 17,
+    "quote": "Lindenholm Health Plans",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 17,
+    "quote": "renews on 1 Feb 2027",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Renewal notice below",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Ombrevale Labs, Inc.",
+    "line": 14,
+    "quote": "Ombrevale Labs, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical LH58830214",
+    "line": 20,
+    "quote": "group no. LH58830214",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision LV58830219",
+    "line": 21,
+    "quote": "group no. LV58830219",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 3,
+    "quote": "Renewal notice below"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 14,
+    "quote": "Ombrevale Labs, Inc."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 20,
+    "quote": "group no. LH58830214"
+   }
+  ]
+ }
+}

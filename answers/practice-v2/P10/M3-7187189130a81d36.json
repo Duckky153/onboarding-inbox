@@ -1,0 +1,80 @@
+{
+ "fingerprint": "7187189130a81d36",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 10,
+    "quote": "we're on Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 10,
+    "quote": "pay runs every other Friday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@ostlewick.example",
+    "line": 11,
+    "quote": "payroll@ostlewick.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "no",
+    "line": 12,
+    "quote": "Section 125: no plan doc, we never set one up",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 4,
+    "quote": "San Diego",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 4,
+    "name": "Leocadia Tregarthen",
+    "state": "CA",
+    "type": "w2",
+    "email": "leocadia@ostlewick.example"
+   },
+   {
+    "line": 5,
+    "name": "Anselm Haverkamp",
+    "state": "CA",
+    "type": "w2",
+    "email": "anselm@ostlewick.example"
+   },
+   {
+    "line": 6,
+    "name": "Ilaria Selvaggio",
+    "state": "CA",
+    "type": "w2",
+    "email": "ilaria@ostlewick.example"
+   },
+   {
+    "line": 7,
+    "name": "Torvald Ingleby",
+    "state": "CA",
+    "email": "torvald@ostlewick.example"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

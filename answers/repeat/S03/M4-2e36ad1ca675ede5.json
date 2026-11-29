@@ -1,0 +1,87 @@
+{
+ "fingerprint": "2e36ad1ca675ede5",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Meriel Achterkamp",
+    "line": 5,
+    "quote": "The broker letter signer will be me, Meriel Achterkamp, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "The broker letter signer will be me, Meriel Achterkamp, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 6,
+    "quote": "Attached the census, Wexcombe finally sent it this afternoon.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Oswin",
+    "email": "oswin@tessellane.example"
+   }
+  ],
+  "questions": [
+   {
+    "line": 12,
+    "quote": "Is a PDF of the census ok, or do you need it as a spreadsheet?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F3.1",
+    "status": "answered",
+    "line": 6,
+    "quote": "Attached the census, Wexcombe finally sent it this afternoon."
+   },
+   {
+    "request": "F3.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "The broker letter signer will be me, Meriel Achterkamp, CEO."
+   },
+   {
+    "request": "F3.3",
+    "status": "answered",
+    "line": 7,
+    "quote": "Oswin's work email is set up again: oswin@tessellane.example"
+   },
+   {
+    "request": "F3.4",
+    "status": "promised",
+    "line": 10,
+    "quote": "I'll send it over once he's found it."
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan document."
+   }
+  ]
+ }
+}

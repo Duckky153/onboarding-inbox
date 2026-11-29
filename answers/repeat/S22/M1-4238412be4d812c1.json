@@ -1,0 +1,44 @@
+{
+ "fingerprint": "4238412be4d812c1",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "23",
+    "line": 6,
+    "quote": "23 of us on W-2 right now",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Xiomara Huerta",
+    "line": 8,
+    "quote": "Xiomara Huerta (cc'd) is our head of ops and runs payroll.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Dariusz Wozniak",
+    "line": 11,
+    "quote": "Dariusz Wozniak, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 11,
+    "quote": "Dariusz Wozniak, CEO",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

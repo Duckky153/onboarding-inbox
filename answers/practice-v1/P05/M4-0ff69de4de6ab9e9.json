@@ -1,0 +1,17 @@
+{
+ "fingerprint": "0ff69de4de6ab9e9",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 1,
+    "quote": "can our 2 contractors get on the medical plan with everyone else?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

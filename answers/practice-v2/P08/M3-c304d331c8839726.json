@@ -1,0 +1,17 @@
+{
+ "fingerprint": "c304d331c8839726",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "should we put them on a cheaper tier and keep the current plan just for folks with kids?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

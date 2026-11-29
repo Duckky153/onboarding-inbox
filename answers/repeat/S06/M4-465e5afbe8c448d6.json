@@ -1,0 +1,71 @@
+{
+ "fingerprint": "465e5afbe8c448d6",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 5,
+    "quote": "Gorsedale's census file came in Friday, it's attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "Gorsedale's census file came in Friday, it's attached."
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "Gorsedale's census file came in Friday, it's attached."
+   },
+   {
+    "request": "F3.1",
+    "status": "answered",
+    "line": 5,
+    "quote": "Gorsedale's census file came in Friday, it's attached."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F3.3",
+    "status": "promised",
+    "line": 9,
+    "quote": "has on file and I'll confirm once they answer."
+   }
+  ]
+ }
+}

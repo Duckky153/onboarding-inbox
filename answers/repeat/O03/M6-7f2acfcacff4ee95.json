@@ -1,0 +1,121 @@
+{
+ "fingerprint": "7f2acfcacff4ee95",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Seren",
+    "line": 1,
+    "quote": "Seren is signing as CEO",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 1,
+    "quote": "Seren is signing as CEO",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 2,
+    "quote": "The notice says January 1, 2027, so that's firm.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Rippling",
+    "line": 3,
+    "quote": "Payroll is Rippling",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Ilan",
+    "line": 3,
+    "quote": "I handle it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "ilan@pebblekite.example",
+    "line": 3,
+    "quote": "ilan@pebblekite.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 4,
+    "quote": "Every other Friday.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 4,
+    "quote": "Section 125, not sure yet.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 5,
+    "quote": "Census attached.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 5,
+    "quote": "Could you tell me if the dental",
+    "kind": "advice"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F4.1",
+    "status": "answered",
+    "line": 2,
+    "quote": "The notice says January 1, 2027, so that's firm."
+   },
+   {
+    "request": "F4.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "Census attached."
+   },
+   {
+    "request": "F4.6",
+    "status": "answered",
+    "line": 3,
+    "quote": "Payroll is Rippling; I handle it, ilan@pebblekite.example."
+   },
+   {
+    "request": "F4.7",
+    "status": "answered",
+    "line": 4,
+    "quote": "Every other Friday."
+   },
+   {
+    "request": "F4.8",
+    "status": "answered",
+    "line": 4,
+    "quote": "Section 125, not sure yet."
+   }
+  ]
+ }
+}

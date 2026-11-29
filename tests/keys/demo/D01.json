@@ -1,0 +1,563 @@
+{
+ "client": "D01",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 2,
+     "text": "~14 of us",
+     "value": 14,
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 2,
+     "text": "Bay Area",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 2,
+     "text": "Phoenix",
+     "value": "AZ",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 3,
+     "text": "Seattle",
+     "value": "WA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 4,
+     "text": "Sablecrest",
+     "value": "Sablecrest",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 4,
+     "text": "Jan",
+     "value": "2027-01-01",
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 5,
+     "text": "Gusto",
+     "value": "Gusto",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 5,
+     "text": "Noor",
+     "value": "Noor",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 6,
+     "text": "Honestly, are we better off on an HSA plan?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_date",
+     "line": 1,
+     "text": "Feb 1",
+     "value": "2027-02-01",
+     "sure": true,
+     "kind": "correction"
+    },
+    {
+     "fact": "audit.renewal_notice",
+     "line": 5,
+     "text": "renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-11-02"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 7,
+     "text": "Sablecrest Health Plan",
+     "value": "Sablecrest Health Plan",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 7,
+     "text": "QUILLMONT LABS INC",
+     "value": "QUILLMONT LABS INC",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 8,
+     "text": "02/01/2027",
+     "value": "2027-02-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 9,
+     "text": "Medical: group no. SHM402276",
+     "value": "medical:SHM402276",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 10,
+     "text": "Dental: group no. SHD918830",
+     "value": "dental:SHD918830",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 11,
+     "text": "1st of the month after 30 days",
+     "value": "first of month after 30 days",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 13,
+     "text": "Fernhollow Benefits",
+     "value": "Fernhollow Benefits",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "audit.census",
+     "line": 2,
+     "text": "Census file attached",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 3,
+     "text": "noor@quillmont.example",
+     "value": "noor@quillmont.example",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 5,
+     "name": "Nikhil Sato",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "nikhil@quillmont.example"
+    },
+    {
+     "line": 6,
+     "name": "Noor Sadeghpour",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "noor@quillmont.example"
+    },
+    {
+     "line": 7,
+     "name": "Ilse Varga",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ilse@quillmont.example"
+    },
+    {
+     "line": 8,
+     "name": "Corwin Abeyta",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "corwin@quillmont.example"
+    },
+    {
+     "line": 9,
+     "name": "Saoirse Nakashima",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "saoirse@quillmont.example"
+    },
+    {
+     "line": 10,
+     "name": "Anika Pellerin",
+     "state": "AZ",
+     "type": "w2",
+     "start_date": null,
+     "email": "anika@quillmont.example"
+    },
+    {
+     "line": 11,
+     "name": "Benedikt Mbatha",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "benedikt@quillmont.example"
+    },
+    {
+     "line": 12,
+     "name": "Thandi Rasmussen",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "thandi@quillmont.example"
+    },
+    {
+     "line": 13,
+     "name": "Pilar Iwasaki",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "pilar@quillmont.example"
+    },
+    {
+     "line": 14,
+     "name": "Rhys Wendt",
+     "state": "WA",
+     "type": "w2",
+     "start_date": null,
+     "email": "rhys@quillmont.example"
+    },
+    {
+     "line": 15,
+     "name": "Idris Zeller",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "idris@quillmont.example"
+    },
+    {
+     "line": 16,
+     "name": "Beatrix Nwosu",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "beatrix@quillmont.example"
+    },
+    {
+     "line": 17,
+     "name": "Kaveh Brannigan",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "kaveh@quillmont.example"
+    },
+    {
+     "line": 18,
+     "name": "Linnea Cordero",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "linnea@quillmont.example"
+    },
+    {
+     "line": 19,
+     "name": "Hana Diaz",
+     "state": "CA",
+     "type": "w2",
+     "start_date": "2026-12-01",
+     "email": null
+    },
+    {
+     "line": 20,
+     "name": "Mattias Ybarra",
+     "state": "CA",
+     "type": "w2",
+     "start_date": "2026-12-01",
+     "email": "mattias@quillmont.example"
+    },
+    {
+     "line": 21,
+     "name": "Xenia Koval",
+     "state": null,
+     "type": "contractor",
+     "start_date": null,
+     "email": "xenia@quillmont.example"
+    }
+   ],
+   "questions": [],
+   "answers": []
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "bor.signer_name",
+     "line": 2,
+     "text": "Nikhil",
+     "value": "Nikhil",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 3,
+     "text": "every other Friday",
+     "value": "every two weeks",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 4,
+     "text": "not sure",
+     "value": "not sure",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 6,
+     "text": "Denver, CO",
+     "value": "CO",
+     "sure": true,
+     "kind": "correction"
+    }
+   ],
+   "employees": [
+    {
+     "line": 6,
+     "name": "Rhys Wendt",
+     "state": "CO"
+    }
+   ],
+   "questions": [
+    {
+     "line": 7,
+     "text": "Can our part-time designer join, and which plan fits her?",
+     "kind": "advice"
+    }
+   ],
+   "answers": [
+    {
+     "request": "R1",
+     "ask": "signer",
+     "status": "answered",
+     "line": 2
+    },
+    {
+     "request": "R1",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R1",
+     "ask": "section125",
+     "status": "answered",
+     "line": 4
+    },
+    {
+     "request": "R1",
+     "ask": "work_emails",
+     "status": "promised",
+     "line": 5
+    }
+   ]
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "audit.call_held",
+     "line": 2,
+     "text": "Walked Nikhil and Noor through the cost audit",
+     "value": "held",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 3,
+     "text": "Nikhil",
+     "value": "Nikhil",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 3,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 4,
+     "text": "When do people get new ID cards?",
+     "kind": "setup"
+    }
+   ],
+   "answers": []
+  },
+  "M6": {
+   "facts": [
+    {
+     "fact": "bor.signed_letter",
+     "line": 2,
+     "text": "Signed by Nikhil Sato",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "signer"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Hana Diaz"
+     ]
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": true
+  },
+  {
+   "id": "R2",
+   "after": "M5",
+   "asks": [
+    {
+     "group": "work_emails",
+     "names": [
+      "Hana Diaz"
+     ]
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": true
+  }
+ ],
+ "planted": [
+  {
+   "case": "unsure",
+   "fact": "audit.w2_count",
+   "message": "M1"
+  },
+  {
+   "case": "unsure",
+   "fact": "audit.renewal_date",
+   "message": "M1"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "corrected",
+   "fact": "audit.renewal_date",
+   "message": "M2"
+  },
+  {
+   "case": "notice_date",
+   "fact": "audit.renewal_date",
+   "message": "M2"
+  },
+  {
+   "case": "broker_contact",
+   "fact": null,
+   "message": "M2"
+  },
+  {
+   "case": "quoted_old",
+   "fact": "audit.renewal_date",
+   "message": "M2"
+  },
+  {
+   "case": "missing",
+   "fact": "setup.work_emails",
+   "message": "M3"
+  },
+  {
+   "case": "partial_reply",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "corrected",
+   "fact": "payroll.work_states",
+   "message": "M4"
+  },
+  {
+   "case": "s125_not_sure",
+   "fact": "payroll.section125",
+   "message": "M4"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "fact_elsewhere",
+   "fact": "bor.signer_title",
+   "message": "M5"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M5"
+  }
+ ]
+}

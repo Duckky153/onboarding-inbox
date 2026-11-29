@@ -1,0 +1,26 @@
+{
+ "fingerprint": "f89b1c4b2320555f",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked them through the cost audit, built on the Tamberlin renewal M. forwarded",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 6,
+    "quote": "does the letter have to wait on the legal name, or can we fix that later?",
+    "kind": "setup"
+   }
+  ],
+  "requests": []
+ }
+}

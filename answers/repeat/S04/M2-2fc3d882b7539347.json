@@ -1,0 +1,76 @@
+{
+ "fingerprint": "2fc3d882b7539347",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Marrowfield Health Plan",
+    "line": 18,
+    "quote": "Carrier: Marrowfield Health Plan",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 21,
+    "quote": "Renewal date: 01/01/2027",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "the renewal email from our broker is below and the full PDF is attached",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Dovecrest Software, Inc.",
+    "line": 17,
+    "quote": "Employer: Dovecrest Software, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical MFH204177",
+    "line": 19,
+    "quote": "Medical, group number MFH204177",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental DN58219",
+    "line": 20,
+    "quote": "Dental, group number DN58219",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Kittering Benefit Advisors",
+    "line": 30,
+    "quote": "Kittering Benefit Advisors",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 22,
+    "quote": "New hire eligibility: first of the month following date of hire",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

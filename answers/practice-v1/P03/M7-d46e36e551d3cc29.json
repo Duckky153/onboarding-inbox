@@ -1,0 +1,20 @@
+{
+ "fingerprint": "d46e36e551d3cc29",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M7",
+  "facts": [
+   {
+    "fact": "bor.signed_letter",
+    "value": "received",
+    "line": 1,
+    "quote": "All parties have signed.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

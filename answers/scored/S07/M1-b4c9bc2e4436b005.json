@@ -1,0 +1,74 @@
+{
+ "fingerprint": "b4c9bc2e4436b005",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "16",
+    "line": 5,
+    "quote": "16 of us on W-2 today",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Wychbourne Health",
+    "line": 7,
+    "quote": "with Wychbourne Health I think",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 8,
+    "quote": "renews March 1st",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Deel",
+    "line": 9,
+    "quote": "payroll is Deel",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Svea Barandiaran",
+    "line": 9,
+    "quote": "Svea Barandiaran (cc'd) runs it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 6,
+    "quote": "13 in the Bay Area",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 6,
+    "quote": "3 in the Raleigh area",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 15,
+    "quote": "is it normal for a renewal to come in this much higher, or should we push back?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

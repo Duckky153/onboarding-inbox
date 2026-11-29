@@ -1,0 +1,146 @@
+{
+  "client": "S09",
+  "messages": {
+    "M1": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 5, "text": "3 of us", "value": 3, "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 5, "text": "Los Angeles", "value": "CA", "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 6, "text": "Portland", "value": "OR", "sure": true, "kind": "new"},
+        {"fact": "audit.carrier", "line": 7, "text": "Verrowell", "value": "Verrowell", "sure": false, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 8, "text": "Feb 1", "value": "2027-02-01", "sure": true, "kind": "new"},
+        {"fact": "bor.current_broker", "line": 9, "text": "Harrowgate Benefit Partners", "value": "Harrowgate Benefit Partners", "sure": true, "kind": "new"},
+        {"fact": "payroll.tool", "line": 10, "text": "ADP", "value": "ADP", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_name", "line": 10, "text": "Ansgar Quenby", "value": "Ansgar Quenby", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {"fact": "audit.renewal_notice", "line": 9, "text": "renewal notice", "value": "received", "sure": true, "kind": "new", "date": "2026-10-13"},
+        {"fact": "audit.carrier", "line": 14, "text": "Verrowell Health", "value": "Verrowell Health", "sure": true, "kind": "same"},
+        {"fact": "audit.renewal_date", "line": 14, "text": "February 1, 2027", "value": "2027-02-01", "sure": true, "kind": "same"},
+        {"fact": "bor.legal_name", "line": 16, "text": "Kelderwick Labs, Inc.", "value": "Kelderwick Labs, Inc.", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 17, "text": "Medical group number: VRW448120", "value": "medical:VRW448120", "sure": true, "kind": "new"},
+        {"fact": "bor.current_broker", "line": 24, "text": "Harrowgate Benefit Partners", "value": "Harrowgate Benefit Partners", "sure": true, "kind": "same"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {"request": "R1", "ask": "renewal_notice", "status": "answered", "line": 1},
+        {"request": "R1", "ask": "carrier", "status": "answered", "line": 14},
+        {"request": "R1", "ask": "legal_name", "status": "answered", "line": 16},
+        {"request": "R1", "ask": "group_numbers", "status": "answered", "line": 17}
+      ]
+    },
+    "M3": {
+      "facts": [
+        {"fact": "payroll.admin_name", "line": 1, "text": "Eulalie Ketteridge", "value": "Eulalie Ketteridge", "sure": true, "kind": "new"},
+        {"fact": "payroll.tool", "line": 1, "text": "ADP", "value": "ADP", "sure": true, "kind": "same"},
+        {"fact": "payroll.schedule", "line": 9, "text": "every other Friday", "value": "every two weeks", "sure": true, "kind": "new"},
+        {"fact": "setup.waiting_period", "line": 10, "text": "the 1st of the month after they start", "value": "first of month after hire", "sure": false, "kind": "new"}
+      ],
+      "employees": [
+        {"line": 5, "name": "Odessa Wrenfield", "state": "CA", "type": "w2", "start_date": null, "email": "odessa@kelderwick.example"},
+        {"line": 6, "name": "Ansgar Quenby", "state": "CA", "type": "w2", "start_date": null, "email": "ansgar@kelderwick.example"},
+        {"line": 7, "name": "Eulalie Ketteridge", "state": "CA", "type": "w2", "start_date": null, "email": "eulalie@kelderwick.example"}
+      ],
+      "questions": [],
+      "answers": [
+        {"request": "R1", "ask": "employee_list", "status": "answered", "line": 4},
+        {"request": "R1", "ask": "waiting_period", "status": "answered", "line": 10},
+        {"request": "R1", "ask": "schedule", "status": "answered", "line": 9}
+      ]
+    },
+    "M4": {
+      "facts": [
+        {"fact": "bor.signer_name", "line": 5, "text": "Odessa Wrenfield", "value": "Odessa Wrenfield", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_title", "line": 5, "text": "CEO", "value": "CEO", "sure": true, "kind": "new"},
+        {"fact": "setup.waiting_period", "line": 6, "text": "the 1st of the month after they're hired", "value": "first of month after hire", "sure": true, "kind": "same"},
+        {"fact": "payroll.section125", "line": 8, "text": "yes", "value": "yes", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_name", "line": 9, "text": "Eulalie Ketteridge", "value": "Eulalie Ketteridge", "sure": true, "kind": "same"},
+        {"fact": "payroll.admin_email", "line": 9, "text": "eulalie@kelderwick.example", "value": "eulalie@kelderwick.example", "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 10, "text": "Pasadena", "value": "CA", "sure": true, "kind": "correction"}
+      ],
+      "employees": [],
+      "questions": [
+        {"line": 15, "text": "Can she be added to our medical plan?", "kind": "advice"}
+      ],
+      "answers": [
+        {"request": "R2", "ask": "signer", "status": "answered", "line": 5},
+        {"request": "R2", "ask": "waiting_period", "status": "answered", "line": 6},
+        {"request": "R2", "ask": "section125", "status": "answered", "line": 8},
+        {"request": "R2", "ask": "admin_name", "status": "answered", "line": 9},
+        {"request": "R2", "ask": "employee_list", "status": "answered", "line": 10},
+        {"request": "R2", "ask": "census", "status": "promised", "line": 12}
+      ]
+    },
+    "M5": {
+      "facts": [
+        {"fact": "audit.call_held", "line": 3, "text": "walked O. and E. through the cost audit", "value": "held", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M1",
+      "asks": [
+        {"group": "employee_list"},
+        {"group": "renewal_notice"},
+        {"group": "census"},
+        {"group": "legal_name"},
+        {"group": "group_numbers", "line": "medical"},
+        {"group": "signer"},
+        {"group": "waiting_period"},
+        {"group": "admin_email"},
+        {"group": "schedule"},
+        {"group": "section125"}
+      ],
+      "confirm": [
+        {"fact": "audit.carrier", "value": "Verrowell"}
+      ],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M3",
+      "asks": [
+        {"group": "census"},
+        {"group": "signer"},
+        {"group": "section125"}
+      ],
+      "confirm": [
+        {"fact": "setup.waiting_period", "value": "first of month after hire"}
+      ],
+      "two_answers": [
+        {"fact": "payroll.work_states", "values": ["OR", "CA"]},
+        {"fact": "payroll.admin_name", "values": ["Ansgar Quenby", "Eulalie Ketteridge"]}
+      ],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M4",
+      "asks": [
+        {"group": "census"}
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": true
+    }
+  ],
+  "planted": [
+    {"case": "missing", "fact": "audit.census", "message": null},
+    {"case": "unsure", "fact": "setup.waiting_period", "message": "M3"},
+    {"case": "unsure", "fact": "audit.carrier", "message": "M1"},
+    {"case": "two_answers", "fact": "payroll.work_states", "message": "M3"},
+    {"case": "two_answers", "fact": "payroll.admin_name", "message": "M3"},
+    {"case": "advice", "fact": null, "message": "M4"}
+  ]
+}

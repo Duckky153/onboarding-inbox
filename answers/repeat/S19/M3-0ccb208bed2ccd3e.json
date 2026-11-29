@@ -1,0 +1,88 @@
+{
+ "fingerprint": "0ccb208bed2ccd3e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.tool",
+    "value": "Rippling",
+    "line": 12,
+    "quote": "Payroll's in Rippling",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 12,
+    "quote": "we pay every other Friday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@thornquill.example",
+    "line": 13,
+    "quote": "payroll@thornquill.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "no",
+    "line": 14,
+    "quote": "On Section 125: no, we don't have a plan document for one.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 6,
+    "quote": "San Francisco",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Ianthe Marchbank",
+    "state": "CA",
+    "type": "w2",
+    "email": "ianthe@thornquill.example"
+   },
+   {
+    "line": 7,
+    "name": "Owain Etheridge",
+    "state": "CA",
+    "type": "w2",
+    "email": "owain@thornquill.example"
+   },
+   {
+    "line": 8,
+    "name": "Perrine Gallowhill",
+    "state": "CA",
+    "type": "w2",
+    "email": "perrine@thornquill.example"
+   },
+   {
+    "line": 9,
+    "name": "Saverio Lutterell",
+    "state": "CA",
+    "type": "contractor",
+    "email": "saverio@thornquill.example"
+   },
+   {
+    "line": 10,
+    "name": "Dilys Ackroyd",
+    "state": "CA",
+    "type": "contractor",
+    "email": "dilys@thornquill.example"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

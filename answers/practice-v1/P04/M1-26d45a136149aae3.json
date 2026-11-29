@@ -1,0 +1,68 @@
+{
+ "fingerprint": "26d45a136149aae3",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "9",
+    "line": 5,
+    "quote": "9 W-2 employees",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Penwarren",
+    "line": 7,
+    "quote": "medical only, through Penwarren",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 7,
+    "quote": "renews 4/1/27",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Deel",
+    "line": 8,
+    "quote": "payroll is Deel",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 8,
+    "quote": "every other Friday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Ludovic Rautio",
+    "line": 8,
+    "quote": "Ludovic Rautio (cc'd) runs it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "UT",
+    "line": 6,
+    "quote": "two people who work remotely from Utah",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

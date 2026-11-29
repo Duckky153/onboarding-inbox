@@ -1,0 +1,109 @@
+{
+ "fingerprint": "9fc53a975d589c73",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 5,
+    "quote": "Attached is the Wychbourne renewal letter, dated 10/29/26.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 6,
+    "quote": "The census is attached too, our old broker sent it this morning",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical WYH5520718",
+    "line": 7,
+    "quote": "Medical group number is WYH5520718",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 8,
+    "name": "Hamza",
+    "email": "hamza@larkspan.example"
+   }
+  ],
+  "questions": [
+   {
+    "line": 12,
+    "quote": "Should the NC people be on a different plan from the Bay Area folks?",
+    "kind": "advice"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "Attached is the Wychbourne renewal letter, dated 10/29/26."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 5,
+    "quote": "Attached is the Wychbourne renewal letter, dated 10/29/26."
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 6,
+    "quote": "The census is attached too, our old broker sent it this morning"
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 6,
+    "quote": "The census is attached too, our old broker sent it this morning"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "Medical group number is WYH5520718"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 7,
+    "quote": "Medical group number is WYH5520718"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 8,
+    "quote": "Hamza's work email exists now: hamza@larkspan.example"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 8,
+    "quote": "Hamza's work email exists now: hamza@larkspan.example"
+   },
+   {
+    "request": "F1.6",
+    "status": "promised",
+    "line": 9,
+    "quote": "Perdita has the signed contract, I'll get it off her."
+   },
+   {
+    "request": "F2.4",
+    "status": "promised",
+    "line": 9,
+    "quote": "Perdita has the signed contract, I'll get it off her."
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "fingerprint": "490ce747a5c09f38",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Coastmere",
+    "line": 15,
+    "quote": "Your group coverage with Coastmere Health Plan renews on 2027-05-01.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-05-01",
+    "line": 15,
+    "quote": "renews on 2027-05-01",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Renewal notice is below and the full renewal PDF is attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Lindgrove Instruments, Inc.",
+    "line": 13,
+    "quote": "Lindgrove Instruments, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical CM4072158",
+    "line": 18,
+    "quote": "Medical - group no. CM4072158",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental CD7715043",
+    "line": 19,
+    "quote": "Dental - group no. CD7715043",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 21,
+    "quote": "coverage starts on the first of the month after 30 days of employment",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

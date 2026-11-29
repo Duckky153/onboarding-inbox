@@ -1,0 +1,180 @@
+{
+ "fingerprint": "a5708dd20da4d55e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "15",
+    "line": 23,
+    "quote": "That's 15 W-2, no contractors at the moment.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 24,
+    "quote": "Payroll runs on the 1st and 15th.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 25,
+    "quote": "New hires get medical from the first of the month after their start date.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 7,
+    "quote": "Oakland",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "MA",
+    "line": 20,
+    "quote": "Somerville, MA",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 21,
+    "quote": "Arlington, VA",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Albrecht Applegarth",
+    "state": "CA",
+    "type": "w2",
+    "email": "albrecht@tarnhollow.example"
+   },
+   {
+    "line": 8,
+    "name": "Melisande Northcott",
+    "state": "CA",
+    "type": "w2",
+    "email": "mel@tarnhollow.example"
+   },
+   {
+    "line": 9,
+    "name": "Katalin Ingersoll",
+    "state": "CA",
+    "type": "w2",
+    "email": "katalin@tarnhollow.example"
+   },
+   {
+    "line": 10,
+    "name": "Reinhold Zamorano",
+    "state": "CA",
+    "type": "w2",
+    "email": "reinhold@tarnhollow.example"
+   },
+   {
+    "line": 11,
+    "name": "Annelie Kincaid",
+    "state": "CA",
+    "email": "annelie@tarnhollow.example"
+   },
+   {
+    "line": 12,
+    "name": "Dietrich Yablonski",
+    "state": "CA",
+    "email": "dietrich@tarnhollow.example"
+   },
+   {
+    "line": 13,
+    "name": "Florentyna Coldwell",
+    "state": "CA",
+    "type": "w2",
+    "email": "florentyna@tarnhollow.example"
+   },
+   {
+    "line": 14,
+    "name": "Ildiko Kowalewski",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 15,
+    "name": "Jadwiga Prendergast",
+    "state": "CA",
+    "email": "jadwiga@tarnhollow.example"
+   },
+   {
+    "line": 16,
+    "name": "Nadezhda Wexley",
+    "state": "CA",
+    "type": "w2",
+    "email": "nadezhda@tarnhollow.example"
+   },
+   {
+    "line": 17,
+    "name": "Sebastiano Holmgren",
+    "state": "CA",
+    "email": "sebastiano@tarnhollow.example"
+   },
+   {
+    "line": 18,
+    "name": "Benedikta Gundersen",
+    "state": "CA",
+    "type": "w2",
+    "email": "benedikta@tarnhollow.example"
+   },
+   {
+    "line": 19,
+    "name": "Silvester Underhill",
+    "state": "MA",
+    "type": "w2",
+    "email": "silvester@tarnhollow.example"
+   },
+   {
+    "line": 20,
+    "name": "Vespera Trelawney",
+    "state": "MA",
+    "type": "w2",
+    "email": "vespera@tarnhollow.example"
+   },
+   {
+    "line": 21,
+    "name": "Gottfried Iverson",
+    "state": "VA",
+    "type": "w2",
+    "email": "gottfried@tarnhollow.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Roster below, pulled this morning."
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 25,
+    "quote": "New hires get medical from the first of the month after their start date."
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 24,
+    "quote": "Payroll runs on the 1st and 15th."
+   }
+  ]
+ }
+}

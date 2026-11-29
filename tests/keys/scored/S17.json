@@ -1,0 +1,485 @@
+{
+  "client": "S17",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "bor.current_broker",
+          "line": 3,
+          "text": "Calderbank Benefit Partners",
+          "value": "Calderbank Benefit Partners",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.w2_count",
+          "line": 6,
+          "text": "six of us on W-2",
+          "value": 6,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 7,
+          "text": "Coastmere",
+          "value": "Coastmere",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 7,
+          "text": "1 May 2027",
+          "value": "2027-05-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 8,
+          "text": "Bay Area",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 8,
+          "text": "Reno",
+          "value": "NV",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 9,
+          "text": "Rippling",
+          "value": "Rippling",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.schedule",
+          "line": 9,
+          "text": "every other Friday",
+          "value": "every two weeks",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.renewal_notice",
+          "line": 11,
+          "text": "Group renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-10-26"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 13,
+          "text": "Lindgrove Instruments, Inc.",
+          "value": "Lindgrove Instruments, Inc.",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 15,
+          "text": "Coastmere Health Plan",
+          "value": "Coastmere Health Plan",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 15,
+          "text": "2027-05-01",
+          "value": "2027-05-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 18,
+          "text": "Medical - group no. CM4072158",
+          "value": "medical:CM4072158",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 19,
+          "text": "Dental - group no. CD7715043",
+          "value": "dental:CD7715043",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 21,
+          "text": "the first of the month after 30 days",
+          "value": "first of month after 30 days",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "payroll.admin_name",
+          "line": 16,
+          "text": "Romilda Tennick",
+          "value": "Romilda Tennick",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 6,
+          "name": "Nadira Pemberthy",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "nadira@lindgrove.example"
+        },
+        {
+          "line": 7,
+          "name": "Auberon Valcourt",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "auberon@lindgrove.example"
+        },
+        {
+          "line": 8,
+          "name": "Ferris Quarrie",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "ferris@lindgrove.example"
+        },
+        {
+          "line": 9,
+          "name": "Clio Nygaard",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "clio@lindgrove.example"
+        },
+        {
+          "line": 10,
+          "name": "Bertil Scholes",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "bertil@lindgrove.example"
+        },
+        {
+          "line": 11,
+          "name": "Jarrah Maffei",
+          "state": "NV",
+          "type": "w2",
+          "start_date": null,
+          "email": "jarrah@lindgrove.example"
+        },
+        {
+          "line": 12,
+          "name": "Sabeen Albescu",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "employee_list",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R1",
+          "ask": "census",
+          "status": "promised",
+          "line": 19
+        },
+        {
+          "request": "R1",
+          "ask": "admin_name",
+          "status": "answered",
+          "line": 16
+        }
+      ]
+    },
+    "M4": {
+      "facts": [],
+      "employees": [],
+      "questions": [
+        {
+          "line": 2,
+          "text": "is it smarter to stay with our current carrier at renewal or shop around this time?",
+          "kind": "advice"
+        }
+      ],
+      "answers": []
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "audit.census",
+          "line": 3,
+          "text": "census attached",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 5,
+          "text": "Nadira Pemberthy",
+          "value": "Nadira Pemberthy",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 5,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 6,
+          "text": "yes",
+          "value": "yes",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.schedule",
+          "line": 11,
+          "text": "twice a month",
+          "value": "twice a month",
+          "sure": true,
+          "kind": "correction"
+        }
+      ],
+      "employees": [
+        {
+          "line": 7,
+          "name": "Sabeen Albescu",
+          "email": "sabeen@lindgrove.example"
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "census",
+          "status": "answered",
+          "line": 3
+        },
+        {
+          "request": "R2",
+          "ask": "signer",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R2",
+          "ask": "work_emails",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R2",
+          "ask": "start_dates",
+          "status": "promised",
+          "line": 8
+        },
+        {
+          "request": "R2",
+          "ask": "section125",
+          "status": "answered",
+          "line": 6
+        }
+      ]
+    },
+    "M6": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked Nadira and Ferris through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 4,
+          "text": "can Jarrah stay on our plan even though he's out of state?",
+          "kind": "advice"
+        }
+      ],
+      "answers": []
+    },
+    "M7": {
+      "facts": [
+        {
+          "fact": "bor.signed_letter",
+          "line": 2,
+          "text": "Signed by Auberon Valcourt",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 2,
+          "text": "Auberon Valcourt",
+          "value": "Auberon Valcourt",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "admin_name"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Sabeen Albescu"
+          ]
+        },
+        {
+          "group": "start_dates",
+          "names": [
+            "Sabeen Albescu"
+          ]
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": true
+    },
+    {
+      "id": "R3",
+      "after": "M5",
+      "asks": [
+        {
+          "group": "start_dates",
+          "names": [
+            "Sabeen Albescu"
+          ]
+        },
+        {
+          "group": "admin_email"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "wrong_signer",
+      "fact": "bor.signer_name",
+      "message": "M7"
+    },
+    {
+      "case": "missing",
+      "fact": "setup.start_dates",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "payroll.admin_email",
+      "message": null
+    },
+    {
+      "case": "corrected",
+      "fact": "payroll.schedule",
+      "message": "M5"
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M4"
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M6"
+    },
+    {
+      "case": "partial_reply",
+      "fact": null,
+      "message": "M5"
+    }
+  ]
+}

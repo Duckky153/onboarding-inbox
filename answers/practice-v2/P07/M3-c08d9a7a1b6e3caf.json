@@ -1,0 +1,17 @@
+{
+ "fingerprint": "c08d9a7a1b6e3caf",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 1,
+    "quote": "random q: should we stick with Cindervale at renewal or shop around?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

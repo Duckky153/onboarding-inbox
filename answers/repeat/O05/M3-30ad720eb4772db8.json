@@ -1,0 +1,172 @@
+{
+ "fingerprint": "30ad720eb4772db8",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 1,
+    "quote": "Here's the census file and team list:",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 3,
+    "name": "Liesl Solano",
+    "state": "CA",
+    "type": "w2",
+    "email": "liesl@cinderwake.example"
+   },
+   {
+    "line": 4,
+    "name": "Niko Tamm",
+    "state": "CA",
+    "type": "w2",
+    "email": "niko@cinderwake.example"
+   },
+   {
+    "line": 5,
+    "name": "Idun Venn",
+    "state": "CA",
+    "type": "w2",
+    "email": "idun@cinderwake.example"
+   },
+   {
+    "line": 6,
+    "name": "Oren Pike",
+    "state": "CA",
+    "type": "w2",
+    "email": "oren@cinderwake.example"
+   },
+   {
+    "line": 7,
+    "name": "Paz Rill",
+    "state": "CA",
+    "type": "w2",
+    "email": "paz@cinderwake.example"
+   },
+   {
+    "line": 8,
+    "name": "Ivo Marr",
+    "state": "CA",
+    "type": "w2",
+    "email": "ivo@cinderwake.example"
+   },
+   {
+    "line": 9,
+    "name": "Sela Quill",
+    "state": "CA",
+    "type": "w2",
+    "email": "sela@cinderwake.example"
+   },
+   {
+    "line": 10,
+    "name": "Bodil Oakes",
+    "state": "CA",
+    "type": "w2",
+    "email": "bodil@cinderwake.example"
+   },
+   {
+    "line": 11,
+    "name": "Uma Vale",
+    "state": "CA",
+    "type": "w2",
+    "email": "uma@cinderwake.example"
+   },
+   {
+    "line": 12,
+    "name": "Jori Flint",
+    "state": "CA",
+    "type": "w2",
+    "email": "jori@cinderwake.example"
+   },
+   {
+    "line": 13,
+    "name": "Lena Paju",
+    "state": "CA",
+    "type": "w2",
+    "email": "lena@cinderwake.example"
+   },
+   {
+    "line": 14,
+    "name": "Cato Wynn",
+    "state": "CA",
+    "type": "w2",
+    "email": "cato@cinderwake.example"
+   },
+   {
+    "line": 15,
+    "name": "Eris Lehto",
+    "state": "CA",
+    "type": "w2",
+    "email": "eris@cinderwake.example"
+   },
+   {
+    "line": 16,
+    "name": "Fenn Orlo",
+    "state": "CA",
+    "type": "w2",
+    "email": "fenn@cinderwake.example"
+   },
+   {
+    "line": 17,
+    "name": "Henni Jarvi",
+    "state": "CA",
+    "type": "w2",
+    "email": "henni@cinderwake.example"
+   },
+   {
+    "line": 18,
+    "name": "Dax Noll",
+    "state": "CA",
+    "type": "w2",
+    "email": "dax@cinderwake.example"
+   },
+   {
+    "line": 19,
+    "name": "Lotta Arlow",
+    "state": "CA",
+    "type": "w2",
+    "email": "lotta@cinderwake.example"
+   },
+   {
+    "line": 20,
+    "name": "Jonna Rask",
+    "state": "CA",
+    "type": "w2",
+    "email": "jonna@cinderwake.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here's the census file and team list:"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here's the census file and team list:"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here's the census file and team list:"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here's the census file and team list:"
+   }
+  ]
+ }
+}

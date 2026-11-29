@@ -1,0 +1,76 @@
+{
+ "fingerprint": "960045176374a04b",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "10",
+    "line": 18,
+    "quote": "10 of us on W-2",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Hollowmere Health",
+    "line": 20,
+    "quote": "through Hollowmere Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 21,
+    "quote": "renews Feb 1 every year",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 22,
+    "quote": "payroll runs in ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 22,
+    "quote": "twice a month",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Morwenna Tulloch",
+    "line": 5,
+    "quote": "Morwenna Tulloch (cc'd) runs payroll",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 19,
+    "quote": "Bay Area",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 19,
+    "quote": "Durham",
+    "sure": false,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

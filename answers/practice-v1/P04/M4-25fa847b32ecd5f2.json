@@ -1,0 +1,85 @@
+{
+ "fingerprint": "25fa847b32ecd5f2",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 3,
+    "quote": "Wynona came through, the census from Tullwood is attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@brackenlow.example",
+    "line": 5,
+    "quote": "For payroll, please use payroll@brackenlow.example.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 8,
+    "quote": "doing every other Friday in July. It's twice a month now, the 15th and the last day.",
+    "sure": true,
+    "kind": "correction"
+   }
+  ],
+  "employees": [
+   {
+    "line": 4,
+    "name": "Ottavio",
+    "email": "ottavio@brackenlow.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 3,
+    "quote": "Wynona came through, the census from Tullwood is attached."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Wynona came through, the census from Tullwood is attached."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "For payroll, please use payroll@brackenlow.example."
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "For payroll, please use payroll@brackenlow.example."
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 4,
+    "quote": "Ottavio's work email is ottavio@brackenlow.example, IT hadn't finished setting him up."
+   },
+   {
+    "request": "F1.5",
+    "status": "promised",
+    "line": 10,
+    "quote": "Section 125 doc: that's with our CPA, I've emailed her and will send you what she says"
+   },
+   {
+    "request": "F2.4",
+    "status": "promised",
+    "line": 10,
+    "quote": "Section 125 doc: that's with our CPA, I've emailed her and will send you what she says"
+   }
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "client": "S01",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Tallowbrook",
+ "domain": "tallowbrook.example",
+ "day0": "2026-09-21",
+ "contact": "Caradoc Pellegrin",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Caradoc Pellegrin",
+   "from_email": "caradoc@tallowbrook.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Marit Ostergaard"
+   ],
+   "date": "2026-09-21T08:47",
+   "subject": "Tallowbrook - moving our benefits",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "Caradoc from Tallowbrook. Marit (cc'd, my cofounder) said you're the person to start with.",
+    "Fast version so your not waiting on us:",
+    "",
+    "- 4 W-2 employees, plus two contractors",
+    "- Tavi, our engineer, works remote from Reno",
+    "- medical only, through Varrowmede Health. renews Jan 1",
+    "- broker today is Tamsworth Benefits Group. no complaints really, they're just slow",
+    "- Marit runs payroll in Gusto, she can get you whatever lists you want",
+    "",
+    "If we hire the second engineer we keep talking about, we'd be at 5 by spring, so I'd",
+    "like whoever we're with to be a bit quicker to answer than what we have now.",
+    "",
+    "Caradoc"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Marit Ostergaard",
+   "from_email": "marit@tallowbrook.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Caradoc Pellegrin"
+   ],
+   "date": "2026-09-21T13:32",
+   "subject": "Fwd: Your plan renewal is coming up",
+   "attachments": [
+    "Varrowmede-renewal-2027.pdf"
+   ],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "Forwarding the renewal notice Varrowmede sent us, the full renewal PDF is attached.",
+    "For your notes, we have 3 W-2 employees right now, everyone else is on contract.",
+    "I'll send the team list tomorrow.",
+    "",
+    "Marit",
+    "",
+    "---------- Forwarded message ---------",
+    "From: Varrowmede Health Group Services <groupservices@varrowmede.example>",
+    "Date: Tue, Sep 15, 2026 at 6:02 AM",
+    "Subject: Your plan renewal is coming up",
+    "To: <marit@tallowbrook.example>",
+    "",
+    "Ref no. 88310947",
+    "",
+    "Dear Group Administrator,",
+    "",
+    "Your group's coverage with Varrowmede Health renews on 2027-01-01. Coverage renewing",
+    "for the new plan year:",
+    "",
+    "Medical, group number VH4471820",
+    "",
+    "New employees become eligible on the first of the month after 30 days of employment.",
+    "",
+    "The figures for the new plan year are in the attached renewal. Please let us know about",
+    "any changes to your group before the renewal date.",
+    "",
+    "Group Services: 555-0172, Monday to Friday",
+    "",
+    "Varrowmede Health",
+    "Group Services"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "email",
+   "from_name": "Marit Ostergaard",
+   "from_email": "marit@tallowbrook.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Caradoc Pellegrin"
+   ],
+   "date": "2026-09-22T10:14",
+   "subject": "Re: Tallowbrook - moving our benefits",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "Team list, pulled from Gusto this morning:",
+    "",
+    "name - type - location - work email",
+    "Caradoc Pellegrin - W-2 - Sacramento - caradoc@tallowbrook.example",
+    "Marit Ostergaard - W-2 - Sacramento - marit@tallowbrook.example",
+    "Tavi Dorrance - W-2 - Truckee CA -",
+    "Bastien Vrana - 1099 - Oakland - bastien.vrana@tallowbrook.example",
+    "Eilidh Maudsley - 1099 - Sacramento -",
+    "",
+    "So it's the 3 of us on W-2 and the two contractors.",
+    "Everyone on W-2 works in California.",
+    "Payroll goes out twice a month, on the 15th and the last day. Anything payroll, send",
+    "to me at marit@tallowbrook.example.",
+    "",
+    "Marit"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "question",
+   "channel": "chat",
+   "from_name": "Caradoc Pellegrin",
+   "from_email": "caradoc@tallowbrook.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-23T16:05",
+   "subject": "Chat",
+   "attachments": [],
+   "lines": [
+    "hey Lucy, quick one on the census file",
+    "is that something we put together ourselves or does Tamsworth already have it?"
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Caradoc Pellegrin",
+   "from_email": "caradoc@tallowbrook.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Marit Ostergaard"
+   ],
+   "date": "2026-09-28T09:20",
+   "subject": "Re: Tallowbrook - moving our benefits",
+   "attachments": [
+    "tallowbrook-census-sept.xlsx"
+   ],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "Tamsworth sent the census over on Friday, it's attached. On the rest:",
+    "",
+    "- broker letter: I'll be the one signing. Caradoc Pellegrin, CEO",
+    "- Section 125, no. We've never had one",
+    "- legal name: the entity changed last spring, I want the exact wording off the filing.",
+    "  Our lawyer has it, I'll send it once she gets back to me",
+    "- Tavi's been on his personal email since he joined (my fault).",
+    "  I'll set him up with a work one this week and send it along",
+    "",
+    "We renew 01/01/2027, so I'd like the letter signed in October, not December.",
+    "",
+    "Caradoc"
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-30T15:40",
+   "subject": "Call notes - Tallowbrook",
+   "attachments": [],
+   "lines": [
+    "Intro call w/ Caradoc P. + Marit O., Wed 9/30, ~25 min",
+    "",
+    "- went over what's still open on their side",
+    "- cost audit walkthrough booked for Thu 10/8, 10am, both founders",
+    "- Tavi works from Truckee, CA, not Reno. Marit's list had it right",
+    "- legal name still pending, C. waiting on their lawyer. BOR letter goes out for e-sign",
+    "  once we have it",
+    "- Tavi's work email still to come",
+    "- C. asked \"do you need anything from Tavi directly, or is it just me and Marit?\""
+   ]
+  }
+ ]
+}

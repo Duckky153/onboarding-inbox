@@ -1,0 +1,68 @@
+{
+ "fingerprint": "19e745915216523f",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "21",
+    "line": 5,
+    "quote": "21 of us on W-2",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 5,
+    "quote": "everyone in California",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Larkwhistle Health",
+    "line": 7,
+    "quote": "medical only, with Larkwhistle Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 7,
+    "quote": "renewal is February 1st",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Gorsedale Benefit Partners",
+    "line": 8,
+    "quote": "our broker today is Gorsedale Benefit Partners",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Rippling",
+    "line": 10,
+    "quote": "payroll is in Rippling",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Ilario Moncrieff",
+    "line": 10,
+    "quote": "Ilario Moncrieff (cc'd) runs it",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

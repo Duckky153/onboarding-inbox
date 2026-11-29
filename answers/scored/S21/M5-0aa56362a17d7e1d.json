@@ -1,0 +1,99 @@
+{
+ "fingerprint": "0aa56362a17d7e1d",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 5,
+    "quote": "Section 125: yes, we have the plan document. Attached",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Albrecht Applegarth",
+    "line": 6,
+    "quote": "Albrecht Applegarth signs it, title CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 6,
+    "quote": "title CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 7,
+    "quote": "it's every other Friday, not the 1st and 15th",
+    "sure": true,
+    "kind": "correction"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: yes, we have the plan document. Attached"
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: yes, we have the plan document. Attached"
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: yes, we have the plan document. Attached"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 6,
+    "quote": "Albrecht Applegarth signs it, title CEO"
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 6,
+    "quote": "Albrecht Applegarth signs it, title CEO"
+   },
+   {
+    "request": "F3.2",
+    "status": "answered",
+    "line": 6,
+    "quote": "Albrecht Applegarth signs it, title CEO"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 9,
+    "quote": "census: Katalin will forward it the minute Hollisford sends it"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 9,
+    "quote": "census: Katalin will forward it the minute Hollisford sends it"
+   },
+   {
+    "request": "F3.1",
+    "status": "promised",
+    "line": 9,
+    "quote": "census: Katalin will forward it the minute Hollisford sends it"
+   }
+  ]
+ }
+}

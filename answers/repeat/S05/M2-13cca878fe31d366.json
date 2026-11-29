@@ -1,0 +1,60 @@
+{
+ "fingerprint": "13cca878fe31d366",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Corvenna Health",
+    "line": 15,
+    "quote": "Your group's medical renewal with Corvenna Health is ready.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 19,
+    "quote": "Plan year renewal: 2027-04-01",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 15,
+    "quote": "Your group's medical renewal with Corvenna Health is ready.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Saltmarrow Labs, Inc.",
+    "line": 17,
+    "quote": "Group: Saltmarrow Labs, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical CVH5520917",
+    "line": 18,
+    "quote": "Medical group number: CVH5520917",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Pemberline Benefit Advisors",
+    "line": 28,
+    "quote": "Client Service Lead | Pemberline Benefit Advisors",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

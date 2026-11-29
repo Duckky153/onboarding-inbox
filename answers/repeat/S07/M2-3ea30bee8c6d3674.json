@@ -1,0 +1,161 @@
+{
+ "fingerprint": "3ea30bee8c6d3674",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 27,
+    "quote": "We run payroll twice a month, the 15th and the last day.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@larkspan.example",
+    "line": 28,
+    "quote": "payroll@larkspan.example, which is me.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 20,
+    "quote": "Durham, NC",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Perdita Wrenshaw",
+    "state": "CA",
+    "type": "w2",
+    "email": "perdita@larkspan.example"
+   },
+   {
+    "line": 8,
+    "name": "Svea Barandiaran",
+    "state": "CA",
+    "type": "w2",
+    "email": "svea@larkspan.example"
+   },
+   {
+    "line": 9,
+    "name": "Casimir Olanrewaju",
+    "state": "CA",
+    "type": "w2",
+    "email": "casimir@larkspan.example"
+   },
+   {
+    "line": 10,
+    "name": "Leontine Kurokawa",
+    "state": "CA",
+    "type": "w2",
+    "email": "leontine@larkspan.example"
+   },
+   {
+    "line": 11,
+    "name": "Fridolin Esquivel",
+    "state": "CA",
+    "type": "w2",
+    "email": "fridolin@larkspan.example"
+   },
+   {
+    "line": 12,
+    "name": "Rosalba Tiwari",
+    "state": "CA",
+    "type": "w2",
+    "email": "rosalba@larkspan.example"
+   },
+   {
+    "line": 13,
+    "name": "Hamza Mendonca",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 14,
+    "name": "Severine Vasilakis",
+    "state": "CA",
+    "type": "w2",
+    "email": "severine@larkspan.example"
+   },
+   {
+    "line": 15,
+    "name": "Crispin Oyarzun",
+    "state": "CA",
+    "type": "w2",
+    "email": "crispin@larkspan.example"
+   },
+   {
+    "line": 16,
+    "name": "Valentina Moberly",
+    "state": "CA",
+    "type": "w2",
+    "email": "valentina@larkspan.example"
+   },
+   {
+    "line": 17,
+    "name": "Konrad Pelletier",
+    "state": "CA",
+    "type": "w2",
+    "email": "konrad@larkspan.example"
+   },
+   {
+    "line": 18,
+    "name": "Lisette Iwamoto",
+    "state": "CA",
+    "type": "w2",
+    "email": "lisette@larkspan.example"
+   },
+   {
+    "line": 19,
+    "name": "Tadeo Jovanovic",
+    "state": "CA",
+    "type": "w2",
+    "email": "tadeo@larkspan.example"
+   },
+   {
+    "line": 20,
+    "name": "Fenna Karlsson",
+    "state": "NC",
+    "type": "w2",
+    "email": "fenna@larkspan.example"
+   },
+   {
+    "line": 21,
+    "name": "Ingmar Laskaris",
+    "state": "NC",
+    "type": "w2",
+    "email": "ingmar@larkspan.example"
+   },
+   {
+    "line": 22,
+    "name": "Maelle Quezada",
+    "state": "NC",
+    "type": "w2",
+    "email": "maelle@larkspan.example"
+   },
+   {
+    "line": 23,
+    "name": "Bastian Rinaldi",
+    "state": "CA",
+    "type": "contractor",
+    "email": "bastian.r@larkspan.example"
+   },
+   {
+    "line": 24,
+    "name": "Wiebke Stavros",
+    "state": "NC",
+    "type": "contractor"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

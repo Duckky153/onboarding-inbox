@@ -1,0 +1,433 @@
+{
+ "client": "S04",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 6,
+     "text": "5 W-2",
+     "value": 5,
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 7,
+     "text": "Los Angeles",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 7,
+     "text": "Virginia",
+     "value": "VA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 8,
+     "text": "Marrowfield",
+     "value": "Marrowfield",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 8,
+     "text": "1 Jan 2027",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 9,
+     "text": "Gusto",
+     "value": "Gusto",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 9,
+     "text": "Tancred Oyelowo",
+     "value": "Tancred Oyelowo",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_notice",
+     "line": 11,
+     "text": "Renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-08-27"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 17,
+     "text": "Dovecrest Software, Inc.",
+     "value": "Dovecrest Software, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 18,
+     "text": "Marrowfield Health Plan",
+     "value": "Marrowfield Health Plan",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 19,
+     "text": "Medical, group number MFH204177",
+     "value": "medical:MFH204177",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 20,
+     "text": "Dental, group number DN58219",
+     "value": "dental:DN58219",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 21,
+     "text": "01/01/2027",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 22,
+     "text": "first of the month following date of hire",
+     "value": "first of month after hire",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 30,
+     "text": "Kittering Benefit Advisors",
+     "value": "Kittering Benefit Advisors",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 3,
+     "text": "5 W-2",
+     "value": 5,
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 6,
+     "text": "every other Friday",
+     "value": "every two weeks",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 16,
+     "text": "Gwendolyn Fairweather",
+     "value": "Gwendolyn Fairweather",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 16,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 8,
+     "name": "Gwendolyn Fairweather",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "gwen@dovecrest.example"
+    },
+    {
+     "line": 9,
+     "name": "Tancred Oyelowo",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "tancred@dovecrest.example"
+    },
+    {
+     "line": 10,
+     "name": "Seraphine Raftery",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "seraphine@dovecrest.example"
+    },
+    {
+     "line": 11,
+     "name": "Bellamy Szymanski",
+     "state": "VA",
+     "type": "w2",
+     "start_date": null,
+     "email": "bellamy@dovecrest.example"
+    },
+    {
+     "line": 12,
+     "name": "Hyacinth Moreau",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "hyacinth@dovecrest.example"
+    },
+    {
+     "line": 13,
+     "name": "Roderick Mahlangu",
+     "state": "NC",
+     "type": "w2",
+     "start_date": "2026-10-05",
+     "email": null
+    },
+    {
+     "line": 14,
+     "name": "Sylvester Deveraux",
+     "state": "CA",
+     "type": "w2",
+     "start_date": "2026-10-19",
+     "email": "sylvester@dovecrest.example"
+    }
+   ],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R1",
+     "ask": "employee_list",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R1",
+     "ask": "w2_count",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R1",
+     "ask": "census",
+     "status": "promised",
+     "line": 17
+    },
+    {
+     "request": "R1",
+     "ask": "signer",
+     "status": "answered",
+     "line": 16
+    },
+    {
+     "request": "R1",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 6
+    }
+   ]
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "audit.census",
+     "line": 3,
+     "text": "Attached is the census",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 5,
+     "text": "yes",
+     "value": "yes",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 4,
+     "name": "Roderick Mahlangu",
+     "email": "roderick@dovecrest.example"
+    }
+   ],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R2",
+     "ask": "census",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R2",
+     "ask": "work_emails",
+     "status": "answered",
+     "line": 4
+    },
+    {
+     "request": "R2",
+     "ask": "section125",
+     "status": "answered",
+     "line": 5
+    }
+   ]
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "audit.call_held",
+     "line": 3,
+     "text": "presented the cost audit",
+     "value": "held",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 4,
+     "text": "the 1st of Jan",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 5,
+     "text": "first of the month after hire",
+     "value": "first of month after hire",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.w2_count",
+     "value": 5
+    }
+   ],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R2",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "census"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Roderick Mahlangu"
+     ]
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M4",
+   "asks": [
+    {
+     "group": "admin_email"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "missing",
+   "fact": "payroll.admin_email",
+   "message": null
+  },
+  {
+   "case": "unsure",
+   "fact": "audit.w2_count",
+   "message": "M1"
+  },
+  {
+   "case": "fact_elsewhere",
+   "fact": "payroll.schedule",
+   "message": "M3"
+  }
+ ]
+}

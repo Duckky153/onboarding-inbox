@@ -1,0 +1,148 @@
+{
+ "fingerprint": "ef1357badf78f5d8",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 2,
+    "quote": "Census file attached: quillmont-census.xlsx",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "noor@quillmont.example",
+    "line": 3,
+    "quote": "noor@quillmont.example",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Nikhil Sato",
+    "state": "CA",
+    "type": "w2",
+    "email": "nikhil@quillmont.example"
+   },
+   {
+    "line": 6,
+    "name": "Noor Sadeghpour",
+    "state": "CA",
+    "type": "w2",
+    "email": "noor@quillmont.example"
+   },
+   {
+    "line": 7,
+    "name": "Ilse Varga",
+    "state": "CA",
+    "type": "w2",
+    "email": "ilse@quillmont.example"
+   },
+   {
+    "line": 8,
+    "name": "Corwin Abeyta",
+    "state": "CA",
+    "type": "w2",
+    "email": "corwin@quillmont.example"
+   },
+   {
+    "line": 9,
+    "name": "Saoirse Nakashima",
+    "state": "CA",
+    "type": "w2",
+    "email": "saoirse@quillmont.example"
+   },
+   {
+    "line": 10,
+    "name": "Anika Pellerin",
+    "state": "AZ",
+    "type": "w2",
+    "email": "anika@quillmont.example"
+   },
+   {
+    "line": 11,
+    "name": "Benedikt Mbatha",
+    "state": "CA",
+    "type": "w2",
+    "email": "benedikt@quillmont.example"
+   },
+   {
+    "line": 12,
+    "name": "Thandi Rasmussen",
+    "state": "CA",
+    "type": "w2",
+    "email": "thandi@quillmont.example"
+   },
+   {
+    "line": 13,
+    "name": "Pilar Iwasaki",
+    "state": "CA",
+    "type": "w2",
+    "email": "pilar@quillmont.example"
+   },
+   {
+    "line": 14,
+    "name": "Rhys Wendt",
+    "state": "WA",
+    "type": "w2",
+    "email": "rhys@quillmont.example"
+   },
+   {
+    "line": 15,
+    "name": "Idris Zeller",
+    "state": "CA",
+    "type": "w2",
+    "email": "idris@quillmont.example"
+   },
+   {
+    "line": 16,
+    "name": "Beatrix Nwosu",
+    "state": "CA",
+    "type": "w2",
+    "email": "beatrix@quillmont.example"
+   },
+   {
+    "line": 17,
+    "name": "Kaveh Brannigan",
+    "state": "CA",
+    "type": "w2",
+    "email": "kaveh@quillmont.example"
+   },
+   {
+    "line": 18,
+    "name": "Linnea Cordero",
+    "state": "CA",
+    "type": "w2",
+    "email": "linnea@quillmont.example"
+   },
+   {
+    "line": 19,
+    "name": "Hana Diaz",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-12-01"
+   },
+   {
+    "line": 20,
+    "name": "Mattias Ybarra",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-12-01",
+    "email": "mattias@quillmont.example"
+   },
+   {
+    "line": 21,
+    "name": "Xenia Koval",
+    "type": "contractor",
+    "email": "xenia@quillmont.example"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

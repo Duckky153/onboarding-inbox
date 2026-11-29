@@ -1,0 +1,28 @@
+{
+ "fingerprint": "e75e0dd2790834b3",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M7",
+  "facts": [
+   {
+    "fact": "bor.signed_letter",
+    "value": "received",
+    "line": 1,
+    "quote": "All parties have signed.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Seren Venn",
+    "line": 2,
+    "quote": "Signed by Seren Venn on October 12, 2026.",
+    "sure": true,
+    "kind": "correction"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "fingerprint": "fc8bd2a6fe79bc5d",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked AA + RZ through the cost audit, page by page",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

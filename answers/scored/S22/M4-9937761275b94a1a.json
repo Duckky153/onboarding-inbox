@@ -1,0 +1,20 @@
+{
+ "fingerprint": "9937761275b94a1a",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "- walked D and X through the cost audit, their renewal PDF + Oct census as the base",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

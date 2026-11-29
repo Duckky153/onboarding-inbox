@@ -1,0 +1,65 @@
+{
+ "fingerprint": "16b5231b8b1b7579",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 4,
+    "quote": "Census from Pellwright is attached, they finally sent it over last nigth.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 5,
+    "quote": "Payroll for all of us runs on the 15th and the last day of the month.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 4,
+    "quote": "Census from Pellwright is attached, they finally sent it over last nigth."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 4,
+    "quote": "Census from Pellwright is attached, they finally sent it over last nigth."
+   },
+   {
+    "request": "F3.1",
+    "status": "answered",
+    "line": 4,
+    "quote": "Census from Pellwright is attached, they finally sent it over last nigth."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "Payroll for all of us runs on the 15th and the last day of the month."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "Payroll for all of us runs on the 15th and the last day of the month."
+   },
+   {
+    "request": "F3.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "Payroll for all of us runs on the 15th and the last day of the month."
+   }
+  ]
+ }
+}

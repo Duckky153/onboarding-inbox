@@ -1,0 +1,88 @@
+{
+ "fingerprint": "65969602508b12b4",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 1,
+    "quote": "Here's the team list and the census file from Pinecone.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 3,
+    "quote": "Oakland, CA",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "OR",
+    "line": 6,
+    "quote": "Oregon",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 3,
+    "name": "Berit Venn",
+    "state": "CA",
+    "type": "w2",
+    "email": "berit@brisvane.example"
+   },
+   {
+    "line": 4,
+    "name": "Ivo Brask",
+    "state": "CA",
+    "email": "ivo@brisvane.example"
+   },
+   {
+    "line": 5,
+    "name": "Sela Orin",
+    "state": "CA",
+    "type": "contractor"
+   },
+   {
+    "line": 6,
+    "name": "Tavi Noor",
+    "state": "OR",
+    "start_date": "2026-10-05",
+    "email": "tavi@brisvane.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here's the team list"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here's the team list"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 1,
+    "quote": "the census file"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 1,
+    "quote": "the census file"
+   }
+  ]
+ }
+}

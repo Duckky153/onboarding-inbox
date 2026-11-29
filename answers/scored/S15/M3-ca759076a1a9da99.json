@@ -1,0 +1,246 @@
+{
+ "fingerprint": "ca759076a1a9da99",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 33,
+    "quote": "we're on ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 33,
+    "quote": "twice a month",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@larkhollow.example",
+    "line": 34,
+    "quote": "payroll@larkhollow.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 35,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 7,
+    "quote": "San Francisco, CA",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 14,
+    "quote": "Richmond, VA",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "OR",
+    "line": 16,
+    "quote": "Portland, OR",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Valeska Thistlewood",
+    "state": "CA",
+    "type": "w2",
+    "email": "valeska@larkhollow.example"
+   },
+   {
+    "line": 8,
+    "name": "Fergal Imrie",
+    "state": "CA",
+    "type": "w2",
+    "email": "fergal@larkhollow.example"
+   },
+   {
+    "line": 9,
+    "name": "Jacinta Oakden",
+    "state": "CA",
+    "type": "w2",
+    "email": "jacinta@larkhollow.example"
+   },
+   {
+    "line": 10,
+    "name": "Darragh Gwynne",
+    "state": "CA",
+    "type": "w2",
+    "email": "darragh@larkhollow.example"
+   },
+   {
+    "line": 11,
+    "name": "Radek Zelinski",
+    "state": "CA",
+    "type": "w2",
+    "email": "radek@larkhollow.example"
+   },
+   {
+    "line": 12,
+    "name": "Dimitra Renwick",
+    "state": "CA",
+    "type": "w2",
+    "email": "dimitra@larkhollow.example"
+   },
+   {
+    "line": 13,
+    "name": "Silvan Agostini",
+    "state": "CA",
+    "type": "w2",
+    "email": "silvan@larkhollow.example"
+   },
+   {
+    "line": 14,
+    "name": "Fiadh Haddow",
+    "state": "VA",
+    "type": "w2",
+    "email": "fiadh@larkhollow.example"
+   },
+   {
+    "line": 15,
+    "name": "Agnese Pickersgill",
+    "state": "CA",
+    "type": "w2",
+    "email": "agnese@larkhollow.example"
+   },
+   {
+    "line": 16,
+    "name": "Zebulon Jardine",
+    "state": "OR",
+    "type": "w2",
+    "email": "zebulon@larkhollow.example"
+   },
+   {
+    "line": 17,
+    "name": "Benno Dunmore",
+    "state": "CA",
+    "type": "w2",
+    "email": "benno@larkhollow.example"
+   },
+   {
+    "line": 18,
+    "name": "Oisin Marwood",
+    "state": "CA",
+    "type": "w2",
+    "email": "oisin@larkhollow.example"
+   },
+   {
+    "line": 19,
+    "name": "Quirina Lazenby",
+    "state": "CA",
+    "type": "w2",
+    "email": "quirina@larkhollow.example"
+   },
+   {
+    "line": 20,
+    "name": "Rufina Northcote",
+    "state": "CA",
+    "type": "w2",
+    "email": "rufina@larkhollow.example"
+   },
+   {
+    "line": 21,
+    "name": "Giacomo Gallimore",
+    "state": "CA",
+    "type": "w2",
+    "email": "giacomo@larkhollow.example"
+   },
+   {
+    "line": 22,
+    "name": "Dorcas Ibbotson",
+    "state": "VA",
+    "type": "w2",
+    "email": "dorcas@larkhollow.example"
+   },
+   {
+    "line": 23,
+    "name": "Cordelia Yeadon",
+    "state": "CA",
+    "type": "w2",
+    "email": "cordelia@larkhollow.example"
+   },
+   {
+    "line": 24,
+    "name": "Katriona Elphick",
+    "state": "CA",
+    "type": "w2",
+    "email": "katriona@larkhollow.example"
+   },
+   {
+    "line": 25,
+    "name": "Ephraim Scrimshaw",
+    "state": "CA",
+    "type": "w2",
+    "email": "ephraim@larkhollow.example"
+   },
+   {
+    "line": 26,
+    "name": "Kaspar Duxbury",
+    "state": "OR",
+    "type": "w2",
+    "email": "kaspar@larkhollow.example"
+   },
+   {
+    "line": 27,
+    "name": "Olwen Brackett",
+    "state": "CA",
+    "type": "w2",
+    "email": "olwen@larkhollow.example"
+   },
+   {
+    "line": 28,
+    "name": "Prosper Gorrell",
+    "state": "CA",
+    "type": "w2",
+    "email": "prosper@larkhollow.example"
+   },
+   {
+    "line": 29,
+    "name": "Ulyana Chisholm",
+    "state": "CA",
+    "type": "w2",
+    "email": "ulyana@larkhollow.example"
+   },
+   {
+    "line": 30,
+    "name": "Joaquim Ruggiero",
+    "state": "OR",
+    "type": "w2",
+    "start_date": "2026-10-05",
+    "email": "joaquim@larkhollow.example"
+   },
+   {
+    "line": 31,
+    "name": "Thora Kirkbride",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-10-19",
+    "email": "thora@larkhollow.example"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

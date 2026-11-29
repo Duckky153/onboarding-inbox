@@ -1,0 +1,58 @@
+{
+ "band": "5 to 10",
+ "client": "P04",
+ "set": "practice",
+ "w2_current": 8,
+ "upcoming_hires": 0,
+ "contractors": 0,
+ "states": [
+  "CA",
+  "UT"
+ ],
+ "payroll_tool": "Deel",
+ "lines": [
+  "medical"
+ ],
+ "day0": "2026-10-06",
+ "renewal_date": "2027-04-01",
+ "messages": [
+  "kickoff",
+  "notice_forward",
+  "team_list",
+  "reply",
+  "call_notes",
+  "signed_letter"
+ ],
+ "cases": [
+  {
+   "case": "missing",
+   "fact": "payroll.section125"
+  },
+  {
+   "case": "corrected",
+   "fact": "payroll.schedule"
+  },
+  {
+   "case": "corrected",
+   "fact": "audit.w2_count"
+  },
+  {
+   "case": "setup_question"
+  },
+  {
+   "case": "fact_elsewhere"
+  }
+ ],
+ "decoys": [
+  "notice_date"
+ ],
+ "date_formats": [
+  "03/01/2027",
+  "the 1st",
+  "3/1/27"
+ ],
+ "audit_call": "held",
+ "signed_letter": true,
+ "clean": false,
+ "writer": "claude"
+}

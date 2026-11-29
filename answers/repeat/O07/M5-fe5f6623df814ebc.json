@@ -1,0 +1,189 @@
+{
+ "fingerprint": "fe5f6623df814ebc",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "16",
+    "line": 1,
+    "quote": "16 W-2 employees today",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 2,
+    "quote": "renewal is February 1, 2027",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 3,
+    "quote": "Census file attached",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 4,
+    "quote": "Waiting rule is first of month after 30 days.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Pine Lattice Labs, Inc.",
+    "line": 5,
+    "quote": "Our legal name is Pine Lattice Labs, Inc.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Ivo",
+    "line": 6,
+    "quote": "Ivo runs payroll",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Rippling",
+    "line": 6,
+    "quote": "in Rippling",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 6,
+    "quote": "every other Friday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "ivo@pinelatticelabs.example",
+    "line": 7,
+    "quote": "ivo@pinelatticelabs.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 8,
+    "quote": "Section 125? not sure.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 9,
+    "quote": "Is 30 days standard for a new hire to wait?",
+    "kind": "advice"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 3,
+    "quote": "Census file attached"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 3,
+    "quote": "Census file attached"
+   },
+   {
+    "request": "F3.3",
+    "status": "answered",
+    "line": 3,
+    "quote": "Census file attached"
+   },
+   {
+    "request": "F1.12",
+    "status": "answered",
+    "line": 6,
+    "quote": "in Rippling"
+   },
+   {
+    "request": "F2.9",
+    "status": "answered",
+    "line": 6,
+    "quote": "in Rippling"
+   },
+   {
+    "request": "F3.8",
+    "status": "answered",
+    "line": 6,
+    "quote": "in Rippling"
+   },
+   {
+    "request": "F1.13",
+    "status": "answered",
+    "line": 6,
+    "quote": "Ivo runs payroll"
+   },
+   {
+    "request": "F2.10",
+    "status": "answered",
+    "line": 6,
+    "quote": "Ivo runs payroll"
+   },
+   {
+    "request": "F3.9",
+    "status": "answered",
+    "line": 6,
+    "quote": "Ivo runs payroll"
+   },
+   {
+    "request": "F1.14",
+    "status": "answered",
+    "line": 6,
+    "quote": "every other Friday"
+   },
+   {
+    "request": "F2.11",
+    "status": "answered",
+    "line": 6,
+    "quote": "every other Friday"
+   },
+   {
+    "request": "F3.10",
+    "status": "answered",
+    "line": 6,
+    "quote": "every other Friday"
+   },
+   {
+    "request": "F1.15",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125? not sure."
+   },
+   {
+    "request": "F2.12",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125? not sure."
+   },
+   {
+    "request": "F3.11",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125? not sure."
+   }
+  ]
+ }
+}

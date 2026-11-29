@@ -1,0 +1,28 @@
+{
+ "fingerprint": "c22728d252d2968a",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "bor.signed_letter",
+    "value": "received",
+    "line": 3,
+    "quote": "The signed copy is attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Ivo Brask",
+    "line": 2,
+    "quote": "Signed by Ivo Brask on September 22, 2026.",
+    "sure": true,
+    "kind": "correction"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

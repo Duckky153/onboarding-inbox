@@ -1,0 +1,17 @@
+{
+ "fingerprint": "60124ff05e8f0954",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 1,
+    "quote": "Is vision covered for a new hire before the waiting period ends?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

@@ -1,0 +1,672 @@
+{
+  "client": "S12",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 16,
+          "text": "26 W-2",
+          "value": 26,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 16,
+          "text": "California",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 16,
+          "text": "Raleigh",
+          "value": "NC",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 18,
+          "text": "Thornwyck Health",
+          "value": "Thornwyck Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 18,
+          "text": "first of March",
+          "value": "2027-03-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 20,
+          "text": "Bartholomew Quintana",
+          "value": "Bartholomew Quintana",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 21,
+          "text": "ADP",
+          "value": "ADP",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 21,
+          "text": "Rowena Takeuchi",
+          "value": "Rowena Takeuchi",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.renewal_notice",
+          "line": 11,
+          "text": "renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-10-26"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 18,
+          "text": "Fallowreach Systems, Inc.",
+          "value": "Fallowreach Systems, Inc.",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 19,
+          "text": "Thornwyck Health",
+          "value": "Thornwyck Health",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 20,
+          "text": "Medical group no.: TWH8830215",
+          "value": "medical:TWH8830215",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 21,
+          "text": "Vision group no.: TWV4471906",
+          "value": "vision:TWV4471906",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 22,
+          "text": "2027-03-01",
+          "value": "2027-03-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.current_broker",
+          "line": 27,
+          "text": "Cobbleridge Benefits Group",
+          "value": "Cobbleridge Benefits Group",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "setup.waiting_period",
+          "line": 36,
+          "text": "first of the month after 30 days",
+          "value": "first of month after 30 days",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 6,
+          "name": "Celestine Ravenscroft",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "celestine@fallowreach.example"
+        },
+        {
+          "line": 7,
+          "name": "Rowena Takeuchi",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "rowena@fallowreach.example"
+        },
+        {
+          "line": 8,
+          "name": "Lucien Hackworth",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "lucien@fallowreach.example"
+        },
+        {
+          "line": 9,
+          "name": "Lettice Fontenot",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "lettice@fallowreach.example"
+        },
+        {
+          "line": 10,
+          "name": "Gervase Lindahl",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "gervase@fallowreach.example"
+        },
+        {
+          "line": 11,
+          "name": "Kezia Olszewski",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "kezia@fallowreach.example"
+        },
+        {
+          "line": 12,
+          "name": "Malachy Escobedo",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "malachy@fallowreach.example"
+        },
+        {
+          "line": 13,
+          "name": "Philomena Sandvik",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "philomena@fallowreach.example"
+        },
+        {
+          "line": 14,
+          "name": "Nnamdi Ellingboe",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "nnamdi@fallowreach.example"
+        },
+        {
+          "line": 15,
+          "name": "Yolande Pickering",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "yolande@fallowreach.example"
+        },
+        {
+          "line": 16,
+          "name": "Horatio Nevarez",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "horatio@fallowreach.example"
+        },
+        {
+          "line": 17,
+          "name": "Gunnhild Tafoya",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "gunnhild@fallowreach.example"
+        },
+        {
+          "line": 18,
+          "name": "Dacian Wetherby",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "dacian@fallowreach.example"
+        },
+        {
+          "line": 19,
+          "name": "Marcelline Ogilvie",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "marcelline@fallowreach.example"
+        },
+        {
+          "line": 20,
+          "name": "Vaclav Cormier",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "vaclav@fallowreach.example"
+        },
+        {
+          "line": 21,
+          "name": "Iolanthe Rascon",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "iolanthe@fallowreach.example"
+        },
+        {
+          "line": 22,
+          "name": "Faustino Kvamme",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "faustino@fallowreach.example"
+        },
+        {
+          "line": 23,
+          "name": "Jovan Urbanski",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "jovan@fallowreach.example"
+        },
+        {
+          "line": 24,
+          "name": "Amadeo Fjeldstad",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "amadeo@fallowreach.example"
+        },
+        {
+          "line": 25,
+          "name": "Honorine Delgadillo",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "honorine@fallowreach.example"
+        },
+        {
+          "line": 26,
+          "name": "Tullio Moberg",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "tullio@fallowreach.example"
+        },
+        {
+          "line": 27,
+          "name": "Brigitta Galindo",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "brigitta@fallowreach.example"
+        },
+        {
+          "line": 28,
+          "name": "Norberto Sowerby",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "norberto@fallowreach.example"
+        },
+        {
+          "line": 29,
+          "name": "Bartholomew Quintana",
+          "state": "NC",
+          "type": "w2",
+          "start_date": null,
+          "email": "bart@fallowreach.example"
+        },
+        {
+          "line": 30,
+          "name": "Adaeze Penhaligon",
+          "state": "NC",
+          "type": "w2",
+          "start_date": null,
+          "email": "adaeze@fallowreach.example"
+        },
+        {
+          "line": 31,
+          "name": "Wilmer Thorsby",
+          "state": "NC",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        },
+        {
+          "line": 32,
+          "name": "Venetia Oakenshaw",
+          "state": "NC",
+          "type": "w2",
+          "start_date": "2026-12-07",
+          "email": null
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "employee_list",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R1",
+          "ask": "waiting_period",
+          "status": "answered",
+          "line": 36
+        }
+      ]
+    },
+    "M4": {
+      "facts": [],
+      "employees": [],
+      "questions": [
+        {
+          "line": 2,
+          "text": "is the Thornwyck medical plan the right one for them, or should we look at something else?",
+          "kind": "advice"
+        }
+      ],
+      "answers": []
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "audit.census",
+          "line": 7,
+          "text": "census attached",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 5,
+          "text": "Celestine Ravenscroft",
+          "value": "Celestine Ravenscroft",
+          "sure": true,
+          "kind": "correction"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 5,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 10,
+          "text": "payroll@fallowreach.example",
+          "value": "payroll@fallowreach.example",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 11,
+          "text": "Section 125: yes",
+          "value": "yes",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 14,
+          "text": "03/01/2027",
+          "value": "2027-03-01",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [
+        {
+          "line": 8,
+          "name": "Wilmer Thorsby",
+          "email": "wilmer@fallowreach.example"
+        },
+        {
+          "line": 9,
+          "name": "Venetia Oakenshaw",
+          "email": "venetia@fallowreach.example"
+        }
+      ],
+      "questions": [
+        {
+          "line": 16,
+          "text": "once I sign, how soon can you start dealing with Thornwyck for us?",
+          "kind": "setup"
+        }
+      ],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "census",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R2",
+          "ask": "signer",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R2",
+          "ask": "work_emails",
+          "status": "answered",
+          "line": 8
+        },
+        {
+          "request": "R2",
+          "ask": "admin_email",
+          "status": "answered",
+          "line": 10
+        },
+        {
+          "request": "R2",
+          "ask": "schedule",
+          "status": "promised",
+          "line": 12
+        },
+        {
+          "request": "R2",
+          "ask": "section125",
+          "status": "answered",
+          "line": 11
+        }
+      ]
+    },
+    "M6": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked CR + RT through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 4,
+          "text": "is this kind of renewal increase normal for our size, or do we push back?",
+          "kind": "advice"
+        }
+      ],
+      "answers": []
+    },
+    "M7": {
+      "facts": [
+        {
+          "fact": "bor.signed_letter",
+          "line": 2,
+          "text": "Signed by Celestine Ravenscroft",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 2,
+          "text": "Celestine Ravenscroft",
+          "value": "Celestine Ravenscroft",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Wilmer Thorsby",
+            "Venetia Oakenshaw"
+          ]
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": true
+    },
+    {
+      "id": "R3",
+      "after": "M5",
+      "asks": [
+        {
+          "group": "schedule"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "forwarded_kickoff",
+      "fact": null,
+      "message": "M1"
+    },
+    {
+      "case": "missing",
+      "fact": "payroll.schedule",
+      "message": null
+    },
+    {
+      "case": "corrected",
+      "fact": "bor.signer_name",
+      "message": "M5"
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M4"
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M6"
+    },
+    {
+      "case": "setup_question",
+      "fact": null,
+      "message": "M5"
+    },
+    {
+      "case": "fact_elsewhere",
+      "fact": "setup.waiting_period",
+      "message": "M3"
+    },
+    {
+      "case": "decoy:broker_contact",
+      "fact": "bor.current_broker",
+      "message": "M2"
+    },
+    {
+      "case": "decoy:quoted_old",
+      "fact": "audit.w2_count",
+      "message": "M1"
+    }
+  ]
+}

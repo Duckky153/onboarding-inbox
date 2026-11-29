@@ -1,0 +1,187 @@
+{
+ "client": "O04",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Cinderloop Labs",
+ "domain": "cinderloop.example",
+ "day0": "2026-10-05",
+ "contact": "Nella Voss",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Nella Voss",
+   "from_email": "nella@cinderloop.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Frode Grude"
+   ],
+   "date": "2026-10-05T09:12",
+   "subject": "New broker setup",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "We're 7 W-2 folks at Cinderloop. Tiny team, finally",
+    "getting benefits out of founder inboxes.",
+    "Could do the audit this week. Do you think our plan",
+    "is any good?",
+    "Nella"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Frode Grude",
+   "from_email": "frode@cinderloop.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-06T10:18",
+   "subject": "Fwd: Renewal packet",
+   "attachments": [
+    "renewal-oct.pdf"
+   ],
+   "lines": [
+    "Forwarding the notice from our current broker.",
+    "---------- Forwarded message ---------",
+    "From: Miri Sorn <miri@reedway.example>",
+    "Date: August 20, 2026",
+    "Subject: Cinderloop Labs, Inc. renewal notice",
+    "",
+    "Cinderloop Labs, Inc. medical group number: Q7M4K92",
+    "Dental group number: DENT63841",
+    "Medical renews Jan 1, 2027. Dental renews Jan 1, 2027.",
+    "New hires start the first of the month after 30 days.",
+    "Please see the attached renewal for details.",
+    "Miri Sorn, Reedway Benefits"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "email",
+   "from_name": "Frode Grude",
+   "from_email": "frode@cinderloop.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-06T10:21",
+   "subject": "Roster, pasted",
+   "attachments": [
+    "census-oct.xlsx"
+   ],
+   "lines": [
+    "Here's the census file and the list we use internally.",
+    "Name | work email | location | status",
+    "Nella Voss | nella@cinderloop.example | Oakland CA | employee",
+    "Frode Grude | frode@cinderloop.example | CA | W-2",
+    "Ivo Renn | ivo@cinderloop.example | CA | W-2",
+    "Sela Kett |  | CA | FT",
+    "Pavi Dorn | pavi@cinderloop.example | Nevada | W-2",
+    "Kalle Vey | kalle@cinderloop.example | CA | contractor",
+    "Lumi Arq | lumi@cinderloop.example | CA | W-2",
+    "Gitte Yune | gitte@cinderloop.example | CA | W-2"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "",
+   "cc": [],
+   "date": "2026-10-07T14:10",
+   "subject": "",
+   "attachments": [],
+   "lines": [
+    "- Nella, Frode on call",
+    "- Walked them through the cost audit today",
+    "- Nella asked: can we add vision at renewal?",
+    "- BOR letter sent for e-signature"
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Nella Voss",
+   "from_email": "nella@cinderloop.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-08T08:47",
+   "subject": "Re: setup bits",
+   "attachments": [],
+   "lines": [
+    "Thanks. Legal name is Cinderloop Labs, Inc.",
+    "Current broker is Reedway Benefits.",
+    "Frode Grude, CEO, will sign the BOR letter.",
+    "We use Rippling; Frode runs payroll,",
+    "frode@cinderloop.example. Pay is every other Friday.",
+    "I'll find the Section 125 doc."
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "question",
+   "channel": "chat",
+   "from_name": "Sela Kett",
+   "from_email": "sela@cinderloop.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-09T11:22",
+   "subject": "",
+   "attachments": [],
+   "lines": [
+    "Is vision covered for a new hire before the waiting period ends?"
+   ]
+  },
+  {
+   "id": "M7",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Frode Grude",
+   "from_email": "frode@cinderloop.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-12T09:05",
+   "subject": "Re: roster and payroll",
+   "attachments": [],
+   "lines": [
+    "Sela's work email is sela@cinderloop.example.",
+    "I had said every other Friday, but correction: we run",
+    "payroll twice a month, on the 15th and last day.",
+    "New hires wait until the first of the month after 30 days.",
+    "Section 125: not sure yet."
+   ]
+  },
+  {
+   "id": "M8",
+   "kind": "signed_letter",
+   "channel": "esign",
+   "from_name": "Signing service",
+   "from_email": "no-reply@sign.example",
+   "role": "service",
+   "to": "",
+   "cc": [],
+   "date": "2026-10-13T13:42",
+   "subject": "Completed: Broker of record letter",
+   "attachments": [
+    "BOR-letter-signed.pdf"
+   ],
+   "lines": [
+    "All parties have signed.",
+    "Signed by Frode Grude on October 13, 2026.",
+    "The signed copy is attached."
+   ]
+  }
+ ]
+}

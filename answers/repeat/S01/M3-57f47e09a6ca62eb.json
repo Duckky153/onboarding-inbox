@@ -1,0 +1,97 @@
+{
+ "fingerprint": "57f47e09a6ca62eb",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "3",
+    "line": 12,
+    "quote": "So it's the 3 of us on W-2 and the two contractors.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 14,
+    "quote": "Payroll goes out twice a month, on the 15th and the last day.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "marit@tallowbrook.example",
+    "line": 15,
+    "quote": "to me at marit@tallowbrook.example.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 13,
+    "quote": "Everyone on W-2 works in California.",
+    "sure": true,
+    "kind": "correction"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Caradoc Pellegrin",
+    "state": "CA",
+    "type": "w2",
+    "email": "caradoc@tallowbrook.example"
+   },
+   {
+    "line": 7,
+    "name": "Marit Ostergaard",
+    "state": "CA",
+    "type": "w2",
+    "email": "marit@tallowbrook.example"
+   },
+   {
+    "line": 8,
+    "name": "Tavi Dorrance",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 9,
+    "name": "Bastien Vrana",
+    "state": "CA",
+    "type": "contractor",
+    "email": "bastien.vrana@tallowbrook.example"
+   },
+   {
+    "line": 10,
+    "name": "Eilidh Maudsley",
+    "state": "CA",
+    "type": "contractor"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Team list, pulled from Gusto this morning:"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 14,
+    "quote": "Payroll goes out twice a month, on the 15th and the last day."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 15,
+    "quote": "to me at marit@tallowbrook.example."
+   }
+  ]
+ }
+}

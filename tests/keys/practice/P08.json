@@ -1,0 +1,656 @@
+{
+ "client": "P08",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 17,
+     "text": "~23 W-2",
+     "value": 23,
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 18,
+     "text": "Ambervane Health",
+     "value": "Ambervane Health",
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 19,
+     "text": "Mar 1",
+     "value": "2027-03-01",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 20,
+     "text": "Merriwick Insurance Services",
+     "value": "Merriwick Insurance Services",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 21,
+     "text": "ADP",
+     "value": "ADP",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 21,
+     "text": "Gisela Haugland",
+     "value": "Gisela Haugland",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "payroll.admin_name",
+     "line": 1,
+     "text": "Jessamine Quarmby",
+     "value": "Jessamine Quarmby",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.w2_count",
+     "line": 2,
+     "text": "All 23 of us",
+     "value": 23,
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 30,
+     "text": "twice a month",
+     "value": "twice a month",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 5,
+     "name": "Cressida Wickersham",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "cressida@kestrelwain.example"
+    },
+    {
+     "line": 6,
+     "name": "Alaric Kovalenko",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "alaric@kestrelwain.example"
+    },
+    {
+     "line": 7,
+     "name": "Jessamine Quarmby",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "jessamine@kestrelwain.example"
+    },
+    {
+     "line": 8,
+     "name": "Gisela Haugland",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "gisela.h@kestrelwain.example"
+    },
+    {
+     "line": 9,
+     "name": "Cornelius Fairclough",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "cornelius@kestrelwain.example"
+    },
+    {
+     "line": 10,
+     "name": "Niamh Akintola",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "n.akintola@kestrelwain.example"
+    },
+    {
+     "line": 11,
+     "name": "Hamish Rountree",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "hamish@kestrelwain.example"
+    },
+    {
+     "line": 12,
+     "name": "Mirabel Dziedzic",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": null
+    },
+    {
+     "line": 13,
+     "name": "Oskar Hjelm",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "oskar@kestrelwain.example"
+    },
+    {
+     "line": 14,
+     "name": "Marguerite Jablonski",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "marguerite@kestrelwain.example"
+    },
+    {
+     "line": 15,
+     "name": "Peregrine Mullally",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "peregrine@kestrelwain.example"
+    },
+    {
+     "line": 16,
+     "name": "Keziah Yeboah",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "keziah@kestrelwain.example"
+    },
+    {
+     "line": 17,
+     "name": "Emmerich Lachance",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "emmerich@kestrelwain.example"
+    },
+    {
+     "line": 18,
+     "name": "Winifred Arceneaux",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "winifred@kestrelwain.example"
+    },
+    {
+     "line": 19,
+     "name": "Fergus Ndiaye",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "fergus@kestrelwain.example"
+    },
+    {
+     "line": 20,
+     "name": "Thomasina Grzelak",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "thomasina@kestrelwain.example"
+    },
+    {
+     "line": 21,
+     "name": "Lysander Pakula",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "lysander@kestrelwain.example"
+    },
+    {
+     "line": 22,
+     "name": "Constance Ferrier",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "constance@kestrelwain.example"
+    },
+    {
+     "line": 23,
+     "name": "Jethro Nethercott",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "jethro@kestrelwain.example"
+    },
+    {
+     "line": 24,
+     "name": "Araminta Valderrama",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "araminta@kestrelwain.example"
+    },
+    {
+     "line": 25,
+     "name": "Bartley Ngata",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "bartley@kestrelwain.example"
+    },
+    {
+     "line": 26,
+     "name": "Ysabel Corriveau",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ysabel@kestrelwain.example"
+    },
+    {
+     "line": 27,
+     "name": "Ximena Larrabee",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ximena@kestrelwain.example"
+    }
+   ],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R1",
+     "ask": "employee_list",
+     "status": "answered",
+     "line": 4
+    },
+    {
+     "request": "R1",
+     "ask": "w2_count",
+     "status": "answered",
+     "line": 2
+    },
+    {
+     "request": "R1",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 30
+    },
+    {
+     "request": "R1",
+     "ask": "admin_email",
+     "status": "promised",
+     "line": 31
+    }
+   ]
+  },
+  "M3": {
+   "facts": [],
+   "employees": [],
+   "questions": [
+    {
+     "line": 2,
+     "text": "should we put them on a cheaper tier and keep the current plan just for folks with kids?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "bor.signer_name",
+     "line": 5,
+     "text": "Cressida Wickersham",
+     "value": "Cressida Wickersham",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 5,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_notice",
+     "line": 6,
+     "text": "renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-10-02"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 7,
+     "text": "Ambervane Health",
+     "value": "Ambervane Health",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 8,
+     "text": "Medical group number on it is AVH3318205",
+     "value": "medical:AVH3318205",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 8,
+     "text": "03/01/2027",
+     "value": "2027-03-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "audit.census",
+     "line": 9,
+     "text": "Attached the census",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 10,
+     "name": "Mirabel Dziedzic",
+     "email": "mirabel.dziedzic@kestrelwain.example"
+    }
+   ],
+   "questions": [
+    {
+     "line": 13,
+     "text": "do you send it for e-signature, or do I print, sign and scan it?",
+     "kind": "setup"
+    }
+   ],
+   "answers": [
+    {
+     "request": "R2",
+     "ask": "signer",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R2",
+     "ask": "renewal_notice",
+     "status": "answered",
+     "line": 6
+    },
+    {
+     "request": "R2",
+     "ask": "carrier",
+     "status": "answered",
+     "line": 7
+    },
+    {
+     "request": "R2",
+     "ask": "group_numbers",
+     "status": "answered",
+     "line": 8
+    },
+    {
+     "request": "R2",
+     "ask": "census",
+     "status": "answered",
+     "line": 9
+    },
+    {
+     "request": "R2",
+     "ask": "work_emails",
+     "status": "answered",
+     "line": 10
+    },
+    {
+     "request": "R2",
+     "ask": "legal_name",
+     "status": "promised",
+     "line": 11
+    }
+   ]
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "audit.call_held",
+     "line": 3,
+     "text": "walked C. and J. through the cost audit",
+     "value": "held",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 4,
+     "text": "3/1/27",
+     "value": "2027-03-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 5,
+     "text": "Kestrelwain Software, Inc.",
+     "value": "Kestrelwain Software, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 6,
+     "text": "first of the month after 60 days",
+     "value": "first of month after 60 days",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 7,
+     "text": "yes",
+     "value": "yes",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 8,
+     "text": "Jessamine Quarmby",
+     "value": "Jessamine Quarmby",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.w2_count",
+     "value": 23
+    },
+    {
+     "fact": "audit.carrier",
+     "value": "Ambervane Health"
+    }
+   ],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R2",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Mirabel Dziedzic"
+     ]
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.carrier",
+     "value": "Ambervane Health"
+    }
+   ],
+   "two_answers": [
+    {
+     "fact": "payroll.admin_name",
+     "values": [
+      "Gisela Haugland",
+      "Jessamine Quarmby"
+     ]
+    }
+   ],
+   "broker_line": true
+  },
+  {
+   "id": "R3",
+   "after": "M4",
+   "asks": [
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "payroll.admin_name",
+     "values": [
+      "Gisela Haugland",
+      "Jessamine Quarmby"
+     ]
+    }
+   ],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "forwarded_kickoff",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "missing",
+   "fact": "payroll.admin_email",
+   "message": null
+  },
+  {
+   "case": "unsure",
+   "fact": "audit.w2_count",
+   "message": "M1"
+  },
+  {
+   "case": "unsure",
+   "fact": "audit.carrier",
+   "message": "M1"
+  },
+  {
+   "case": "two_answers",
+   "fact": "payroll.admin_name",
+   "message": "M2"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M3"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "partial_reply",
+   "fact": null,
+   "message": "M4"
+  }
+ ]
+}

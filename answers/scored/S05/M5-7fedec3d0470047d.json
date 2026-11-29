@@ -1,0 +1,93 @@
+{
+ "fingerprint": "7fedec3d0470047d",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "payroll.admin_name",
+    "value": "Cyprian Ekwueme",
+    "line": 5,
+    "quote": "Cyprian Ekwueme runs it",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 8,
+    "quote": "New hires: first of the month after 30 days",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 9,
+    "quote": "Section 125 plan document: not sure",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 12,
+    "quote": "Renewal is the first of April",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Romola Gathercole",
+    "email": "romola.g@saltmarrow.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 8,
+    "quote": "New hires: first of the month after 30 days"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 8,
+    "quote": "New hires: first of the month after 30 days"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125 plan document: not sure"
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125 plan document: not sure"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 6,
+    "quote": "Romola Gathercole's email is romola.g@saltmarrow.example"
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 10,
+    "quote": "Torquil is chasing Pemberline for the one they used, hopefully by Friday."
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 10,
+    "quote": "Torquil is chasing Pemberline for the one they used, hopefully by Friday."
+   }
+  ]
+ }
+}

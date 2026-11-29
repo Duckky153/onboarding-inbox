@@ -1,0 +1,207 @@
+{
+ "fingerprint": "8eeed2b5136809bb",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Lachlan Brannock",
+    "line": 33,
+    "quote": "Lachlan Brannock signs the broker of record letter",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Cyprian Ekwueme",
+    "line": 34,
+    "quote": "Cyprian Ekwueme runs payroll",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "cyprian@saltmarrow.example",
+    "line": 13,
+    "quote": "cyprian@saltmarrow.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 15,
+    "quote": "Richmond, VA",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 8,
+    "name": "Ferelith Dewhurst",
+    "state": "CA",
+    "email": "ferelith@saltmarrow.example"
+   },
+   {
+    "line": 9,
+    "name": "Amabel Stannard",
+    "state": "CA",
+    "email": "amabel@saltmarrow.example"
+   },
+   {
+    "line": 10,
+    "name": "Torquil Yelland",
+    "state": "CA",
+    "email": "torquil@saltmarrow.example"
+   },
+   {
+    "line": 11,
+    "name": "Lachlan Brannock",
+    "state": "CA",
+    "email": "lachlan.b@saltmarrow.example"
+   },
+   {
+    "line": 12,
+    "name": "Ulrike Marchbanks",
+    "state": "CA",
+    "email": "ulrike@saltmarrow.example"
+   },
+   {
+    "line": 13,
+    "name": "Cyprian Ekwueme",
+    "state": "CA",
+    "email": "cyprian@saltmarrow.example"
+   },
+   {
+    "line": 14,
+    "name": "Romola Gathercole",
+    "state": "CA"
+   },
+   {
+    "line": 15,
+    "name": "Merrick Xiong",
+    "state": "VA",
+    "email": "merrick.x@saltmarrow.example"
+   },
+   {
+    "line": 16,
+    "name": "Bronwen Zielinski",
+    "state": "CA",
+    "email": "bronwen@saltmarrow.example"
+   },
+   {
+    "line": 17,
+    "name": "Tegwen Aldana",
+    "state": "CA",
+    "email": "tegwen@saltmarrow.example"
+   },
+   {
+    "line": 18,
+    "name": "Algernon Pridmore",
+    "state": "CA",
+    "email": "algernon@saltmarrow.example"
+   },
+   {
+    "line": 19,
+    "name": "Briony Hakimi",
+    "state": "VA",
+    "email": "briony.h@saltmarrow.example"
+   },
+   {
+    "line": 20,
+    "name": "Osgood Fonseca",
+    "state": "CA",
+    "email": "osgood@saltmarrow.example"
+   },
+   {
+    "line": 21,
+    "name": "Petronella Wojtowicz",
+    "state": "CA",
+    "email": "petronella@saltmarrow.example"
+   },
+   {
+    "line": 22,
+    "name": "Verity Bakshi",
+    "state": "CA",
+    "email": "verity@saltmarrow.example"
+   },
+   {
+    "line": 23,
+    "name": "Jarvis Eskildsen",
+    "state": "VA",
+    "email": "jarvis.e@saltmarrow.example"
+   },
+   {
+    "line": 24,
+    "name": "Benedetta Rudkin",
+    "state": "CA",
+    "email": "benedetta@saltmarrow.example"
+   },
+   {
+    "line": 25,
+    "name": "Keturah Demir",
+    "state": "CA",
+    "email": "keturah@saltmarrow.example"
+   },
+   {
+    "line": 26,
+    "name": "Konstantin Urquhart",
+    "state": "CA",
+    "email": "konstantin@saltmarrow.example"
+   },
+   {
+    "line": 27,
+    "name": "Ludmila Kilbourne",
+    "state": "CA",
+    "email": "ludmila@saltmarrow.example"
+   },
+   {
+    "line": 28,
+    "name": "Piran Zammit",
+    "state": "CA",
+    "email": "piran@saltmarrow.example"
+   },
+   {
+    "line": 29,
+    "name": "Solenne Vlahos",
+    "state": "VA",
+    "email": "solenne@saltmarrow.example"
+   },
+   {
+    "line": 30,
+    "name": "Godric Uribe",
+    "state": "CA",
+    "email": "godric@saltmarrow.example"
+   }
+  ],
+  "questions": [
+   {
+    "line": 36,
+    "quote": "Want this as a spreadsheet too?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Here's our people list"
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 33,
+    "quote": "Lachlan Brannock signs the broker of record letter"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 13,
+    "quote": "cyprian@saltmarrow.example"
+   }
+  ]
+ }
+}

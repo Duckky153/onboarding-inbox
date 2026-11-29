@@ -1,0 +1,731 @@
+{
+  "client": "S14",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 5,
+          "text": "45 W-2 employees",
+          "value": 45,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 5,
+          "text": "SF",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 6,
+          "text": "Richmond, VA",
+          "value": "VA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 7,
+          "text": "Orrinbrook Health",
+          "value": "Orrinbrook Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 7,
+          "text": "Jan 1",
+          "value": "2027-01-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 8,
+          "text": "Deel",
+          "value": "Deel",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 8,
+          "text": "Tirzah Ellingworth",
+          "value": "Tirzah Ellingworth",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "payroll.schedule",
+          "line": 4,
+          "text": "every other Friday",
+          "value": "every two weeks",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_notice",
+          "line": 11,
+          "text": "renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-10-01"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 15,
+          "text": "Tallowfen Systems, Inc.",
+          "value": "Tallowfen Systems, Inc.",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 18,
+          "text": "Orrinbrook Health",
+          "value": "Orrinbrook Health",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 18,
+          "text": "January 1st, 2027",
+          "value": "2027-01-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 21,
+          "text": "Medical, group OB72M0915",
+          "value": "medical:OB72M0915",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 22,
+          "text": "Dental, group OB72D0916",
+          "value": "dental:OB72D0916",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 23,
+          "text": "Vision, group OB72V0917",
+          "value": "vision:OB72V0917",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 25,
+          "text": "first of the month after 30 days of employment",
+          "value": "first of month after 30 days",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [],
+      "employees": [
+        {
+          "line": 8,
+          "name": "Concetta Ruelle",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "concetta@tallowfen.example"
+        },
+        {
+          "line": 9,
+          "name": "Tirzah Ellingworth",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "tirzah@tallowfen.example"
+        },
+        {
+          "line": 10,
+          "name": "Achille Barbosa",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "achille@tallowfen.example"
+        },
+        {
+          "line": 11,
+          "name": "Akosua Lindemann",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "akosua@tallowfen.example"
+        },
+        {
+          "line": 12,
+          "name": "Afonso Kettlewell",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "afonso@tallowfen.example"
+        },
+        {
+          "line": 13,
+          "name": "Amira Sheringham",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "amira@tallowfen.example"
+        },
+        {
+          "line": 14,
+          "name": "Arjun Holmberg",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "arjun@tallowfen.example"
+        },
+        {
+          "line": 15,
+          "name": "Ayaka Brightwater",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "ayaka@tallowfen.example"
+        },
+        {
+          "line": 16,
+          "name": "Beatriz Okamoto",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "beatriz@tallowfen.example"
+        },
+        {
+          "line": 17,
+          "name": "Bongani Cottingham",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "bongani@tallowfen.example"
+        },
+        {
+          "line": 18,
+          "name": "Calista Iyer",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "calista@tallowfen.example"
+        },
+        {
+          "line": 19,
+          "name": "Chidi Valadares",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "chidi@tallowfen.example"
+        },
+        {
+          "line": 20,
+          "name": "Corrado Pillai",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "corrado@tallowfen.example"
+        },
+        {
+          "line": 21,
+          "name": "Dariush Lanyon",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "dariush@tallowfen.example"
+        },
+        {
+          "line": 22,
+          "name": "Defne Hartsough",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "defne@tallowfen.example"
+        },
+        {
+          "line": 23,
+          "name": "Efua Nordin",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "efua@tallowfen.example"
+        },
+        {
+          "line": 24,
+          "name": "Emiliano Rosewarne",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "emiliano@tallowfen.example"
+        },
+        {
+          "line": 25,
+          "name": "Euphemia Takeda",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "euphemia@tallowfen.example"
+        },
+        {
+          "line": 26,
+          "name": "Farid Quigley",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "farid@tallowfen.example"
+        },
+        {
+          "line": 27,
+          "name": "Gwendolen Sowunmi",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "gwendolen@tallowfen.example"
+        },
+        {
+          "line": 28,
+          "name": "Haruka Tierney",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "haruka@tallowfen.example"
+        },
+        {
+          "line": 29,
+          "name": "Ishaan Bolitho",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "ishaan@tallowfen.example"
+        },
+        {
+          "line": 30,
+          "name": "Jiwoo Ferraro",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "jiwoo@tallowfen.example"
+        },
+        {
+          "line": 31,
+          "name": "Kavya Ormerod",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "kavya@tallowfen.example"
+        },
+        {
+          "line": 32,
+          "name": "Lazarus Yildiz",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "lazarus@tallowfen.example"
+        },
+        {
+          "line": 33,
+          "name": "Leonor Gagnon",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "leonor@tallowfen.example"
+        },
+        {
+          "line": 34,
+          "name": "Majken Ibekwe",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "majken@tallowfen.example"
+        },
+        {
+          "line": 35,
+          "name": "Mateus Rawcliffe",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "mateus@tallowfen.example"
+        },
+        {
+          "line": 36,
+          "name": "Nandini Wikstrom",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "nandini@tallowfen.example"
+        },
+        {
+          "line": 37,
+          "name": "Obinna Tedesco",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "obinna@tallowfen.example"
+        },
+        {
+          "line": 38,
+          "name": "Padraig Lockhart",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "padraig@tallowfen.example"
+        },
+        {
+          "line": 39,
+          "name": "Rodrigo Vickery",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "rodrigo@tallowfen.example"
+        },
+        {
+          "line": 40,
+          "name": "Seoyeon Dahlgren",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "seoyeon@tallowfen.example"
+        },
+        {
+          "line": 41,
+          "name": "Remigio Strachan",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "remigio@tallowfen.example"
+        },
+        {
+          "line": 42,
+          "name": "Stellan Akinyemi",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "stellan@tallowfen.example"
+        },
+        {
+          "line": 43,
+          "name": "Tanvi Kovacs",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "tanvi@tallowfen.example"
+        },
+        {
+          "line": 44,
+          "name": "Dorotea Sengupta",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "dorotea@tallowfen.example"
+        },
+        {
+          "line": 45,
+          "name": "Timur Callaghan",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "timur@tallowfen.example"
+        },
+        {
+          "line": 46,
+          "name": "Yetunde Pettersen",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "yetunde@tallowfen.example"
+        },
+        {
+          "line": 47,
+          "name": "Emre Abara",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        },
+        {
+          "line": 48,
+          "name": "Zoltan Matsuda",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "zoltan@tallowfen.example"
+        },
+        {
+          "line": 49,
+          "name": "Huong Merriweather",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "huong@tallowfen.example"
+        },
+        {
+          "line": 50,
+          "name": "Itzel Navarrete",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        },
+        {
+          "line": 51,
+          "name": "Samira Thwaite",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "samira@tallowfen.example"
+        },
+        {
+          "line": 52,
+          "name": "Ronan Esteves",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "employee_list",
+          "status": "answered",
+          "line": 3
+        }
+      ]
+    },
+    "M4": {
+      "facts": [],
+      "employees": [],
+      "questions": [
+        {
+          "line": 2,
+          "text": "should we move the east coast folks to a different medical plan, or keep everyone on one?",
+          "kind": "advice"
+        }
+      ],
+      "answers": []
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "audit.census",
+          "line": 5,
+          "text": "Census is attached",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 6,
+          "text": "Concetta Ruelle",
+          "value": "Concetta Ruelle",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 6,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 7,
+          "text": "payroll@tallowfen.example",
+          "value": "payroll@tallowfen.example",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 8,
+          "text": "yes",
+          "value": "yes",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "census",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R2",
+          "ask": "current_broker",
+          "status": "promised",
+          "line": 10
+        },
+        {
+          "request": "R2",
+          "ask": "signer",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R2",
+          "ask": "work_emails",
+          "status": "promised",
+          "line": 11
+        },
+        {
+          "request": "R2",
+          "ask": "admin_email",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R2",
+          "ask": "section125",
+          "status": "answered",
+          "line": 8
+        }
+      ]
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Emre Abara",
+            "Itzel Navarrete",
+            "Ronan Esteves"
+          ]
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": true
+    },
+    {
+      "id": "R3",
+      "after": "M5",
+      "asks": [
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Emre Abara",
+            "Itzel Navarrete",
+            "Ronan Esteves"
+          ]
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "missing",
+      "fact": "bor.current_broker",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "setup.work_emails",
+      "message": null
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M4"
+    },
+    {
+      "case": "fact_elsewhere",
+      "fact": "payroll.schedule",
+      "message": "M2"
+    },
+    {
+      "case": "decoy:notice_date",
+      "fact": "audit.renewal_date",
+      "message": "M2"
+    },
+    {
+      "case": "decoy:broker_contact",
+      "fact": "bor.current_broker",
+      "message": "M2"
+    }
+  ]
+}

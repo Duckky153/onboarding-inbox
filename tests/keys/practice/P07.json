@@ -1,0 +1,149 @@
+{
+  "client": "P07",
+  "messages": {
+    "M1": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 6, "text": "5 on W-2", "value": 5, "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 6, "text": "Bay Area", "value": "CA", "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 6, "text": "Richmond, VA", "value": "VA", "sure": true, "kind": "new"},
+        {"fact": "audit.carrier", "line": 8, "text": "Cindervale Health", "value": "Cindervale Health", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 8, "text": "3/1/27", "value": "2027-03-01", "sure": true, "kind": "new"},
+        {"fact": "bor.current_broker", "line": 9, "text": "Gullstone Benefit Advisors", "value": "Gullstone Benefit Advisors", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_notice", "line": 10, "text": "renewal notice", "value": "received", "sure": true, "kind": "new", "date": "2026-09-14"},
+        {"fact": "bor.signer_name", "line": 11, "text": "Osric Takahara", "value": "Osric Takahara", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_name", "line": 13, "text": "Evadne Sobczak", "value": "Evadne Sobczak", "sure": true, "kind": "new"},
+        {"fact": "payroll.tool", "line": 13, "text": "ADP", "value": "ADP", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {"fact": "payroll.schedule", "line": 16, "text": "every other Friday", "value": "every two weeks", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_email", "line": 17, "text": "payroll@hazelbrine.example", "value": "payroll@hazelbrine.example", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 19, "text": "medical group number is CVH604173", "value": "medical:CVH604173", "sure": true, "kind": "new"}
+      ],
+      "employees": [
+        {"line": 4, "name": "Clemency Dunsmore", "state": "CA", "type": "w2", "start_date": null, "email": "clemency@hazelbrine.example"},
+        {"line": 5, "name": "Osric Takahara", "state": "CA", "type": "w2", "start_date": null, "email": "osric@hazelbrine.example"},
+        {"line": 6, "name": "Evadne Sobczak", "state": "CA", "type": "w2", "start_date": null, "email": "evadne@hazelbrine.example"},
+        {"line": 7, "name": "Ivo Trevelyan", "state": "CA", "type": "w2", "start_date": null, "email": "ivo@hazelbrine.example"},
+        {"line": 8, "name": "Honora Kaczmarek", "state": "VA", "type": "w2", "start_date": null, "email": null},
+        {"line": 9, "name": "Emeric Valdivia", "state": "CA", "type": "w2", "start_date": null, "email": "emeric@hazelbrine.example"},
+        {"line": 10, "name": "Annelise Okoye", "state": "VA", "type": "contractor", "start_date": null, "email": null},
+        {"line": 11, "name": "Anatole Strandberg", "state": "CA", "type": "contractor", "start_date": null, "email": "anatole@hazelbrine.example"}
+      ],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [],
+      "employees": [],
+      "questions": [
+        {"line": 1, "text": "should we stick with Cindervale at renewal or shop around?", "kind": "advice"}
+      ],
+      "answers": []
+    },
+    "M4": {
+      "facts": [
+        {"fact": "bor.signer_name", "line": 6, "text": "Clemency Dunsmore", "value": "Clemency Dunsmore", "sure": true, "kind": "correction"},
+        {"fact": "bor.signer_title", "line": 6, "text": "CEO", "value": "CEO", "sure": true, "kind": "new"},
+        {"fact": "payroll.section125", "line": 8, "text": "We don't have a Section 125 document", "value": "no", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 11, "text": "first of March", "value": "2027-03-01", "sure": true, "kind": "same"}
+      ],
+      "employees": [
+        {"line": 7, "name": "Honora Kaczmarek", "email": "honora@hazelbrine.example"}
+      ],
+      "questions": [
+        {"line": 12, "text": "What happens after I sign - do you send it to Cindervale or do I?", "kind": "setup"}
+      ],
+      "answers": [
+        {"request": "R2", "ask": "signer", "status": "answered", "line": 6},
+        {"request": "R2", "ask": "work_emails", "status": "answered", "line": 7},
+        {"request": "R2", "ask": "section125", "status": "answered", "line": 8},
+        {"request": "R2", "ask": "census", "status": "promised", "line": 9}
+      ]
+    },
+    "M5": {
+      "facts": [
+        {"fact": "audit.call_held", "line": 3, "text": "walked C and E through the cost audit", "value": "held", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 4, "text": "March, the 1st", "value": "2027-03-01", "sure": true, "kind": "same"},
+        {"fact": "setup.waiting_period", "line": 5, "text": "1st of the month after 30 days", "value": "first of month after 30 days", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [
+        {"line": 6, "text": "do I have to change anything in ADP before March or will you tell me?", "kind": "setup"}
+      ],
+      "answers": []
+    },
+    "M6": {
+      "facts": [
+        {"fact": "bor.signed_letter", "line": 2, "text": "Signed by Clemency Dunsmore", "value": "received", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_name", "line": 2, "text": "Clemency Dunsmore", "value": "Clemency Dunsmore", "sure": true, "kind": "same"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M2",
+      "asks": [
+        {"group": "census"},
+        {"group": "legal_name"},
+        {"group": "signer"},
+        {"group": "work_emails", "names": ["Honora Kaczmarek"]},
+        {"group": "start_dates", "names": ["Emeric Valdivia"]},
+        {"group": "waiting_period"},
+        {"group": "section125"}
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M3",
+      "asks": [
+        {"group": "census"},
+        {"group": "legal_name"},
+        {"group": "signer"},
+        {"group": "work_emails", "names": ["Honora Kaczmarek"]},
+        {"group": "start_dates", "names": ["Emeric Valdivia"]},
+        {"group": "waiting_period"},
+        {"group": "section125"}
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": true
+    },
+    {
+      "id": "R3",
+      "after": "M4",
+      "asks": [
+        {"group": "census"},
+        {"group": "legal_name"},
+        {"group": "start_dates", "names": ["Emeric Valdivia"]},
+        {"group": "waiting_period"}
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {"case": "missing", "fact": "setup.start_dates", "message": null},
+    {"case": "missing", "fact": "audit.census", "message": null},
+    {"case": "missing", "fact": "bor.legal_name", "message": null},
+    {"case": "corrected", "fact": "bor.signer_name", "message": "M4"},
+    {"case": "advice", "fact": null, "message": "M3"},
+    {"case": "setup_question", "fact": null, "message": "M4"},
+    {"case": "setup_question", "fact": null, "message": "M5"},
+    {"case": "partial_reply", "fact": null, "message": "M4"},
+    {"case": "fact_elsewhere", "fact": "bor.group_numbers", "message": "M2"},
+    {"case": "decoy:hypothetical", "fact": "audit.w2_count", "message": "M1"}
+  ]
+}

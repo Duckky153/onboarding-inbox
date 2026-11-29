@@ -1,0 +1,144 @@
+{
+ "fingerprint": "d17366a4d14ad593",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 6,
+    "quote": "it's the first of the month after 30 days",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "no",
+    "line": 7,
+    "quote": "Section 125: no, we don't have a plan document",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 12,
+    "quote": "Renewal is 4/1/27",
+    "sure": false,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 4,
+    "name": "Rafferty",
+    "email": "rafferty@tidewick.example"
+   },
+   {
+    "line": 5,
+    "name": "Zinnia Olmedo",
+    "email": "zinnia@tidewick.example"
+   }
+  ],
+  "questions": [
+   {
+    "line": 13,
+    "quote": "Is there a date you need those two by so the letter doesn't stall?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 4,
+    "quote": "Rafferty's email is rafferty@tidewick.example"
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 4,
+    "quote": "Rafferty's email is rafferty@tidewick.example"
+   },
+   {
+    "request": "F4.3",
+    "status": "answered",
+    "line": 4,
+    "quote": "Rafferty's email is rafferty@tidewick.example"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "it's the first of the month after 30 days"
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "it's the first of the month after 30 days"
+   },
+   {
+    "request": "F4.4",
+    "status": "answered",
+    "line": 6,
+    "quote": "it's the first of the month after 30 days"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 7,
+    "quote": "Section 125: no, we don't have a plan document"
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 7,
+    "quote": "Section 125: no, we don't have a plan document"
+   },
+   {
+    "request": "F3.7",
+    "status": "answered",
+    "line": 7,
+    "quote": "Section 125: no, we don't have a plan document"
+   },
+   {
+    "request": "F4.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "Section 125: no, we don't have a plan document"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 8,
+    "quote": "Henrike wants to send you both herself"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "Henrike wants to send you both herself"
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "Henrike wants to send you both herself"
+   },
+   {
+    "request": "F4.1",
+    "status": "promised",
+    "line": 8,
+    "quote": "Henrike wants to send you both herself"
+   },
+   {
+    "request": "F4.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "Henrike wants to send you both herself"
+   }
+  ]
+ }
+}

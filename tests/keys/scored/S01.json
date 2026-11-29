@@ -1,0 +1,528 @@
+{
+ "client": "S01",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 6,
+     "text": "4 W-2 employees",
+     "value": 4,
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 7,
+     "text": "Reno",
+     "value": "NV",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 8,
+     "text": "Varrowmede Health",
+     "value": "Varrowmede Health",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 8,
+     "text": "Jan 1",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 9,
+     "text": "Tamsworth Benefits Group",
+     "value": "Tamsworth Benefits Group",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 10,
+     "text": "Marit runs payroll",
+     "value": "Marit",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 10,
+     "text": "Gusto",
+     "value": "Gusto",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 4,
+     "text": "3 W-2 employees",
+     "value": 3,
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_notice",
+     "line": 12,
+     "text": "Your plan renewal is coming up",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-09-15"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 19,
+     "text": "Varrowmede Health",
+     "value": "Varrowmede Health",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 19,
+     "text": "2027-01-01",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 22,
+     "text": "Medical, group number VH4471820",
+     "value": "medical:VH4471820",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 24,
+     "text": "the first of the month after 30 days of employment",
+     "value": "first of month after 30 days",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 12,
+     "text": "the 3 of us on W-2",
+     "value": 3,
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 13,
+     "text": "California",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 14,
+     "text": "twice a month",
+     "value": "twice a month",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 15,
+     "text": "marit@tallowbrook.example",
+     "value": "marit@tallowbrook.example",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 6,
+     "name": "Caradoc Pellegrin",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "caradoc@tallowbrook.example"
+    },
+    {
+     "line": 7,
+     "name": "Marit Ostergaard",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "marit@tallowbrook.example"
+    },
+    {
+     "line": 8,
+     "name": "Tavi Dorrance",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": null
+    },
+    {
+     "line": 9,
+     "name": "Bastien Vrana",
+     "state": "CA",
+     "type": "contractor",
+     "start_date": null,
+     "email": "bastien.vrana@tallowbrook.example"
+    },
+    {
+     "line": 10,
+     "name": "Eilidh Maudsley",
+     "state": "CA",
+     "type": "contractor",
+     "start_date": null,
+     "email": null
+    }
+   ],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R1",
+     "ask": "employee_list",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R1",
+     "ask": "w2_count",
+     "status": "answered",
+     "line": 12
+    },
+    {
+     "request": "R1",
+     "ask": "admin_email",
+     "status": "answered",
+     "line": 15
+    },
+    {
+     "request": "R1",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 14
+    }
+   ]
+  },
+  "M4": {
+   "facts": [],
+   "employees": [],
+   "questions": [
+    {
+     "line": 2,
+     "text": "is that something we put together ourselves or does Tamsworth already have it?",
+     "kind": "setup"
+    }
+   ],
+   "answers": []
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "audit.census",
+     "line": 3,
+     "text": "census",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 5,
+     "text": "Caradoc Pellegrin",
+     "value": "Caradoc Pellegrin",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 5,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 6,
+     "text": "no",
+     "value": "no",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 12,
+     "text": "01/01/2027",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R3",
+     "ask": "census",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R3",
+     "ask": "signer",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R3",
+     "ask": "section125",
+     "status": "answered",
+     "line": 6
+    },
+    {
+     "request": "R3",
+     "ask": "legal_name",
+     "status": "promised",
+     "line": 8
+    },
+    {
+     "request": "R3",
+     "ask": "work_emails",
+     "status": "promised",
+     "line": 10
+    }
+   ]
+  },
+  "M6": {
+   "facts": [
+    {
+     "fact": "payroll.work_states",
+     "line": 5,
+     "text": "Truckee, CA",
+     "value": "CA",
+     "sure": true,
+     "kind": "correction"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 9,
+     "text": "do you need anything from Tavi directly, or is it just me and Marit?",
+     "kind": "setup"
+    }
+   ],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "audit.w2_count",
+     "values": [
+      4,
+      3
+     ]
+    }
+   ],
+   "broker_line": false
+  },
+  {
+   "id": "R2",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Tavi Dorrance"
+     ]
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "payroll.work_states",
+     "values": [
+      "NV",
+      "CA"
+     ]
+    }
+   ],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M4",
+   "asks": [
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Tavi Dorrance"
+     ]
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "payroll.work_states",
+     "values": [
+      "NV",
+      "CA"
+     ]
+    }
+   ],
+   "broker_line": false
+  },
+  {
+   "id": "R4",
+   "after": "M5",
+   "asks": [
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Tavi Dorrance"
+     ]
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "payroll.work_states",
+     "values": [
+      "NV",
+      "CA"
+     ]
+    }
+   ],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "missing",
+   "fact": "bor.legal_name",
+   "message": null
+  },
+  {
+   "case": "missing",
+   "fact": "setup.work_emails",
+   "message": null
+  },
+  {
+   "case": "two_answers",
+   "fact": "audit.w2_count",
+   "message": "M2"
+  },
+  {
+   "case": "two_answers",
+   "fact": "payroll.work_states",
+   "message": "M3"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M6"
+  },
+  {
+   "case": "partial_reply",
+   "fact": null,
+   "message": "M5"
+  },
+  {
+   "case": "decoy:hypothetical",
+   "fact": "audit.w2_count",
+   "message": "M1"
+  },
+  {
+   "case": "decoy:odd_number",
+   "fact": "bor.group_numbers",
+   "message": "M2"
+  },
+  {
+   "case": "decoy:call_booked",
+   "fact": "audit.call_held",
+   "message": "M6"
+  }
+ ]
+}

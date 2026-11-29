@@ -1,0 +1,207 @@
+{
+  "client": "S07",
+  "set": "scored",
+  "note": "Sample data. Every company, person, number and message here is made up.",
+  "company": "Larkspan Bio",
+  "domain": "larkspan.example",
+  "day0": "2026-11-05",
+  "contact": "Perdita Wrenshaw",
+  "specialist": "Lucy",
+  "messages": [
+    {
+      "id": "M1",
+      "kind": "kickoff",
+      "channel": "email",
+      "from_name": "Perdita Wrenshaw",
+      "from_email": "perdita@larkspan.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Svea Barandiaran"
+      ],
+      "date": "2026-11-05T09:12",
+      "subject": "new broker - Larkspan",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Glad we're finally doing this. Quick rundown befor my 10am:",
+        "",
+        "- 16 of us on W-2 today, plus 2 contractors",
+        "- 13 in the Bay Area, 3 in the Raleigh area",
+        "- medical only, with Wychbourne Health I think (Svea would know for sure)",
+        "- renews March 1st",
+        "- payroll is Deel. Svea Barandiaran (cc'd) runs it and will send you our list",
+        "",
+        "Our current broker hasn't called us back since September, hence this email.",
+        "",
+        "If we move both contractors onto W-2 in the spring we'd be at 18, nothing decided yet.",
+        "",
+        "Also, is it normal for a renewal to come in this much higher, or should we push back?",
+        "",
+        "Perdita",
+        "",
+        "Perdita Wrenshaw",
+        "Larkspan Bio"
+      ]
+    },
+    {
+      "id": "M2",
+      "kind": "team_list",
+      "channel": "email",
+      "from_name": "Svea Barandiaran",
+      "from_email": "svea@larkspan.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Perdita Wrenshaw"
+      ],
+      "date": "2026-11-05T15:41",
+      "subject": "Re: new broker - Larkspan",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Here's everyone, exported from our payroll this afternon. The two contractors are paid",
+        "through it too, they're just not on W-2.",
+        "",
+        "name | type | work email | location",
+        "Perdita Wrenshaw | W-2 | perdita@larkspan.example | Oakland",
+        "Svea Barandiaran | W-2 | svea@larkspan.example | Oakland",
+        "Casimir Olanrewaju | W-2 | casimir@larkspan.example | Berkeley",
+        "Leontine Kurokawa | W-2 | leontine@larkspan.example | San Francisco",
+        "Fridolin Esquivel | W-2 | fridolin@larkspan.example | Emeryville",
+        "Rosalba Tiwari | W-2 | rosalba@larkspan.example | Oakland",
+        "Hamza Mendonca | W-2 | | Alameda",
+        "Severine Vasilakis | W-2 | severine@larkspan.example | SF",
+        "Crispin Oyarzun | W-2 | crispin@larkspan.example | Berkeley",
+        "Valentina Moberly | W-2 | valentina@larkspan.example | Oakland",
+        "Konrad Pelletier | W-2 | konrad@larkspan.example | San Leandro",
+        "Lisette Iwamoto | W-2 | lisette@larkspan.example | Walnut Creek",
+        "Tadeo Jovanovic | W-2 | tadeo@larkspan.example | Emeryville",
+        "Fenna Karlsson | W-2 | fenna@larkspan.example | Durham, NC",
+        "Ingmar Laskaris | W-2 | ingmar@larkspan.example | Raleigh, NC",
+        "Maelle Quezada | W-2 | maelle@larkspan.example | Cary NC",
+        "Bastian Rinaldi | 1099 | bastian.r@larkspan.example | SF",
+        "Wiebke Stavros | contractor | | Chapel Hill, NC",
+        "",
+        "Hamza's inbox is still being set up, I'll send his address once IT gets to it.",
+        "We run payroll twice a month, the 15th and the last day. Anything payroll goes to",
+        "payroll@larkspan.example, which is me.",
+        "",
+        "Svea"
+      ]
+    },
+    {
+      "id": "M3",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Perdita Wrenshaw",
+      "from_email": "perdita@larkspan.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Svea Barandiaran"
+      ],
+      "date": "2026-11-10T08:52",
+      "subject": "Re: Larkspan onboarding",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Board week, so this is quick. Svea's covering the rest.",
+        "",
+        "- Wychbourne Health is our medical carrier, Svea double-checked the cards",
+        "- legal name: Larkspan Bio, Inc.",
+        "- I'll sign the broker of record letter. Perdita Wrenshaw, CEO",
+        "- census: our old broker says they'll send it by next Friday",
+        "- Section 125 doc: I've asked our accountant, she'll know. I'll forward what she sends.",
+        "",
+        "And a fix to my first email. I wrote March 1st for the renewal, that's wrong:",
+        "we renew 1 Feb 2027. I had our office lease in my head.",
+        "",
+        "Do you even need the old broker's census, or would an export straight from Deel do?",
+        "",
+        "P"
+      ]
+    },
+    {
+      "id": "M4",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Svea Barandiaran",
+      "from_email": "svea@larkspan.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Perdita Wrenshaw"
+      ],
+      "date": "2026-11-12T13:27",
+      "subject": "Re: Larkspan onboarding",
+      "attachments": [
+        "Wychbourne-renewal-2027.pdf",
+        "larkspan-census-nov2026.xlsx"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Filling in what Perdita didn't get to:",
+        "",
+        "Attached is the Wychbourne renewal letter, dated 10/29/26.",
+        "The census is attached too, our old broker sent it this morning (sooner then they said).",
+        "Medical group number is WYH5520718, top of the letter.",
+        "Hamza's work email exists now: hamza@larkspan.example",
+        "Name of the agency we're leaving: Perdita has the signed contract, I'll get it off her.",
+        "",
+        "Unrelated, but the Raleigh three keep telling me there are barely any in-network doctors",
+        "near them. Should the NC people be on a different plan from the Bay Area folks?",
+        "",
+        "Thx,",
+        "Svea"
+      ]
+    },
+    {
+      "id": "M5",
+      "kind": "call_notes",
+      "channel": "call_notes",
+      "from_name": "Lucy",
+      "from_email": "lucy@broker.example",
+      "role": "specialist",
+      "to": "you",
+      "cc": [],
+      "date": "2026-11-17T16:10",
+      "subject": "Call notes - Larkspan Bio",
+      "attachments": [],
+      "lines": [
+        "Call w/ Perdita (P) + Svea (S), Tue 11/17, ~40 min",
+        "",
+        "- walked P and S through the cost audit, P had most of the q's on the summary page",
+        "- renewal is 2/1/27, matches the Wychbourne letter. P's March date was a mixup",
+        "- BOR letter out for e-signature to P right after the call",
+        "- still open: name of the old agency (P hunting for the contract), new-hire wait,",
+        "  Section 125 (accountant hasn't replied yet)",
+        "- Deel side: pick up with S once the letter is back"
+      ]
+    },
+    {
+      "id": "M6",
+      "kind": "signed_letter",
+      "channel": "esign",
+      "from_name": "Signing service",
+      "from_email": "no-reply@sign.example",
+      "role": "service",
+      "to": "you",
+      "cc": [],
+      "date": "2026-11-18T07:58",
+      "subject": "Completed: Broker of record letter",
+      "attachments": [
+        "BOR-letter-signed.pdf"
+      ],
+      "lines": [
+        "All parties have signed.",
+        "Signed by Perdita Wrenshaw on Nov 18, 2026.",
+        "The signed copy is attached."
+      ]
+    }
+  ]
+}

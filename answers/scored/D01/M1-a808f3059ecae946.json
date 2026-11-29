@@ -1,0 +1,85 @@
+{
+ "fingerprint": "a808f3059ecae946",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Sablecrest",
+    "line": 4,
+    "quote": "We're on Sablecrest for medical.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 4,
+    "quote": "Renews in Jan, I think.",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 5,
+    "quote": "Payroll is on Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Noor",
+    "line": 5,
+    "quote": "Noor runs it.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 2,
+    "quote": "most in the Bay Area",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "AZ",
+    "line": 2,
+    "quote": "Anika in Phoenix",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "WA",
+    "line": 3,
+    "quote": "Rhys is remote in Seattle.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 2,
+    "name": "Anika",
+    "state": "AZ"
+   },
+   {
+    "line": 3,
+    "name": "Rhys",
+    "state": "WA"
+   }
+  ],
+  "questions": [
+   {
+    "line": 6,
+    "quote": "Honestly, are we better off on an HSA plan?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

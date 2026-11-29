@@ -1,0 +1,76 @@
+{
+ "fingerprint": "b7b0231360ad0403",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 8,
+    "quote": "Renewal date 02/01/2027.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 8,
+    "quote": "Notice date 11/02/2026.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Sablecrest",
+    "line": 7,
+    "quote": "Sablecrest Health Plan renewal for QUILLMONT LABS INC",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "QUILLMONT LABS INC",
+    "line": 7,
+    "quote": "QUILLMONT LABS INC",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical SHM402276",
+    "line": 9,
+    "quote": "Medical: group no. SHM402276",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental SHD918830",
+    "line": 10,
+    "quote": "Dental: group no. SHD918830",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Fernhollow Benefits",
+    "line": 13,
+    "quote": "Fernhollow Benefits",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 11,
+    "quote": "New-hire wait: 1st of the month after 30 days.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

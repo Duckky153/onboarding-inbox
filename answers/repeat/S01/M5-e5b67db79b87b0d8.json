@@ -1,0 +1,137 @@
+{
+ "fingerprint": "e5b67db79b87b0d8",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Caradoc Pellegrin",
+    "line": 5,
+    "quote": "Caradoc Pellegrin, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "Caradoc Pellegrin, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "no",
+    "line": 6,
+    "quote": "Section 125, no. We've never had one",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 12,
+    "quote": "We renew 01/01/2027",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 3,
+    "quote": "Tamsworth sent the census over on Friday, it's attached.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 3,
+    "quote": "Tamsworth sent the census over on Friday, it's attached."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Tamsworth sent the census over on Friday, it's attached."
+   },
+   {
+    "request": "F3.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Tamsworth sent the census over on Friday, it's attached."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "broker letter: I'll be the one signing. Caradoc Pellegrin, CEO"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "broker letter: I'll be the one signing. Caradoc Pellegrin, CEO"
+   },
+   {
+    "request": "F3.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "broker letter: I'll be the one signing. Caradoc Pellegrin, CEO"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125, no. We've never had one"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125, no. We've never had one"
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125, no. We've never had one"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 8,
+    "quote": "Our lawyer has it, I'll send it once she gets back to me"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "Our lawyer has it, I'll send it once she gets back to me"
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "Our lawyer has it, I'll send it once she gets back to me"
+   },
+   {
+    "request": "F2.4",
+    "status": "promised",
+    "line": 10,
+    "quote": "I'll set him up with a work one this week and send it along"
+   },
+   {
+    "request": "F3.4",
+    "status": "promised",
+    "line": 10,
+    "quote": "I'll set him up with a work one this week and send it along"
+   }
+  ]
+ }
+}

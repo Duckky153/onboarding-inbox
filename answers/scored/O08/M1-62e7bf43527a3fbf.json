@@ -1,0 +1,42 @@
+{
+ "fingerprint": "62e7bf43527a3fbf",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "31",
+    "line": 2,
+    "quote": "about 31 W-2 folks",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Larkspur Mutual",
+    "line": 3,
+    "quote": "Larkspur Mutual",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 4,
+    "quote": "I think renewal is in February",
+    "sure": false,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 5,
+    "quote": "Could you tell me if this plan is good for a small team?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

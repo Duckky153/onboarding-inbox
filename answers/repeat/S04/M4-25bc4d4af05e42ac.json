@@ -1,0 +1,65 @@
+{
+ "fingerprint": "25bc4d4af05e42ac",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 3,
+    "quote": "Attached is the census Kittering had on file for us",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 5,
+    "quote": "Section 125: yes, we have the POP doc from when we set up payroll.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 4,
+    "name": "Roderick",
+    "email": "roderick@dovecrest.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 3,
+    "quote": "Attached is the census Kittering had on file for us"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Attached is the census Kittering had on file for us"
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 4,
+    "quote": "Roderick will be roderick@dovecrest.example"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: yes, we have the POP doc from when we set up payroll."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: yes, we have the POP doc from when we set up payroll."
+   }
+  ]
+ }
+}

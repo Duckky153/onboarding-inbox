@@ -1,0 +1,68 @@
+{
+ "fingerprint": "8fd1136d4ecb139c",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Penwarren Health Plans",
+    "line": 17,
+    "quote": "Carrier: Penwarren Health Plans",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 19,
+    "quote": "Renewal effective: 04/01/2027",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 15,
+    "quote": "Notice date: 10/01/2026",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Brackenlow Robotics, Inc.",
+    "line": 16,
+    "quote": "Employer: Brackenlow Robotics, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical PW4417093",
+    "line": 18,
+    "quote": "Medical group number: PW4417093",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Tullwood Benefits Group",
+    "line": 28,
+    "quote": "Tullwood Benefits Group",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 20,
+    "quote": "New employees eligible: first of the month following 30 days of employment",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

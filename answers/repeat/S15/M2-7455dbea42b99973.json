@@ -1,0 +1,84 @@
+{
+ "fingerprint": "7455dbea42b99973",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Fallowmere Health Plans",
+    "line": 20,
+    "quote": "Insurer: Fallowmere Health Plans",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 24,
+    "quote": "Renewal effective: 1 Feb 2027",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 16,
+    "quote": "Your group renewal notice for the coming plan year is below.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 4,
+    "quote": "I also attached the census file they put together for us in July.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Larkhollow Labs, Inc.",
+    "line": 19,
+    "quote": "Employer: Larkhollow Labs, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical MW4471902",
+    "line": 22,
+    "quote": "Medical, group MW4471902",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental MWD305816",
+    "line": 23,
+    "quote": "Dental, group MWD305816",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Marrowgate Benefits Group",
+    "line": 32,
+    "quote": "Client Manager, Marrowgate Benefits Group",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 60 days",
+    "line": 25,
+    "quote": "New hires: eligible the first of the month after 60 days of employment",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

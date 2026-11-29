@@ -1,0 +1,53 @@
+{
+ "fingerprint": "55e926e9b3d95797",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 19,
+    "line_end": "20",
+    "quote": "This is advance notice that your group coverage with Calderbrook Health Plans will renew",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 20,
+    "quote": "on 2027-04-01. These lines of coverage carry over to the new plan year:",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical CB58209M",
+    "line": 22,
+    "quote": "Medical - group CB58209M",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental CB58209D",
+    "line": 23,
+    "quote": "Dental - group CB58209D",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "wrenna@tidewick.example",
+    "line": 4,
+    "quote": "wrenna@tidewick.example",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "band": "26 or more",
+ "client": "P02",
+ "set": "practice",
+ "w2_current": 28,
+ "upcoming_hires": 1,
+ "contractors": 0,
+ "states": [
+  "CA",
+  "NV"
+ ],
+ "payroll_tool": "Deel",
+ "lines": [
+  "medical"
+ ],
+ "day0": "2026-10-05",
+ "renewal_date": "2027-03-01",
+ "messages": [
+  "kickoff",
+  "notice_forward",
+  "team_list",
+  "reply",
+  "reply"
+ ],
+ "cases": [
+  {
+   "case": "missing",
+   "fact": "audit.census"
+  },
+  {
+   "case": "missing",
+   "fact": "bor.current_broker"
+  },
+  {
+   "case": "two_answers",
+   "fact": "bor.signer_name"
+  },
+  {
+   "case": "corrected",
+   "fact": "payroll.work_states"
+  },
+  {
+   "case": "advice"
+  },
+  {
+   "case": "setup_question"
+  }
+ ],
+ "decoys": [],
+ "date_formats": [
+  "2027-03-01",
+  "Mar 1",
+  "3/1/27"
+ ],
+ "audit_call": "none",
+ "signed_letter": false,
+ "clean": false,
+ "writer": "claude"
+}

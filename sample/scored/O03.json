@@ -1,0 +1,194 @@
+{
+ "client": "O03",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Pebblekite Labs",
+ "domain": "pebblekite.example",
+ "day0": "2026-10-05",
+ "contact": "Seren Venn",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Seren Venn",
+   "from_email": "seren@pebblekite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-05T09:12",
+   "subject": "Benefits handoff",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "We're 8 W-2 folks, I think. Moving over from",
+    "Cedarline Benefits. On ADP, I run it.",
+    "Could use a fresh look before renewal."
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Seren Venn",
+   "from_email": "seren@pebblekite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Ilan Dahle"
+   ],
+   "date": "2026-10-06T11:03",
+   "subject": "Fwd: Renewal packet",
+   "attachments": [
+    "renewal-packet.pdf"
+   ],
+   "lines": [
+    "Forwarding what came in from the carrier.",
+    "---------- Forwarded message ---------",
+    "From: Nola Quill <nola@cedarline.example>",
+    "Date: 8/28/26",
+    "Subject: Pebblekite Labs, Inc. renewal",
+    "",
+    "Pebblekite Labs, Inc. has medical coverage with",
+    "Ostrevane Health, group number M7Q4Z9P2.",
+    "Dental coverage is with Ostrevane Health, group",
+    "number D3K8V1R6. Renewal date: January 1, 2027.",
+    "New hires are eligible the first of the month",
+    "after hire. Details are in the attached renewal.",
+    "Mailing reference 77102488. Service: 555-0146."
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "email",
+   "from_name": "Ilan Dahle",
+   "from_email": "ilan@pebblekite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Seren Venn"
+   ],
+   "date": "2026-10-07T14:28",
+   "subject": "Roster, quick paste",
+   "attachments": [
+    "people.csv"
+   ],
+   "lines": [
+    "Name | Type | Location | Start | Work email",
+    "Seren Venn | W-2 | Oakland, CA | | seren@pebblekite.example",
+    "Ilan Dahle | W-2 | CA | | ilan@pebblekite.example",
+    "Tavi Fjell | FT | CA | | tavi@pebblekite.example",
+    "Jori Eskola | contractor | CA | | jori@pebblekite.example",
+    "Eda Nox | W-2 | Portland, OR | | eda@pebblekite.example",
+    "Sumi Vale | W-2 | CA | 11/02/26 |",
+    "Renn Orlo | W-2 | CA | | renn@pebblekite.example",
+    "Kiva Dahle | 1099 | Nevada | | kiva@pebblekite.example",
+    "Oren Eskola | employee | San Jose | | oren@pebblekite.example"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-08T16:10",
+   "subject": "",
+   "attachments": [],
+   "lines": [
+    "- Seren + Ilan on call",
+    "- walked them through the cost audit",
+    "- Seren: should we switch to a plan with a",
+    "  bigger provider network?",
+    "- BOR letter sent for e-signature"
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Seren Venn",
+   "from_email": "seren@pebblekite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Ilan Dahle"
+   ],
+   "date": "2026-10-09T10:02",
+   "subject": "Re: a few details",
+   "attachments": [],
+   "lines": [
+    "Ilan, our founder, will sign. I think title is",
+    "CEO. Renewal is Jan 1, I believe. We have",
+    "the team list attached above; Sumi starts Nov 2.",
+    "I can send her email and the census later today."
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Ilan Dahle",
+   "from_email": "ilan@pebblekite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Seren Venn"
+   ],
+   "date": "2026-10-12T13:34",
+   "subject": "Re: signer and payroll",
+   "attachments": [
+    "census-oct.csv"
+   ],
+   "lines": [
+    "Correction, Seren is signing as CEO, not me.",
+    "The notice says January 1, 2027, so that's firm.",
+    "Payroll is Rippling; I handle it, ilan@pebblekite.example.",
+    "Every other Friday. Section 125, not sure yet.",
+    "Census attached. Could you tell me if the dental",
+    "plan is any good compared with what we have?"
+   ]
+  },
+  {
+   "id": "M7",
+   "kind": "signed_letter",
+   "channel": "esign",
+   "from_name": "Signing service",
+   "from_email": "no-reply@sign.example",
+   "role": "service",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-13T08:55",
+   "subject": "Completed: Broker of record letter",
+   "attachments": [
+    "BOR-letter-signed.pdf"
+   ],
+   "lines": [
+    "All parties have signed.",
+    "Signed by Seren Venn on October 12, 2026.",
+    "The signed copy is attached."
+   ]
+  },
+  {
+   "id": "M8",
+   "kind": "question",
+   "channel": "chat",
+   "from_name": "Sumi Vale",
+   "from_email": "sumi@pebblekite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-14T15:06",
+   "subject": "",
+   "attachments": [],
+   "lines": [
+    "Do I need to enroll before my first day?"
+   ]
+  }
+ ]
+}

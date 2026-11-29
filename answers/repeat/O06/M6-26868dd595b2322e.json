@@ -1,0 +1,55 @@
+{
+ "fingerprint": "26868dd595b2322e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 1,
+    "quote": "We use Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Ragna",
+    "line": 1,
+    "quote": "I run payroll",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 1,
+    "quote": "Pay is every other Friday.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "Can contractors join the medical plan?",
+    "kind": "advice"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F4.2",
+    "status": "answered",
+    "line": 1,
+    "quote": "We use Gusto"
+   },
+   {
+    "request": "F4.4",
+    "status": "answered",
+    "line": 1,
+    "quote": "Pay is every other Friday."
+   }
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "client": "D01",
+ "set": "demo",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Quillmont Labs",
+ "domain": "quillmont.example",
+ "day0": "2026-11-16",
+ "contact": "Nikhil Sato",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Nikhil Sato",
+   "from_email": "nikhil@quillmont.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Noor Sadeghpour"
+   ],
+   "date": "2026-11-16T09:12",
+   "subject": "Kicking off benefits",
+   "attachments": [],
+   "lines": [
+    "Hi! Excited to get going. Quick dump of where we are:",
+    "~14 of us, most in the Bay Area, Anika in Phoenix and",
+    "Rhys is remote in Seattle.",
+    "We're on Sablecrest for medical. Renews in Jan, I think.",
+    "Payroll is on Gusto, Noor runs it.",
+    "Honestly, are we better off on an HSA plan?",
+    "Noor will send the team list. I'll forward the renewal",
+    "notice tonight.",
+    "N"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Nikhil Sato",
+   "from_email": "nikhil@quillmont.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Noor Sadeghpour"
+   ],
+   "date": "2026-11-16T18:40",
+   "subject": "Fwd: Your Sablecrest renewal notice",
+   "attachments": [
+    "Sablecrest-renewal-2027.pdf"
+   ],
+   "lines": [
+    "Notice from our broker below. Turns out it's Feb 1, not Jan.",
+    "---------- Forwarded message ---------",
+    "From: Gretchen Albers <gretchen@fernhollow.example>",
+    "Date: Mon, Nov 2, 2026 at 8:04 AM",
+    "Subject: Your Sablecrest renewal notice",
+    "",
+    "Sablecrest Health Plan renewal for QUILLMONT LABS INC",
+    "Notice date 11/02/2026. Renewal date 02/01/2027.",
+    "Medical: group no. SHM402276",
+    "Dental: group no. SHD918830",
+    "New-hire wait: 1st of the month after 30 days.",
+    "Full details are in the attached renewal.",
+    "Gretchen Albers | Fernhollow Benefits | 555-0147",
+    "> On Jan 9, 2026, Nikhil Sato wrote:",
+    "> Thanks Gretchen, so we're set, effective 2/1/2026."
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "chat",
+   "from_name": "Noor Sadeghpour",
+   "from_email": "noor@quillmont.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-11-16T19:05",
+   "subject": "",
+   "attachments": [
+    "quillmont-census.xlsx"
+   ],
+   "lines": [
+    "Hi! Team list below.",
+    "Census file attached: quillmont-census.xlsx",
+    "For payroll, reach me at noor@quillmont.example",
+    "name, location, type, work email, start date",
+    "Nikhil Sato, SF, W-2, nikhil@quillmont.example",
+    "Noor Sadeghpour, SF, W-2, noor@quillmont.example",
+    "Ilse Varga, Oakland, W-2, ilse@quillmont.example",
+    "Corwin Abeyta, SF, W2, corwin@quillmont.example",
+    "Saoirse Nakashima, Berkeley, W-2, saoirse@quillmont.example",
+    "Anika Pellerin, Phoenix, W-2, anika@quillmont.example",
+    "Benedikt Mbatha, SF, W-2, benedikt@quillmont.example",
+    "Thandi Rasmussen, San Jose, W-2, thandi@quillmont.example",
+    "Pilar Iwasaki, SF, W2, pilar@quillmont.example",
+    "Rhys Wendt, Seattle, W-2, rhys@quillmont.example",
+    "Idris Zeller, Oakland, W-2, idris@quillmont.example",
+    "Beatrix Nwosu, SF, W-2, beatrix@quillmont.example",
+    "Kaveh Brannigan, Palo Alto, W-2, kaveh@quillmont.example",
+    "Linnea Cordero, SF, W2, linnea@quillmont.example",
+    "Hana Diaz, Oakland, W-2, , 12/1/26",
+    "Mattias Ybarra, SF, W-2, mattias@quillmont.example, 2026-12-01",
+    "Xenia Koval, Lisbon PT, contractor, xenia@quillmont.example"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Noor Sadeghpour",
+   "from_email": "noor@quillmont.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Nikhil Sato"
+   ],
+   "date": "2026-11-17T10:02",
+   "subject": "Re: Kicking off benefits",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "Nikhil is the signer on our side.",
+    "Payroll runs every other Friday.",
+    "Section 125 doc: not sure we have one, tbh.",
+    "Hana's email isn't set up yet, I'll send it when it is.",
+    "Also Rhys moved to Denver, CO last month, so not WA.",
+    "Can our part-time designer join, and which plan fits her?",
+    "Thnaks,",
+    "Noor"
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-11-17T14:30",
+   "subject": "COST AUDIT CALL",
+   "attachments": [],
+   "lines": [
+    "w/ Nikhil + Noor",
+    "- Walked Nikhil and Noor through the cost audit.",
+    "- Nikhil signs the BOR letter. Title: CEO.",
+    "- Noor asked: When do people get new ID cards?",
+    "- BOR letter to Nikhil for e-signature after the call.",
+    "- Hana's email still to come from Noor."
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "signed_letter",
+   "channel": "esign",
+   "from_name": "Signing service",
+   "from_email": "no-reply@sign.example",
+   "role": "service",
+   "to": "you",
+   "cc": [],
+   "date": "2026-11-19T11:20",
+   "subject": "Completed: Broker of record letter",
+   "attachments": [
+    "BOR-letter-signed.pdf"
+   ],
+   "lines": [
+    "All parties have signed.",
+    "Signed by Nikhil Sato on Nov 19, 2026.",
+    "The signed copy is attached."
+   ]
+  }
+ ]
+}

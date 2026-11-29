@@ -1,0 +1,26 @@
+{
+ "fingerprint": "72e6471bf9747103",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 1,
+    "quote": "Walked Berit and Ivo through the cost audit on the call.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "Ivo asked: can Tavi join the plan before the start date?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

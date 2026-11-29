@@ -1,0 +1,215 @@
+{
+  "client": "S21",
+  "set": "scored",
+  "note": "Sample data. Every company, person, number and message here is made up.",
+  "company": "Tarnhollow Robotics",
+  "domain": "tarnhollow.example",
+  "day0": "2026-09-18",
+  "contact": "Albrecht Applegarth",
+  "specialist": "Lucy",
+  "messages": [
+    {
+      "id": "M1",
+      "kind": "kickoff",
+      "channel": "email",
+      "from_name": "Albrecht Applegarth",
+      "from_email": "albrecht@tarnhollow.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Melisande Northcott",
+        "Katalin Ingersoll"
+      ],
+      "date": "2026-09-18T08:52",
+      "subject": "Re: time to switch brokers",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Adding you to the old thread where Mel and I first talked about leaving our broker. Short",
+        "version of where things stand now:",
+        "",
+        "- we're an Oakland robotics shop, 16 W-2 employees",
+        "- medical only, with Bellwyn Health. renews 1/1/27",
+        "- broker is Hollisford Benefits Group. nice people, but replies take a week or more",
+        "- payroll is Gusto, Katalin Ingersoll runs it (cc'd). she'll get you a roster",
+        "",
+        "I'd like this wrapped up well before the holidays, nobody here wants a December scramble.",
+        "Tell me what you need from me first.",
+        "",
+        "Albrecht",
+        "",
+        "> On Mar 1, 2026, Melisande Northcott <mel@tarnhollow.example> wrote:",
+        "> Al, we're up to 11 on W-2 now. Before the next renewal I think we need a broker",
+        "> who answers email inside a day."
+      ]
+    },
+    {
+      "id": "M2",
+      "kind": "team_list",
+      "channel": "email",
+      "from_name": "Katalin Ingersoll",
+      "from_email": "katalin@tarnhollow.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Albrecht Applegarth"
+      ],
+      "date": "2026-09-21T10:37",
+      "subject": "Tarnhollow roster",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Roster below, pulled this morning. Ildiko started two weeks ago and IT hasn't set up her",
+        "inbox yet, so that one's blank.",
+        "",
+        "Name\tStatus\tWork email\tBased in",
+        "Albrecht Applegarth\tW-2\talbrecht@tarnhollow.example\tOakland",
+        "Melisande Northcott\tW-2\tmel@tarnhollow.example\tOakland",
+        "Katalin Ingersoll\tW-2\tkatalin@tarnhollow.example\tOakland",
+        "Reinhold Zamorano\tW-2\treinhold@tarnhollow.example\tAlameda",
+        "Annelie Kincaid\tFT\tannelie@tarnhollow.example\tBerkeley",
+        "Dietrich Yablonski\tFT\tdietrich@tarnhollow.example\tOakland",
+        "Florentyna Coldwell\tW-2\tflorentyna@tarnhollow.example\tSan Francisco",
+        "Ildiko Kowalewski\tW-2\t\tOakland",
+        "Jadwiga Prendergast\temployee\tjadwiga@tarnhollow.example\tEmeryville",
+        "Nadezhda Wexley\tW-2\tnadezhda@tarnhollow.example\tOakland",
+        "Sebastiano Holmgren\tFT\tsebastiano@tarnhollow.example\tSan Leandro",
+        "Benedikta Gundersen\tW-2\tbenedikta@tarnhollow.example\tBerkeley",
+        "Silvester Underhill\tW-2\tsilvester@tarnhollow.example\tBoston",
+        "Vespera Trelawney\tW-2\tvespera@tarnhollow.example\tSomerville, MA",
+        "Gottfried Iverson\tW-2\tgottfried@tarnhollow.example\tArlington, VA",
+        "",
+        "That's 15 W-2, no contractors at the moment.",
+        "Payroll runs on the 1st and 15th.",
+        "New hires get medical from the first of the month after their start date.",
+        "",
+        "Katalin"
+      ]
+    },
+    {
+      "id": "M3",
+      "kind": "question",
+      "channel": "chat",
+      "from_name": "Melisande Northcott",
+      "from_email": "mel@tarnhollow.example",
+      "role": "client",
+      "to": "you",
+      "cc": [],
+      "date": "2026-09-21T14:08",
+      "subject": "",
+      "attachments": [],
+      "lines": [
+        "hey Lucy, Mel here, cofounder. when does Hollisford find out we're leaving?",
+        "also for the letter, legal name on the Bellwyn paperwork is Tarnhollow Robotics, Inc."
+      ]
+    },
+    {
+      "id": "M4",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Katalin Ingersoll",
+      "from_email": "katalin@tarnhollow.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Albrecht Applegarth"
+      ],
+      "date": "2026-09-23T11:20",
+      "subject": "Re: Tarnhollow onboarding",
+      "attachments": [
+        "Bellwyn-renewal-notice-2027.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Here's what I could pull together:",
+        "",
+        "- we have 15 W-2 employees, the roster I sent Monday is everyone",
+        "- the renewal notice from Bellwyn is attached. It's dated 9/9/26",
+        "- medical group number on it: BWH40027715",
+        "- Ildiko's inbox works now: ildiko@tarnhollow.example",
+        "- census: I asked Hollisford for theirs, they said by next Friday",
+        "",
+        "Correction on payroll: it's not me anymore. Reinhold Zamorano took it over in August, so",
+        "payroll questions go to him at reinhold@tarnhollow.example",
+        "",
+        "Katalin"
+      ]
+    },
+    {
+      "id": "M5",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Reinhold Zamorano",
+      "from_email": "reinhold@tarnhollow.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Albrecht Applegarth",
+        "Katalin Ingersoll"
+      ],
+      "date": "2026-09-28T09:41",
+      "subject": "Re: Tarnhollow onboarding",
+      "attachments": [
+        "Tarnhollow-Section125-plan-doc.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Reinhold here, picking up the open items from Katalin's note:",
+        "",
+        "- Section 125: yes, we have the plan document. Attached",
+        "- the letter: Albrecht Applegarth signs it, title CEO",
+        "- correction on pay schedule: it's every other Friday, not the 1st and 15th. I moved us",
+        "  over in August and Katalin still had the old setup in her head",
+        "- census: Katalin will forward it the minute Hollisford sends it",
+        "",
+        "Reinhold"
+      ]
+    },
+    {
+      "id": "M6",
+      "kind": "call_notes",
+      "channel": "call_notes",
+      "from_name": "Lucy",
+      "from_email": "lucy@broker.example",
+      "role": "specialist",
+      "to": "you",
+      "cc": [],
+      "date": "2026-09-30T14:30",
+      "subject": "Call notes - Tarnhollow",
+      "attachments": [],
+      "lines": [
+        "Call w/ Albrecht (AA) + Reinhold (RZ), 30 min",
+        "",
+        "- walked AA + RZ through the cost audit, page by page",
+        "- AA wants everything wrapped before Bellwyn's renewal",
+        "- census still outstanding, RZ says Hollisford hasn't sent it",
+        "- BOR letter out to AA for e-signature at end of call",
+        "- next: watch for the signature, nudge on census Fri"
+      ]
+    },
+    {
+      "id": "M7",
+      "kind": "signed_letter",
+      "channel": "esign",
+      "from_name": "Signing service",
+      "from_email": "no-reply@sign.example",
+      "role": "service",
+      "to": "you",
+      "cc": [],
+      "date": "2026-10-01T07:58",
+      "subject": "Completed: Broker of record letter",
+      "attachments": [
+        "BOR-letter-signed.pdf"
+      ],
+      "lines": [
+        "All parties have signed.",
+        "Signed by Albrecht Applegarth on Oct 1, 2026.",
+        "The signed copy is attached."
+      ]
+    }
+  ]
+}

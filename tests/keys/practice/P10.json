@@ -1,0 +1,59 @@
+{
+  "client": "P10",
+  "messages": {
+    "M1": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 6, "text": "4 W-2 employees", "value": 4, "sure": true, "kind": "new"},
+        {"fact": "bor.signer_name", "line": 8, "text": "Leocadia Tregarthen", "value": "Leocadia Tregarthen", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_title", "line": 8, "text": "CEO", "value": "CEO", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_name", "line": 10, "text": "Anselm Trevaskis", "value": "Anselm Trevaskis", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {"fact": "audit.census", "line": 3, "text": "attached the census file", "value": "received", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_notice", "line": 9, "text": "2027 renewal notice", "value": "received", "sure": true, "kind": "new", "date": "2026-09-09"},
+        {"fact": "bor.legal_name", "line": 16, "text": "Ostlewick Analytics, Inc.", "value": "Ostlewick Analytics, Inc.", "sure": true, "kind": "new"},
+        {"fact": "audit.carrier", "line": 17, "text": "Ambergate Health Plan", "value": "Ambergate Health Plan", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 18, "text": "Medical group # AMB40731", "value": "medical:AMB40731", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 19, "text": "Vision group # AMV22958", "value": "vision:AMV22958", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 20, "text": "1 Feb 2027", "value": "2027-02-01", "sure": true, "kind": "new"},
+        {"fact": "setup.waiting_period", "line": 21, "text": "first of the month following 30 days of employment", "value": "first of month after 30 days", "sure": true, "kind": "new"},
+        {"fact": "bor.current_broker", "line": 30, "text": "Corrandale Benefits Group", "value": "Corrandale Benefits Group", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {"fact": "payroll.tool", "line": 10, "text": "Gusto", "value": "Gusto", "sure": true, "kind": "new"},
+        {"fact": "payroll.schedule", "line": 10, "text": "every other Friday", "value": "every two weeks", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_email", "line": 11, "text": "payroll@ostlewick.example", "value": "payroll@ostlewick.example", "sure": true, "kind": "new"},
+        {"fact": "payroll.section125", "line": 12, "text": "Section 125: no", "value": "no", "sure": true, "kind": "new"}
+      ],
+      "employees": [
+        {"line": 4, "name": "Leocadia Tregarthen", "state": "CA", "type": "w2", "start_date": null, "email": "leocadia@ostlewick.example"},
+        {"line": 5, "name": "Anselm Trevaskis", "state": "CA", "type": "w2", "start_date": null, "email": "anselm@ostlewick.example"},
+        {"line": 6, "name": "Ilaria Selvaggio", "state": "CA", "type": "w2", "start_date": null, "email": "ilaria@ostlewick.example"},
+        {"line": 7, "name": "Torvald Ingleby", "state": "CA", "type": "w2", "start_date": null, "email": "torvald@ostlewick.example"}
+      ],
+      "questions": [],
+      "answers": []
+    },
+    "M4": {
+      "facts": [],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [],
+  "planted": [
+    {"case": "decoy:broker_contact", "fact": "bor.current_broker", "message": "M2"},
+    {"case": "decoy:call_booked", "fact": "audit.call_held", "message": "M4"}
+  ]
+}

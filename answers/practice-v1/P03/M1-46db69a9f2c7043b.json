@@ -1,0 +1,68 @@
+{
+ "fingerprint": "46db69a9f2c7043b",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "23",
+    "line": 5,
+    "quote": "23 W-2 employees today",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Quellbrook Health",
+    "line": 7,
+    "quote": "it's with Quellbrook Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 8,
+    "quote": "renews April 1st I think?",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Fenwright Benefits Group",
+    "line": 10,
+    "quote": "current broker is Fenwright Benefits Group",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 9,
+    "quote": "payroll runs through Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Pascoe Lusk",
+    "line": 9,
+    "quote": "Pascoe Lusk handles it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "MN",
+    "line": 6,
+    "quote": "5 up in Minnesota",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "fingerprint": "d333ef5c7f7cca17",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "bor.signed_letter",
+    "value": "received",
+    "line": 1,
+    "quote": "All parties have signed.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Boris Noll",
+    "line": 2,
+    "quote": "Signed by Boris Noll on October 13, 2026.",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

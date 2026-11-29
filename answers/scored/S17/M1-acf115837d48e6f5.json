@@ -1,0 +1,82 @@
+{
+ "fingerprint": "acf115837d48e6f5",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "6",
+    "line": 6,
+    "quote": "six of us on W-2 right now incl. me",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Coastmere",
+    "line": 7,
+    "quote": "health plan is with Coastmere",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-05-01",
+    "line": 7,
+    "quote": "renews 1 May 2027",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Calderbank Benefit Partners",
+    "line": 3,
+    "quote": "Calderbank Benefit Partners",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Rippling",
+    "line": 9,
+    "quote": "payroll is in Rippling",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 9,
+    "quote": "we run it every other Friday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 8,
+    "quote": "everyone's in the Bay Area",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NV",
+    "line": 8,
+    "quote": "Jarrah, who works from Reno",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 8,
+    "name": "Jarrah",
+    "state": "NV"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

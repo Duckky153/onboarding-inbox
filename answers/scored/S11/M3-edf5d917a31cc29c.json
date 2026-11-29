@@ -1,0 +1,17 @@
+{
+ "fingerprint": "edf5d917a31cc29c",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "once the letter's signed, do we tell our current broker ourselves or do you handle that?",
+    "kind": "setup"
+   }
+  ],
+  "requests": []
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "fingerprint": "8c4f824c30864bfe",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Senara Vellacott",
+    "line": 5,
+    "quote": "Senara Vellacott, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "Senara Vellacott, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 60 days",
+    "line": 6,
+    "quote": "new hires have always waited until the first of the month after 60 days",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 7,
+    "quote": "section 125 doc: not sure.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 5,
+    "quote": "Senara Vellacott, CEO"
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "Senara Vellacott, CEO"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 6,
+    "quote": "new hires have always waited until the first of the month after 60 days"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "new hires have always waited until the first of the month after 60 days"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 7,
+    "quote": "section 125 doc: not sure."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "section 125 doc: not sure."
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 9,
+    "quote": "I'll get it exactly from her this week"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 9,
+    "quote": "I'll get it exactly from her this week"
+   }
+  ]
+ }
+}

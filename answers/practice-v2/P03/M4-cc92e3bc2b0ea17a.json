@@ -1,0 +1,17 @@
+{
+ "fingerprint": "cc92e3bc2b0ea17a",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 1,
+    "quote": "hey Lucy, once the broker letter is signed do you let Fenwright know, or is that on us?",
+    "kind": "setup"
+   }
+  ],
+  "requests": []
+ }
+}

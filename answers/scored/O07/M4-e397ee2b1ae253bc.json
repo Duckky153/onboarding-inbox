@@ -1,0 +1,95 @@
+{
+ "fingerprint": "e397ee2b1ae253bc",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 1,
+    "quote": "Walked Nessa and Ivo through the cost audit on call.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 2,
+    "quote": "Ivo says renewal is March 1, not February 1.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Boris Noll",
+    "line": 4,
+    "quote": "Boris Noll, CFO, is signer; sent BOR letter for e-sign.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CFO",
+    "line": 4,
+    "quote": "Boris Noll, CFO, is signer; sent BOR letter for e-sign.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Alderline Benefits",
+    "line": 5,
+    "quote": "Current broker is Alderline Benefits.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 3,
+    "quote": "Would a higher deductible usually lower our cost?",
+    "kind": "advice"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 5,
+    "quote": "Current broker is Alderline Benefits."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 4,
+    "quote": "Boris Noll, CFO, is signer; sent BOR letter for e-sign."
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 5,
+    "quote": "Current broker is Alderline Benefits."
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 4,
+    "quote": "Boris Noll, CFO, is signer; sent BOR letter for e-sign."
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 5,
+    "quote": "Current broker is Alderline Benefits."
+   },
+   {
+    "request": "F3.6",
+    "status": "answered",
+    "line": 4,
+    "quote": "Boris Noll, CFO, is signer; sent BOR letter for e-sign."
+   }
+  ]
+ }
+}

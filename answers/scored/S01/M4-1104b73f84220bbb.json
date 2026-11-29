@@ -1,0 +1,17 @@
+{
+ "fingerprint": "1104b73f84220bbb",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "is that something we put together ourselves or does Tamsworth already have it?",
+    "kind": "setup"
+   }
+  ],
+  "requests": []
+ }
+}

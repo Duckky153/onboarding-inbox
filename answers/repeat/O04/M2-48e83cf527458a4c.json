@@ -1,0 +1,105 @@
+{
+ "fingerprint": "48e83cf527458a4c",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "bor.legal_name",
+    "value": "Cinderloop Labs, Inc.",
+    "line": 7,
+    "quote": "Cinderloop Labs, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical Q7M4K92",
+    "line": 7,
+    "quote": "medical group number: Q7M4K92",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental DENT63841",
+    "line": 8,
+    "quote": "Dental group number: DENT63841",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Reedway Benefits",
+    "line": 12,
+    "quote": "Reedway Benefits",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 9,
+    "quote": "Medical renews Jan 1, 2027.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 1,
+    "quote": "Forwarding the notice from our current broker.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 10,
+    "quote": "New hires start the first of the month after 30 days.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 9,
+    "quote": "Medical renews Jan 1, 2027."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 1,
+    "quote": "Forwarding the notice from our current broker."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "Cinderloop Labs, Inc."
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 7,
+    "quote": "medical group number: Q7M4K92"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 12,
+    "quote": "Reedway Benefits"
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 10,
+    "quote": "New hires start the first of the month after 30 days."
+   }
+  ]
+ }
+}

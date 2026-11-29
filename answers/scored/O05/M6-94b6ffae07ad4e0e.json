@@ -1,0 +1,28 @@
+{
+ "fingerprint": "94b6ffae07ad4e0e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "bor.signed_letter",
+    "value": "received",
+    "line": 1,
+    "quote": "All parties have signed.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Niko Tamm",
+    "line": 2,
+    "quote": "Signed by Niko Tamm on October 13, 2026.",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

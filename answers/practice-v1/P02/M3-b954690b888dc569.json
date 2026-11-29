@@ -1,0 +1,268 @@
+{
+ "fingerprint": "b954690b888dc569",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Ottoline Brannagh",
+    "line": 35,
+    "quote": "our signer is Ottoline Brannagh",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 35,
+    "quote": "she's the CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "saoirse@velloway.example",
+    "line": 36,
+    "quote": "saoirse@velloway.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 36,
+    "quote": "We pay twice a month.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Ottoline Brannagh",
+    "type": "w2",
+    "email": "ottoline@velloway.example"
+   },
+   {
+    "line": 6,
+    "name": "Ambrose Quayle",
+    "type": "w2",
+    "email": "ambrose@velloway.example"
+   },
+   {
+    "line": 7,
+    "name": "Saoirse Ferrante",
+    "type": "w2",
+    "email": "saoirse@velloway.example"
+   },
+   {
+    "line": 8,
+    "name": "Cosmo Pennington",
+    "type": "w2",
+    "email": "cosmo@velloway.example"
+   },
+   {
+    "line": 9,
+    "name": "Lazlo Kerrigan",
+    "type": "w2",
+    "email": "lazlo@velloway.example"
+   },
+   {
+    "line": 10,
+    "name": "Ruairi Nakashima",
+    "type": "w2",
+    "email": "ruairi@velloway.example"
+   },
+   {
+    "line": 11,
+    "name": "Benedikt Mwangi",
+    "type": "w2",
+    "email": "benedikt@velloway.example"
+   },
+   {
+    "line": 12,
+    "name": "Dashiell Iwasaki",
+    "type": "w2",
+    "email": "dashiell@velloway.example"
+   },
+   {
+    "line": 13,
+    "name": "Odalys Ferreira",
+    "type": "w2",
+    "email": "odalys@velloway.example"
+   },
+   {
+    "line": 14,
+    "name": "Leopold Beaumont",
+    "type": "w2",
+    "email": "leopold@velloway.example"
+   },
+   {
+    "line": 15,
+    "name": "Wilhelmina Okwu",
+    "type": "w2",
+    "email": "wilhelmina@velloway.example"
+   },
+   {
+    "line": 16,
+    "name": "Caspian Andrade",
+    "type": "w2",
+    "email": "caspian@velloway.example"
+   },
+   {
+    "line": 17,
+    "name": "Ignatius Varga",
+    "type": "w2",
+    "email": "ignatius@velloway.example"
+   },
+   {
+    "line": 18,
+    "name": "Linnea Thibodeaux",
+    "type": "w2",
+    "email": "linnea@velloway.example"
+   },
+   {
+    "line": 19,
+    "name": "Mattias Ashdown",
+    "type": "w2",
+    "email": "mattias@velloway.example"
+   },
+   {
+    "line": 20,
+    "name": "Noor Gwynn",
+    "type": "w2",
+    "email": "noor@velloway.example"
+   },
+   {
+    "line": 21,
+    "name": "Octavian Lowe",
+    "type": "w2",
+    "email": "octavian@velloway.example"
+   },
+   {
+    "line": 22,
+    "name": "Perpetua Rasmussen",
+    "type": "w2",
+    "email": "perpetua@velloway.example"
+   },
+   {
+    "line": 23,
+    "name": "Quincy Tsakalos",
+    "type": "w2",
+    "email": "quincy@velloway.example"
+   },
+   {
+    "line": 24,
+    "name": "Elspeth Corcoran",
+    "type": "w2",
+    "email": "elspeth@velloway.example"
+   },
+   {
+    "line": 25,
+    "name": "Kasimir Dlamini",
+    "type": "w2",
+    "email": "kasimir@velloway.example"
+   },
+   {
+    "line": 26,
+    "name": "Severin Brightman",
+    "type": "w2",
+    "email": "severin@velloway.example"
+   },
+   {
+    "line": 27,
+    "name": "Wendeline Hargreave",
+    "type": "w2",
+    "email": "wendeline@velloway.example"
+   },
+   {
+    "line": 28,
+    "name": "Anselm Dumont",
+    "type": "w2",
+    "email": "anselm@velloway.example"
+   },
+   {
+    "line": 29,
+    "name": "Giselle Quiroga",
+    "type": "w2",
+    "email": "giselle@velloway.example"
+   },
+   {
+    "line": 30,
+    "name": "Fintan Ahlgren",
+    "type": "w2",
+    "email": "fintan@velloway.example"
+   },
+   {
+    "line": 31,
+    "name": "Mireille Sato",
+    "type": "w2",
+    "email": "mireille@velloway.example"
+   },
+   {
+    "line": 32,
+    "name": "Evander Ilunga",
+    "type": "w2",
+    "email": "evander@velloway.example"
+   },
+   {
+    "line": 33,
+    "name": "Junia Tavora",
+    "type": "w2",
+    "start_date": "2026-11-02"
+   }
+  ],
+  "questions": [
+   {
+    "line": 38,
+    "quote": "Want it as a spreadsheet instead?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "here's everyone, pulled from payroll this morning"
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 37,
+    "quote": "Census, the broker's details and the Section 125 answer all sit with Ottoline, she'll get back to you."
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 37,
+    "quote": "Census, the broker's details and the Section 125 answer all sit with Ottoline, she'll get back to you."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 35,
+    "quote": "our signer is Ottoline Brannagh"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 36,
+    "quote": "saoirse@velloway.example"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 36,
+    "quote": "We pay twice a month."
+   },
+   {
+    "request": "F1.7",
+    "status": "promised",
+    "line": 37,
+    "quote": "Census, the broker's details and the Section 125 answer all sit with Ottoline, she'll get back to you."
+   }
+  ]
+ }
+}

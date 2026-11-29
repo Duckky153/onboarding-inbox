@@ -1,0 +1,203 @@
+{
+ "fingerprint": "0f579ec7f1c704fc",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 24,
+    "quote": "We pay twice a month, on the 15th and the last day of the month.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@tessellane.example",
+    "line": 25,
+    "quote": "payroll@tessellane.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "AZ",
+    "line": 18,
+    "quote": "Phoenix, AZ",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Meriel Achterkamp",
+    "state": "CA",
+    "type": "w2",
+    "email": "meriel@tessellane.example"
+   },
+   {
+    "line": 6,
+    "name": "Radomir Dabrowski",
+    "state": "CA",
+    "type": "w2",
+    "email": "radomir@tessellane.example"
+   },
+   {
+    "line": 7,
+    "name": "Marisela Iturbe",
+    "state": "CA",
+    "type": "w2",
+    "email": "marisela@tessellane.example"
+   },
+   {
+    "line": 8,
+    "name": "Kenelm Hesketh",
+    "state": "CA",
+    "type": "w2",
+    "email": "kenelm@tessellane.example"
+   },
+   {
+    "line": 9,
+    "name": "Loveday Pargeter",
+    "state": "CA",
+    "type": "w2",
+    "email": "loveday.p@tessellane.example"
+   },
+   {
+    "line": 10,
+    "name": "Sidonie Lamontagne",
+    "state": "CA",
+    "type": "w2",
+    "email": "sidonie@tessellane.example"
+   },
+   {
+    "line": 11,
+    "name": "Nicanor Ancheta",
+    "state": "CA",
+    "type": "w2",
+    "email": "nicanor@tessellane.example"
+   },
+   {
+    "line": 12,
+    "name": "Pernille Bergqvist",
+    "state": "CA",
+    "type": "w2",
+    "email": "pernille@tessellane.example"
+   },
+   {
+    "line": 13,
+    "name": "Osmund Nankervis",
+    "state": "CA",
+    "type": "w2",
+    "email": "osmund@tessellane.example"
+   },
+   {
+    "line": 14,
+    "name": "Yevgenia Zamfir",
+    "state": "CA",
+    "type": "w2",
+    "email": "yevgenia@tessellane.example"
+   },
+   {
+    "line": 15,
+    "name": "Oswin Barraclough",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 16,
+    "name": "Clotilde Desjardins",
+    "state": "CA",
+    "type": "w2",
+    "email": "clotilde@tessellane.example"
+   },
+   {
+    "line": 17,
+    "name": "Fabrizio Castellucci",
+    "state": "CA",
+    "type": "w2",
+    "email": "fabrizio.c@tessellane.example"
+   },
+   {
+    "line": 18,
+    "name": "Ulrika Mortensen",
+    "state": "AZ",
+    "type": "w2",
+    "email": "ulrika@tessellane.example"
+   },
+   {
+    "line": 19,
+    "name": "Lemuel Wetherell",
+    "state": "AZ",
+    "type": "w2",
+    "email": "lemuel@tessellane.example"
+   },
+   {
+    "line": 20,
+    "name": "Zdenek Juhasz",
+    "state": "AZ",
+    "type": "w2",
+    "email": "zdenek@tessellane.example"
+   },
+   {
+    "line": 21,
+    "name": "Calixta Rautenbach",
+    "state": "CA",
+    "type": "contractor"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "here's our team list, pulled from ADP this morning."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "here's our team list, pulled from ADP this morning."
+   },
+   {
+    "request": "F1.4",
+    "status": "promised",
+    "line": 26,
+    "quote": "she'll send it on when it arrives."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 26,
+    "quote": "she'll send it on when it arrives."
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 25,
+    "quote": "payroll@tessellane.example"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 25,
+    "quote": "payroll@tessellane.example"
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 24,
+    "quote": "We pay twice a month"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 24,
+    "quote": "We pay twice a month"
+   }
+  ]
+ }
+}

@@ -1,0 +1,396 @@
+{
+  "client": "S22",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 6,
+          "text": "23 of us on W-2",
+          "value": 23,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 8,
+          "text": "Xiomara Huerta",
+          "value": "Xiomara Huerta",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 11,
+          "text": "Dariusz Wozniak",
+          "value": "Dariusz Wozniak",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 11,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.census",
+          "line": 4,
+          "text": "attached the census file",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_notice",
+          "line": 13,
+          "text": "2027 renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-10-14"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 19,
+          "text": "Quillon Robotics, Inc.",
+          "value": "Quillon Robotics, Inc.",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 20,
+          "text": "Cindermoor Health",
+          "value": "Cindermoor Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 21,
+          "text": "Medical group number: CMH4471902",
+          "value": "medical:CMH4471902",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 22,
+          "text": "April 1st, 2027",
+          "value": "2027-04-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 23,
+          "text": "first of the month after 60 days of employment",
+          "value": "first of month after 60 days",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.current_broker",
+          "line": 32,
+          "text": "Penharrow Insurance Services",
+          "value": "Penharrow Insurance Services",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "payroll.tool",
+          "line": 34,
+          "text": "Deel",
+          "value": "Deel",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.schedule",
+          "line": 34,
+          "text": "every other Friday",
+          "value": "every two weeks",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 35,
+          "text": "payroll@quillon.example",
+          "value": "payroll@quillon.example",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 37,
+          "text": "yes",
+          "value": "yes",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 8,
+          "name": "Dariusz Wozniak",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "dariusz@quillon.example"
+        },
+        {
+          "line": 9,
+          "name": "Xiomara Huerta",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "xiomara@quillon.example"
+        },
+        {
+          "line": 10,
+          "name": "Pranav Venkataraman",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "pranav@quillon.example"
+        },
+        {
+          "line": 11,
+          "name": "Kaede Nakamura",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "kaede@quillon.example"
+        },
+        {
+          "line": 12,
+          "name": "Thiago Carvalho",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "thiago@quillon.example"
+        },
+        {
+          "line": 13,
+          "name": "Lisbeth Haugen",
+          "state": "WA",
+          "type": "w2",
+          "start_date": null,
+          "email": "lisbeth@quillon.example"
+        },
+        {
+          "line": 14,
+          "name": "Chidinma Adeleke",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "chidinma@quillon.example"
+        },
+        {
+          "line": 15,
+          "name": "Meiling Zhao",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "meiling@quillon.example"
+        },
+        {
+          "line": 16,
+          "name": "Marek Szczepanski",
+          "state": "WA",
+          "type": "w2",
+          "start_date": null,
+          "email": "marek@quillon.example"
+        },
+        {
+          "line": 17,
+          "name": "Bertrand Paquette",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "bertrand@quillon.example"
+        },
+        {
+          "line": 18,
+          "name": "Rohan Bhattacharya",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "rohan@quillon.example"
+        },
+        {
+          "line": 19,
+          "name": "Yvette Ellsworth",
+          "state": "WA",
+          "type": "w2",
+          "start_date": null,
+          "email": "yvette@quillon.example"
+        },
+        {
+          "line": 20,
+          "name": "Nayeli Quispe",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "nayeli@quillon.example"
+        },
+        {
+          "line": 21,
+          "name": "Ladislav Eklund",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "ladislav@quillon.example"
+        },
+        {
+          "line": 22,
+          "name": "Tendai Greaves",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "tendai@quillon.example"
+        },
+        {
+          "line": 23,
+          "name": "Raffaella Pellegrino",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "raffaella@quillon.example"
+        },
+        {
+          "line": 24,
+          "name": "Wenjie Gao",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "wenjie@quillon.example"
+        },
+        {
+          "line": 25,
+          "name": "Natsuki Fujimoto",
+          "state": "WA",
+          "type": "w2",
+          "start_date": null,
+          "email": "natsuki@quillon.example"
+        },
+        {
+          "line": 26,
+          "name": "Kwabena Hargreaves",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "kwabena@quillon.example"
+        },
+        {
+          "line": 27,
+          "name": "Filomena Cardenas",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "filomena@quillon.example"
+        },
+        {
+          "line": 28,
+          "name": "Quintin Netherby",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "quintin@quillon.example"
+        },
+        {
+          "line": 29,
+          "name": "Devika Subramaniam",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "devika@quillon.example"
+        },
+        {
+          "line": 30,
+          "name": "Osvaldo Zaragoza",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "osvaldo@quillon.example"
+        },
+        {
+          "line": 31,
+          "name": "Wiktoria Esterhazy",
+          "state": "WA",
+          "type": "w2",
+          "start_date": "2026-11-16",
+          "email": "wiktoria@quillon.example"
+        },
+        {
+          "line": 32,
+          "name": "Jareth Upshaw",
+          "state": "CA",
+          "type": "w2",
+          "start_date": "2026-12-01",
+          "email": "jareth@quillon.example"
+        }
+      ],
+      "questions": [],
+      "answers": []
+    },
+    "M4": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked D and X through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "bor.signed_letter",
+          "line": 2,
+          "text": "Signed by Dariusz Wozniak",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 2,
+          "text": "Dariusz Wozniak",
+          "value": "Dariusz Wozniak",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [],
+  "planted": []
+}

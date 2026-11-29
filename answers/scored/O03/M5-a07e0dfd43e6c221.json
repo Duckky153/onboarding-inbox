@@ -1,0 +1,85 @@
+{
+ "fingerprint": "a07e0dfd43e6c221",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Ilan",
+    "line": 1,
+    "quote": "Ilan, our founder, will sign.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 2,
+    "quote": "CEO.",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 2,
+    "quote": "Renewal is Jan 1, I believe.",
+    "sure": false,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 3,
+    "name": "Sumi",
+    "start_date": "2026-11-02"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 1,
+    "quote": "Ilan, our founder, will sign."
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 1,
+    "quote": "Ilan, our founder, will sign."
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 1,
+    "quote": "Ilan, our founder, will sign."
+   },
+   {
+    "request": "F1.6",
+    "status": "promised",
+    "line": 4,
+    "quote": "I can send her email and the census later today."
+   },
+   {
+    "request": "F2.5",
+    "status": "promised",
+    "line": 4,
+    "quote": "I can send her email and the census later today."
+   },
+   {
+    "request": "F3.3",
+    "status": "promised",
+    "line": 4,
+    "quote": "I can send her email and the census later today."
+   },
+   {
+    "request": "F3.6",
+    "status": "promised",
+    "line": 4,
+    "quote": "I can send her email and the census later today."
+   }
+  ]
+ }
+}

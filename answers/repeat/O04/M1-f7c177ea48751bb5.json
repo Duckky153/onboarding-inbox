@@ -1,0 +1,26 @@
+{
+ "fingerprint": "f7c177ea48751bb5",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "7",
+    "line": 2,
+    "quote": "We're 7 W-2 folks at Cinderloop.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 4,
+    "quote": "Do you think our plan",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

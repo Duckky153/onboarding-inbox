@@ -1,0 +1,84 @@
+{
+ "fingerprint": "f10c45f63181994f",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Vellumcrest Health",
+    "line": 19,
+    "quote": "Carrier: Vellumcrest Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2026-12-01",
+    "line": 22,
+    "quote": "Renewal date: 12/01/2026",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Forwarding the renewal notice our broker sent Monday, their PDF is attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 4,
+    "quote": "Also attached the census they built for us last spring.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Thornquill Software, Inc.",
+    "line": 18,
+    "quote": "Employer: Thornquill Software, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical VCM448207",
+    "line": 20,
+    "quote": "Medical - group #VCM448207",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental VCD913566",
+    "line": 21,
+    "quote": "Dental - group #VCD913566",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Ashenhurst Benefit Advisors",
+    "line": 31,
+    "quote": "Ashenhurst Benefit Advisors",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 23,
+    "quote": "Waiting period for new hires: first of the month after 30 days of employment",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

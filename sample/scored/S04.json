@@ -1,0 +1,182 @@
+{
+ "client": "S04",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Dovecrest",
+ "domain": "dovecrest.example",
+ "day0": "2026-09-08",
+ "contact": "Gwendolyn Fairweather",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Gwendolyn Fairweather",
+   "from_email": "gwen@dovecrest.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Tancred Oyelowo"
+   ],
+   "date": "2026-09-08T08:52",
+   "subject": "benefits - switching brokers",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "Gwendolyn here, CEO at Dovecrest. A friend at our seed fund pointed me your way.",
+    "",
+    "quick rundwon so you're not starting cold:",
+    "- I think we're at 5 W-2 right now, Tancred would know for sure. 2 more start next month",
+    "- everyone's around Los Angeles except Bellamy, he's in Virginia",
+    "- health plan is through Marrowfield, renews 1 Jan 2027, so the clock is ticking",
+    "- payroll is Gusto, Tancred Oyelowo (cc'd) runs it along with the rest of ops",
+    "",
+    "Our current broker is fine on paper, I just can never get a straight answer out of them.",
+    "Tancred has the renewal letter they sent and will forward it to you later today.",
+    "",
+    "Talk soon,",
+    "Gwen"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Tancred Oyelowo",
+   "from_email": "tancred@dovecrest.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Gwendolyn Fairweather"
+   ],
+   "date": "2026-09-08T15:47",
+   "subject": "Fwd: Renewal notice: Dovecrest Software, plan year 2027",
+   "attachments": [
+    "Marrowfield-renewal-Dovecrest-2027.pdf"
+   ],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "As promised, the renewal email from our broker is below and the full PDF is attached.",
+    "Shout if any of it is hard to read, the scan they sent over came through a bit crooked.",
+    "",
+    "Tancred",
+    "",
+    "---------- Forwarded message ---------",
+    "From: Nerissa Galbraith <nerissa@kitteringbenefits.example>",
+    "Date: Thu, Aug 27, 2026 at 3:12 PM",
+    "Subject: Renewal notice: Dovecrest Software, plan year 2027",
+    "",
+    "Hi Tancred,",
+    "",
+    "Your group's renewal is coming up. A summary is below and the full renewal is attached.",
+    "",
+    "Employer: Dovecrest Software, Inc.",
+    "Carrier: Marrowfield Health Plan",
+    "Medical, group number MFH204177",
+    "Dental, group number DN58219",
+    "Renewal date: 01/01/2027",
+    "New hire eligibility: first of the month following date of hire",
+    "",
+    "All figures for the new plan year are in the attached renewal. Please let me know if your",
+    "headcount or work locations have changed since last year.",
+    "",
+    "Best,",
+    "Nerissa Galbraith",
+    "Account Manager",
+    "Kittering Benefit Advisors"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "email",
+   "from_name": "Tancred Oyelowo",
+   "from_email": "tancred@dovecrest.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Gwendolyn Fairweather"
+   ],
+   "date": "2026-09-10T10:20",
+   "subject": "Re: Dovecrest onboarding",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "Team list below, pasted from our payroll export. To settle Gwen's guess: 5 W-2 on",
+    "payroll today, nobody on 1099. The bottom two have signed offers and haven't started.",
+    "",
+    "Gusto people export | pay schedule: every other Friday | pulled 9/10/26",
+    "Name, Work location, Type, Start date, Work email",
+    "Gwendolyn Fairweather, Pasadena CA, W-2, , gwen@dovecrest.example",
+    "Tancred Oyelowo, Los Angeles CA, W-2, , tancred@dovecrest.example",
+    "Seraphine Raftery, Santa Monica CA, W-2, , seraphine@dovecrest.example",
+    "Bellamy Szymanski, Richmond VA, W-2, , bellamy@dovecrest.example",
+    "Hyacinth Moreau, Irvine CA, W-2, , hyacinth@dovecrest.example",
+    "Roderick Mahlangu, Durham NC, W-2, 10/5/2026, ",
+    "Sylvester Deveraux, Los Angeles CA, W-2, 10/19/2026, sylvester@dovecrest.example",
+    "",
+    "Broker letter gets signed by Gwendolyn Fairweather, our CEO.",
+    "Census: Kittering has the one they used for us, I've asked Nerissa to send it over.",
+    "",
+    "Tancred"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Tancred Oyelowo",
+   "from_email": "tancred@dovecrest.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Gwendolyn Fairweather"
+   ],
+   "date": "2026-09-15T09:05",
+   "subject": "Re: Dovecrest onboarding",
+   "attachments": [
+    "Dovecrest-census-Kittering.xlsx",
+    "Dovecrest-Section125-POP.pdf"
+   ],
+   "lines": [
+    "Morning Lucy,",
+    "",
+    "Attached is the census Kittering had on file for us, Nerissa got it to me Friday.",
+    "Roderick will be roderick@dovecrest.example, I set his account up yesterday.",
+    "Section 125: yes, we have the POP doc from when we set up payroll. Also attached.",
+    "",
+    "Tancred",
+    "",
+    "On Thu, Sep 10, 2026 at 10:20 AM Tancred Oyelowo wrote:",
+    "> Census: Kittering has the one they used for us, I've asked Nerissa to send it over."
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-17T14:10",
+   "subject": "Call notes - Dovecrest",
+   "attachments": [],
+   "lines": [
+    "Call w/ Gwen F. + Tancred O., Thu 9/17, ~40 min",
+    "",
+    "- presented the cost audit to both, built off the Marrowfield renewal + Kittering census",
+    "- renewal the 1st of Jan, matches the notice",
+    "- new-hire rule stays first of the month after hire, G. confirmed",
+    "- BOR letter out for e-signature to G. right after the call",
+    "- open item: payroll email for T., he's deciding which inbox he wants us to use",
+    "- nothing else outstanding rn"
+   ]
+  }
+ ]
+}

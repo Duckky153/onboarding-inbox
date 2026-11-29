@@ -1,0 +1,91 @@
+{
+ "fingerprint": "7c548a61ddc73246",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "bor.legal_name",
+    "value": "Brisvane Labs, Inc.",
+    "line": 7,
+    "quote": "Brisvane Labs, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical TM4Q8L2",
+    "line": 8,
+    "quote": "Medical, group number: TM4Q8L2",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental TD9R7K3",
+    "line": 9,
+    "quote": "Dental, group number: TD9R7K3",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2026-11-01",
+    "line": 10,
+    "quote": "The medical plan renews November 1, 2026.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 5,
+    "quote": "Subject: Brisvane Labs renewal notice",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 11,
+    "quote": "New hires are eligible the first of the month after hire.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 10,
+    "quote": "The medical plan renews November 1, 2026."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "Subject: Brisvane Labs renewal notice"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "Brisvane Labs, Inc."
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 8,
+    "quote": "Medical, group number: TM4Q8L2"
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 11,
+    "quote": "New hires are eligible the first of the month after hire."
+   }
+  ]
+ }
+}

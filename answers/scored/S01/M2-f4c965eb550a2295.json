@@ -1,0 +1,60 @@
+{
+ "fingerprint": "f4c965eb550a2295",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "3",
+    "line": 4,
+    "quote": "we have 3 W-2 employees right now",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Varrowmede Health",
+    "line": 19,
+    "quote": "Your group's coverage with Varrowmede Health renews on 2027-01-01.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 19,
+    "quote": "renews on 2027-01-01",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Forwarding the renewal notice Varrowmede sent us",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical VH4471820",
+    "line": 22,
+    "quote": "Medical, group number VH4471820",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 24,
+    "quote": "New employees become eligible on the first of the month after 30 days of employment.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

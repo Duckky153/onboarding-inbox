@@ -1,0 +1,82 @@
+{
+ "fingerprint": "9764389db152b77b",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "16",
+    "line": 19,
+    "quote": "16 on W-2 as of the last pay run",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Sablemoor Health",
+    "line": 21,
+    "quote": "health plan is with Sablemoor Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 21,
+    "quote": "renews the first of February I think",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Wexcombe Benefit Partners",
+    "line": 22,
+    "quote": "broker is Wexcombe Benefit Partners",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 23,
+    "quote": "payroll is ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Marisela Iturbe",
+    "line": 23,
+    "quote": "Marisela Iturbe runs it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 20,
+    "quote": "everyone works out of the SF office",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "AZ",
+    "line": 20,
+    "quote": "3 remote folks in Arizona",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 19,
+    "name": "Calixta",
+    "type": "contractor"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

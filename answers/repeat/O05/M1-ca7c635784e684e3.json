@@ -1,0 +1,55 @@
+{
+ "fingerprint": "ca7c635784e684e3",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "18",
+    "line": 2,
+    "quote": "18 W-2s right now",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Wendlecroft Health",
+    "line": 3,
+    "quote": "Wendlecroft Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Brindle Benefits",
+    "line": 3,
+    "quote": "Brindle Benefits",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 2,
+    "quote": "Oakland",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 4,
+    "quote": "Can we move the plans before renewal?",
+    "kind": "setup"
+   },
+   {
+    "line": 4,
+    "quote": "Also, should we",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

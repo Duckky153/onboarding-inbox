@@ -1,0 +1,153 @@
+{
+ "fingerprint": "8fe141f567ec116d",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Thisbe Goldthwaite",
+    "line": 6,
+    "quote": "Thisbe Goldthwaite",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 6,
+    "quote": "CEO, she'll sign the broker letter",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NV",
+    "line": 12,
+    "quote": "Reno NV",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Thisbe Goldthwaite",
+    "state": "CA",
+    "type": "w2",
+    "email": "thisbe@tamberlo.example"
+   },
+   {
+    "line": 7,
+    "name": "Dagmara Tisdale",
+    "state": "CA",
+    "type": "w2",
+    "email": "dagmara@tamberlo.example"
+   },
+   {
+    "line": 8,
+    "name": "Cordelio Rademacher",
+    "state": "CA",
+    "type": "w2",
+    "email": "cordelio@tamberlo.example"
+   },
+   {
+    "line": 9,
+    "name": "Gwenllian Pryce",
+    "state": "CA",
+    "type": "w2",
+    "email": "gwenllian@tamberlo.example"
+   },
+   {
+    "line": 10,
+    "name": "Quirin Ullmann",
+    "state": "CA",
+    "type": "w2",
+    "email": "quirin@tamberlo.example"
+   },
+   {
+    "line": 11,
+    "name": "Fiametta Yountz",
+    "state": "CA",
+    "type": "w2",
+    "email": "fiametta@tamberlo.example"
+   },
+   {
+    "line": 12,
+    "name": "Koenraad Eckhardt",
+    "state": "NV",
+    "type": "w2",
+    "email": "koenraad@tamberlo.example"
+   },
+   {
+    "line": 13,
+    "name": "Zosia Nordahl",
+    "state": "NV",
+    "type": "w2",
+    "email": "zosia@tamberlo.example"
+   },
+   {
+    "line": 14,
+    "name": "Tancredi Pellegrini",
+    "state": "CA",
+    "type": "w2",
+    "email": "tancredi@tamberlo.example"
+   },
+   {
+    "line": 15,
+    "name": "Jovita Wainwright",
+    "state": "CA",
+    "type": "w2",
+    "email": "jovita@tamberlo.example"
+   },
+   {
+    "line": 16,
+    "name": "Briallen Dabrowska",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-12-01"
+   },
+   {
+    "line": 17,
+    "name": "Florizel Trevisan",
+    "state": "NV",
+    "type": "w2",
+    "start_date": "2027-01-04"
+   },
+   {
+    "line": 18,
+    "name": "Valdis Corrigan",
+    "state": "CA",
+    "type": "contractor",
+    "email": "valdis.corrigan@tamberlo.example"
+   },
+   {
+    "line": 19,
+    "name": "Eira Blackwood",
+    "state": "NV",
+    "type": "contractor"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Here's the team list, everyone as of today with both contractors incuded."
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 22,
+    "quote": "should have it Monday"
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 6,
+    "quote": "CEO, she'll sign the broker letter"
+   }
+  ]
+ }
+}

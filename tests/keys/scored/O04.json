@@ -1,0 +1,557 @@
+{
+ "client": "O04",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 2,
+     "text": "7 W-2 folks",
+     "value": 7,
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 4,
+     "text": "Do you think our plan",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_notice",
+     "line": 5,
+     "text": "renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-08-20"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 7,
+     "text": "Cinderloop Labs, Inc.",
+     "value": "Cinderloop Labs, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 7,
+     "text": "medical group number: Q7M4K92",
+     "value": "medical:Q7M4K92",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 8,
+     "text": "Dental group number: DENT63841",
+     "value": "dental:DENT63841",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 9,
+     "text": "Jan 1, 2027",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 10,
+     "text": "the first of the month after 30 days",
+     "value": "first of month after 30 days",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "audit.census",
+     "line": 1,
+     "text": "census file",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 3,
+     "name": "Nella Voss",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "nella@cinderloop.example"
+    },
+    {
+     "line": 4,
+     "name": "Frode Grude",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "frode@cinderloop.example"
+    },
+    {
+     "line": 5,
+     "name": "Ivo Renn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ivo@cinderloop.example"
+    },
+    {
+     "line": 6,
+     "name": "Sela Kett",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": null
+    },
+    {
+     "line": 7,
+     "name": "Pavi Dorn",
+     "state": "NV",
+     "type": "w2",
+     "start_date": null,
+     "email": "pavi@cinderloop.example"
+    },
+    {
+     "line": 8,
+     "name": "Kalle Vey",
+     "state": "CA",
+     "type": "contractor",
+     "start_date": null,
+     "email": "kalle@cinderloop.example"
+    },
+    {
+     "line": 9,
+     "name": "Lumi Arq",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "lumi@cinderloop.example"
+    },
+    {
+     "line": 10,
+     "name": "Gitte Yune",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "gitte@cinderloop.example"
+    }
+   ],
+   "questions": [],
+   "answers": []
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "audit.call_held",
+     "line": 2,
+     "text": "Walked them through the cost audit",
+     "value": "held",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 3,
+     "text": "can we add vision at renewal?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "bor.legal_name",
+     "line": 1,
+     "text": "Cinderloop Labs, Inc.",
+     "value": "Cinderloop Labs, Inc.",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 2,
+     "text": "Reedway Benefits",
+     "value": "Reedway Benefits",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 3,
+     "text": "Frode Grude",
+     "value": "Frode Grude",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 3,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 4,
+     "text": "Rippling",
+     "value": "Rippling",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 4,
+     "text": "Frode",
+     "value": "Frode",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 5,
+     "text": "frode@cinderloop.example",
+     "value": "frode@cinderloop.example",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 5,
+     "text": "every other Friday",
+     "value": "every two weeks",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R2",
+     "ask": "current_broker",
+     "status": "answered",
+     "line": 2
+    },
+    {
+     "request": "R2",
+     "ask": "signer",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R2",
+     "ask": "payroll_tool",
+     "status": "answered",
+     "line": 4
+    },
+    {
+     "request": "R2",
+     "ask": "admin_name",
+     "status": "answered",
+     "line": 4
+    },
+    {
+     "request": "R2",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R2",
+     "ask": "section125",
+     "status": "promised",
+     "line": 6
+    }
+   ]
+  },
+  "M6": {
+   "facts": [],
+   "employees": [],
+   "questions": [
+    {
+     "line": 1,
+     "text": "Is vision covered for a new hire before the waiting period ends?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M7": {
+   "facts": [
+    {
+     "fact": "payroll.schedule",
+     "line": 3,
+     "text": "twice a month",
+     "value": "twice a month",
+     "sure": true,
+     "kind": "correction"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 4,
+     "text": "the first of the month after 30 days",
+     "value": "first of month after 30 days",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 5,
+     "text": "not sure",
+     "value": "not sure",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 1,
+     "name": "Sela Kett",
+     "email": "sela@cinderloop.example"
+    }
+   ],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R4",
+     "ask": "work_emails",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R4",
+     "ask": "section125",
+     "status": "answered",
+     "line": 5
+    }
+   ]
+  },
+  "M8": {
+   "facts": [
+    {
+     "fact": "bor.signed_letter",
+     "line": 2,
+     "text": "Signed by Frode Grude",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 2,
+     "text": "Frode Grude",
+     "value": "Frode Grude",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "carrier"
+    },
+    {
+     "group": "renewal_date"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "current_broker"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": true
+  },
+  {
+   "id": "R2",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "carrier"
+    },
+    {
+     "group": "current_broker"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Sela Kett"
+     ]
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M5",
+   "asks": [
+    {
+     "group": "carrier"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Sela Kett"
+     ]
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R4",
+   "after": "M6",
+   "asks": [
+    {
+     "group": "carrier"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Sela Kett"
+     ]
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": true
+  },
+  {
+   "id": "R5",
+   "after": "M7",
+   "asks": [
+    {
+     "group": "carrier"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M6"
+  },
+  {
+   "case": "corrected",
+   "fact": "payroll.schedule",
+   "message": "M7"
+  },
+  {
+   "case": "missing",
+   "fact": "audit.carrier",
+   "message": null
+  },
+  {
+   "case": "s125_not_sure",
+   "fact": "payroll.section125",
+   "message": "M7"
+  },
+  {
+   "case": "partial_reply",
+   "fact": null,
+   "message": "M5"
+  }
+ ]
+}

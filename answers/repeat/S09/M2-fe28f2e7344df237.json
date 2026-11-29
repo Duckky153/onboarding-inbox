@@ -1,0 +1,85 @@
+{
+ "fingerprint": "fe28f2e7344df237",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Verrowell Health",
+    "line": 14,
+    "quote": "Your group medical plan with Verrowell Health renews on February 1, 2027.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 14,
+    "quote": "Your group medical plan with Verrowell Health renews on February 1, 2027.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 19,
+    "quote": "Verrowell's renewal for the new plan year is attached, with all the figures.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Kelderwick Labs, Inc.",
+    "line": 16,
+    "quote": "Employer: Kelderwick Labs, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical VRW448120",
+    "line": 17,
+    "quote": "Medical group number: VRW448120",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Harrowgate Benefit Partners",
+    "line": 24,
+    "quote": "Account Manager | Harrowgate Benefit Partners",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 14,
+    "quote": "Your group medical plan with Verrowell Health renews on February 1, 2027."
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 19,
+    "quote": "Verrowell's renewal for the new plan year is attached, with all the figures."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 16,
+    "quote": "Employer: Kelderwick Labs, Inc."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 17,
+    "quote": "Medical group number: VRW448120"
+   }
+  ]
+ }
+}

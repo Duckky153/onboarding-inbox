@@ -1,0 +1,44 @@
+{
+ "fingerprint": "2830b1eaa419b3ee",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "VelaSure",
+    "line": 2,
+    "quote": "We have plans through VelaSure",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Pinecone Benefit House",
+    "line": 3,
+    "quote": "Pinecone Benefit House",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.w2_count",
+    "value": 3,
+    "line": 4,
+    "quote": "three W-2s right now",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2026-11-01",
+    "line": 4,
+    "quote": "Renewal is in November, I think.",
+    "sure": false,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "fingerprint": "b90d8dfdfe94afd1",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Here's the renewal notice, PDF attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 18,
+    "quote": "renews on January 1st, 2027",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Orrinbrook Health",
+    "line": 18,
+    "quote": "Orrinbrook Health",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Tallowfen Systems, Inc.",
+    "line": 15,
+    "quote": "Tallowfen Systems, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical OB72M0915",
+    "line": 21,
+    "quote": "Medical, group OB72M0915",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental OB72D0916",
+    "line": 22,
+    "quote": "Dental, group OB72D0916",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision OB72V0917",
+    "line": 23,
+    "quote": "Vision, group OB72V0917",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 25,
+    "quote": "first of the month after 30 days of employment",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Deel",
+    "line": 4,
+    "quote": "we run Deel every other Friday",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 4,
+    "quote": "every other Friday",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

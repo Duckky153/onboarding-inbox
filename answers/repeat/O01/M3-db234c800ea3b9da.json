@@ -1,0 +1,66 @@
+{
+ "fingerprint": "db234c800ea3b9da",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "bor.current_broker",
+    "value": "Harbor Fern Benefits",
+    "line": 1,
+    "quote": "Current broker is Harbor Fern Benefits.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Juniper Kite Labs, Inc.",
+    "line": 1,
+    "line_end": 2,
+    "quote": "Legal name is Juniper",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Tove Solano",
+    "line": 2,
+    "quote": "Tove Solano, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 2,
+    "quote": "Tove Solano, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental JKDNT7731",
+    "line": 3,
+    "quote": "Dental is JKDNT7731",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 2,
+    "quote": "I can sign the BOR, Tove Solano, CEO."
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 2,
+    "quote": "I can sign the BOR, Tove Solano, CEO."
+   }
+  ]
+ }
+}

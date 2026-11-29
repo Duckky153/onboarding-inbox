@@ -1,0 +1,153 @@
+{
+ "fingerprint": "0a22111542df4ce9",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 5,
+    "quote": "Renewal notice attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 6,
+    "quote": "it shows the renewal as 2027-02-01",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical HMW5582017",
+    "line": 6,
+    "quote": "Medical group number on it is HMW5582017",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Ludovica Rennick",
+    "line": 7,
+    "quote": "Ludovica Rennick, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 7,
+    "quote": "Ludovica Rennick, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 8,
+    "quote": "New hires go on the plan the first of the month after 30 days.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 10,
+    "quote": "Section 125 doc: not sure if we have one.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 9,
+    "name": "Galen",
+    "email": "galen.fairlie@copperwren.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "Renewal notice attached."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 5,
+    "quote": "Renewal notice attached."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "Medical group number on it is HMW5582017"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 6,
+    "quote": "Medical group number on it is HMW5582017"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 7,
+    "quote": "Ludovica Rennick, CEO"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "Ludovica Rennick, CEO"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 8,
+    "quote": "New hires go on the plan the first of the month after 30 days."
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 8,
+    "quote": "New hires go on the plan the first of the month after 30 days."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 9,
+    "quote": "Galen's inbox is back: galen.fairlie@copperwren.example"
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 10,
+    "quote": "Section 125 doc: not sure if we have one."
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 10,
+    "quote": "Section 125 doc: not sure if we have one."
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 11,
+    "quote": "I'll forward it once they send it."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 11,
+    "quote": "I'll forward it once they send it."
+   }
+  ]
+ }
+}

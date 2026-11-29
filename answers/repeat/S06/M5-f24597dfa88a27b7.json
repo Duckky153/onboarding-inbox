@@ -1,0 +1,20 @@
+{
+ "fingerprint": "f24597dfa88a27b7",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 4,
+    "quote": "renewal 02/01/2027, matches the Larkwhistle notice",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

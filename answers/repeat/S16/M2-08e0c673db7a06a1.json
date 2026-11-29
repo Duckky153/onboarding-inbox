@@ -1,0 +1,60 @@
+{
+ "fingerprint": "08e0c673db7a06a1",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "bor.legal_name",
+    "value": "Tamberlo Labs, Inc.",
+    "line": 19,
+    "quote": "Employer: Tamberlo Labs, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Pellard Health",
+    "line": 20,
+    "quote": "Carrier: Pellard Health",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical PH40917726",
+    "line": 21,
+    "quote": "Line of coverage: Medical (group PH40917726)",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 22,
+    "quote": "Renewal date: 2027-03-01",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 13,
+    "quote": "Notice date: October 27, 2026",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Dagmara Tisdale",
+    "line": 4,
+    "quote": "I'm Dagmara Tisdale, I handle ops and payroll here.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

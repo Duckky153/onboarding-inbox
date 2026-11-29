@@ -1,0 +1,85 @@
+{
+ "fingerprint": "d3831ffe4360e0ec",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked them through the cost audit",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 4,
+    "quote": "renewal Mar 1, matches the notice",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Pellard",
+    "line": 3,
+    "quote": "Pellard renewal",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.4",
+    "status": "promised",
+    "line": 6,
+    "quote": "D. still pulling together the new-hire wait + pay schedule, will email both"
+   },
+   {
+    "request": "F1.6",
+    "status": "promised",
+    "line": 6,
+    "quote": "D. still pulling together the new-hire wait + pay schedule, will email both"
+   },
+   {
+    "request": "F2.4",
+    "status": "promised",
+    "line": 6,
+    "quote": "D. still pulling together the new-hire wait + pay schedule, will email both"
+   },
+   {
+    "request": "F2.6",
+    "status": "promised",
+    "line": 6,
+    "quote": "D. still pulling together the new-hire wait + pay schedule, will email both"
+   },
+   {
+    "request": "F3.3",
+    "status": "promised",
+    "line": 6,
+    "quote": "D. still pulling together the new-hire wait + pay schedule, will email both"
+   },
+   {
+    "request": "F3.4",
+    "status": "promised",
+    "line": 6,
+    "quote": "D. still pulling together the new-hire wait + pay schedule, will email both"
+   },
+   {
+    "request": "F2.3",
+    "status": "promised",
+    "line": 7,
+    "quote": "new hires' work emails to come once they start"
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 7,
+    "quote": "new hires' work emails to come once they start"
+   }
+  ]
+ }
+}

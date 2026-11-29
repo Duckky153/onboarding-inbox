@@ -1,0 +1,223 @@
+{
+ "fingerprint": "9206bf47d1082b3a",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "22",
+    "line": 4,
+    "quote": "we're 22 on W-2 today, not 21",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 33,
+    "quote": "Pay runs biweekly, every other Friday.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "peopleops@wickenby.example",
+    "line": 34,
+    "quote": "peopleops@wickenby.example",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 8,
+    "name": "Corisande Tamura",
+    "state": "CA",
+    "type": "w2",
+    "email": "corisande@wickenby.example"
+   },
+   {
+    "line": 9,
+    "name": "Ilario Moncrieff",
+    "state": "CA",
+    "type": "w2",
+    "email": "ilario@wickenby.example"
+   },
+   {
+    "line": 10,
+    "name": "Albertine Jankowski",
+    "state": "CA",
+    "type": "w2",
+    "email": "albertine@wickenby.example"
+   },
+   {
+    "line": 11,
+    "name": "Bastiaan Eastwick",
+    "state": "CA",
+    "type": "w2",
+    "email": "bastiaan@wickenby.example"
+   },
+   {
+    "line": 12,
+    "name": "Elodie Nwachukwu",
+    "state": "CA",
+    "type": "w2",
+    "email": "elodie@wickenby.example"
+   },
+   {
+    "line": 13,
+    "name": "Ginevra Hollingworth",
+    "state": "CA",
+    "type": "w2",
+    "email": "ginevra@wickenby.example"
+   },
+   {
+    "line": 14,
+    "name": "Kalinda Thorvaldsen",
+    "state": "CA",
+    "type": "w2",
+    "email": "kalinda@wickenby.example"
+   },
+   {
+    "line": 15,
+    "name": "Tarquin Ugwu",
+    "state": "CA",
+    "type": "w2",
+    "email": "tarquin@wickenby.example"
+   },
+   {
+    "line": 16,
+    "name": "Nevena Demopoulos",
+    "state": "CA",
+    "type": "w2",
+    "email": "nevena.d@wickenby.example"
+   },
+   {
+    "line": 17,
+    "name": "Dorothea Fitzwilliam",
+    "state": "CA",
+    "type": "w2",
+    "email": "dorothea@wickenby.example"
+   },
+   {
+    "line": 18,
+    "name": "Faustina Mazzarella",
+    "state": "CA",
+    "type": "w2",
+    "email": "faustina@wickenby.example"
+   },
+   {
+    "line": 19,
+    "name": "Brigida Kirkegaard",
+    "state": "CA",
+    "type": "w2",
+    "email": "brigida@wickenby.example"
+   },
+   {
+    "line": 20,
+    "name": "Fiorella Lachowicz",
+    "state": "CA",
+    "type": "w2",
+    "email": "fiorella@wickenby.example"
+   },
+   {
+    "line": 21,
+    "name": "Hortense Rautenberg",
+    "state": "CA",
+    "type": "w2",
+    "email": "hortense@wickenby.example"
+   },
+   {
+    "line": 22,
+    "name": "Adelind Wexler",
+    "state": "CA",
+    "type": "w2",
+    "email": "adelind@wickenby.example"
+   },
+   {
+    "line": 23,
+    "name": "Eustace Yilmaz",
+    "state": "CA",
+    "type": "w2",
+    "email": "eustace@wickenby.example"
+   },
+   {
+    "line": 24,
+    "name": "Filippa Zamora",
+    "state": "CA",
+    "type": "w2",
+    "email": "filippa@wickenby.example"
+   },
+   {
+    "line": 25,
+    "name": "Gaetano Bellweather",
+    "state": "CA",
+    "type": "w2",
+    "email": "gaetano@wickenby.example"
+   },
+   {
+    "line": 26,
+    "name": "Kirsi Dimitriou",
+    "state": "CA",
+    "type": "w2",
+    "email": "kirsi@wickenby.example"
+   },
+   {
+    "line": 27,
+    "name": "Maelis Quarles",
+    "state": "CA",
+    "type": "w2",
+    "email": "maelis@wickenby.example"
+   },
+   {
+    "line": 28,
+    "name": "Rainer Brzezinski",
+    "state": "CA",
+    "type": "w2",
+    "email": "rainer@wickenby.example"
+   },
+   {
+    "line": 29,
+    "name": "Undine Etxeberria",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 30,
+    "name": "Vasco Grabowski",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-10-19",
+    "email": "vasco@wickenby.example"
+   },
+   {
+    "line": 31,
+    "name": "Nilufar Ishikawa",
+    "state": "CA",
+    "type": "contractor"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Roster below, exported from Rippling this morning"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 34,
+    "quote": "peopleops@wickenby.example"
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 33,
+    "quote": "Pay runs biweekly, every other Friday."
+   }
+  ]
+ }
+}

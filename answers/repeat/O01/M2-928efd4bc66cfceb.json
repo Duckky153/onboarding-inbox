@@ -1,0 +1,119 @@
+{
+ "fingerprint": "928efd4bc66cfceb",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 10,
+    "quote": "Your medical and dental coverage renews February 1, 2027.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Juniper Kite Labs, Inc.",
+    "line": 7,
+    "quote": "Juniper Kite Labs, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical JKLM48291",
+    "line": 8,
+    "quote": "Medical group number: JKLM48291",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental JKDNT7731",
+    "line": 9,
+    "quote": "Dental group number: JKDNT7731",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Harbor Fern Benefits",
+    "line": 13,
+    "quote": "Harbor Fern Benefits",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 11,
+    "quote": "New hires are eligible the first of the month after hire.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 1,
+    "quote": "attaching the notice and census from our broker",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 1,
+    "quote": "attaching the notice and census from our broker",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 10,
+    "quote": "Your medical and dental coverage renews February 1, 2027."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 1,
+    "quote": "attaching the notice and census from our broker"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 1,
+    "quote": "attaching the notice and census from our broker"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "Juniper Kite Labs, Inc."
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 8,
+    "quote": "Medical group number: JKLM48291"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 13,
+    "quote": "Harbor Fern Benefits"
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 11,
+    "quote": "New hires are eligible the first of the month after hire."
+   }
+  ]
+ }
+}

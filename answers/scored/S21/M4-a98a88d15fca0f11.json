@@ -1,0 +1,107 @@
+{
+ "fingerprint": "a98a88d15fca0f11",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "15",
+    "line": 5,
+    "quote": "we have 15 W-2 employees",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 6,
+    "quote": "the renewal notice from Bellwyn is attached",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical BWH40027715",
+    "line": 7,
+    "quote": "medical group number on it: BWH40027715",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Reinhold Zamorano",
+    "line": 11,
+    "quote": "Reinhold Zamorano took it over in August",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "reinhold@tarnhollow.example",
+    "line": 12,
+    "quote": "reinhold@tarnhollow.example",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 6,
+    "quote": "the renewal notice from Bellwyn is attached"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 6,
+    "quote": "the renewal notice from Bellwyn is attached"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "medical group number on it: BWH40027715"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 7,
+    "quote": "medical group number on it: BWH40027715"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 8,
+    "quote": "Ildiko's inbox works now: ildiko@tarnhollow.example"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 9,
+    "quote": "they said by next Friday"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 9,
+    "quote": "they said by next Friday"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 12,
+    "quote": "reinhold@tarnhollow.example"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 12,
+    "quote": "reinhold@tarnhollow.example"
+   }
+  ]
+ }
+}

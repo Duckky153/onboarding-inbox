@@ -1,0 +1,479 @@
+{
+ "client": "O02",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.carrier",
+     "line": 2,
+     "text": "VelaSure",
+     "value": "VelaSure",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 3,
+     "text": "Pinecone Benefit House",
+     "value": "Pinecone Benefit House",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.w2_count",
+     "line": 4,
+     "text": "three W-2s",
+     "value": 3,
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 4,
+     "text": "November",
+     "value": "2026-11-01",
+     "sure": false,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_notice",
+     "line": 5,
+     "text": "renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-07-10"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 7,
+     "text": "Brisvane Labs, Inc.",
+     "value": "Brisvane Labs, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 8,
+     "text": "Medical, group number: TM4Q8L2",
+     "value": "medical:TM4Q8L2",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 9,
+     "text": "Dental, group number: TD9R7K3",
+     "value": "dental:TD9R7K3",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 10,
+     "text": "November 1, 2026",
+     "value": "2026-11-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 11,
+     "text": "the first of the month after hire",
+     "value": "first of month after hire",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "audit.census",
+     "line": 1,
+     "text": "census file",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 3,
+     "name": "Berit Venn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "berit@brisvane.example"
+    },
+    {
+     "line": 4,
+     "name": "Ivo Brask",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ivo@brisvane.example"
+    },
+    {
+     "line": 5,
+     "name": "Sela Orin",
+     "state": "CA",
+     "type": "contractor",
+     "start_date": null,
+     "email": null
+    },
+    {
+     "line": 6,
+     "name": "Tavi Noor",
+     "state": "OR",
+     "type": "w2",
+     "start_date": "2026-10-05",
+     "email": "tavi@brisvane.example"
+    }
+   ],
+   "questions": [],
+   "answers": []
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 1,
+     "text": "four W-2 employees",
+     "value": 4,
+     "sure": true,
+     "kind": "correction"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 2,
+     "text": "Brisvane Labs, Inc.",
+     "value": "Brisvane Labs, Inc.",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 3,
+     "text": "Pinecone Benefit House",
+     "value": "Pinecone Benefit House",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 4,
+     "text": "Ivo",
+     "value": "Ivo",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 4,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 5,
+     "text": "Gusto",
+     "value": "Gusto",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 5,
+     "text": "berit@brisvane.example",
+     "value": "berit@brisvane.example",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 6,
+     "text": "every other Friday",
+     "value": "every two weeks",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 6,
+     "text": "not sure",
+     "value": "not sure",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 7,
+     "name": "Ivo Brask",
+     "email": "ivo.brask@brisvane.example"
+    }
+   ],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R3",
+     "ask": "signer",
+     "status": "answered",
+     "line": 4
+    },
+    {
+     "request": "R3",
+     "ask": "payroll_tool",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R3",
+     "ask": "admin_name",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R3",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 6
+    },
+    {
+     "request": "R3",
+     "ask": "section125",
+     "status": "answered",
+     "line": 6
+    }
+   ]
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "audit.call_held",
+     "line": 1,
+     "text": "Walked Berit and Ivo through the cost audit",
+     "value": "held",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 2,
+     "text": "can Tavi join the plan before the start date?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M6": {
+   "facts": [
+    {
+     "fact": "bor.signed_letter",
+     "line": 2,
+     "text": "Signed by Ivo Brask",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 2,
+     "text": "Ivo Brask",
+     "value": "Ivo Brask",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M7": {
+   "facts": [
+    {
+     "fact": "setup.waiting_period",
+     "line": 1,
+     "line_end": 2,
+     "text": "the first of the month after 30 days",
+     "value": "first of month after 30 days",
+     "sure": true,
+     "kind": "correction"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.w2_count",
+     "value": 3
+    },
+    {
+     "fact": "audit.renewal_date",
+     "value": "2026-11-01"
+    }
+   ],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R2",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.w2_count",
+     "value": 3
+    }
+   ],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "signer"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "unsure",
+   "fact": "audit.w2_count",
+   "message": "M1"
+  },
+  {
+   "case": "unsure",
+   "fact": "audit.renewal_date",
+   "message": "M1"
+  },
+  {
+   "case": "s125_not_sure",
+   "fact": "payroll.section125",
+   "message": "M4"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M5"
+  },
+  {
+   "case": "corrected",
+   "fact": "setup.waiting_period",
+   "message": "M7"
+  },
+  {
+   "case": "corrected",
+   "fact": "audit.w2_count",
+   "message": "M4"
+  },
+  {
+   "case": "decoy:odd_number",
+   "fact": "bor.group_numbers",
+   "message": "M2"
+  },
+  {
+   "case": "decoy:broker_contact",
+   "fact": "bor.current_broker",
+   "message": "M2"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "fca7c7d7a052a009",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M7",
+  "facts": [
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 3,
+    "quote": "payroll twice a month, on the 15th and last day.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 4,
+    "quote": "New hires wait until the first of the month after 30 days.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 5,
+    "quote": "Section 125: not sure yet.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 1,
+    "name": "Sela",
+    "email": "sela@cinderloop.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 1,
+    "quote": "Sela's work email is sela@cinderloop.example."
+   },
+   {
+    "request": "F3.2",
+    "status": "answered",
+    "line": 1,
+    "quote": "Sela's work email is sela@cinderloop.example."
+   },
+   {
+    "request": "F4.2",
+    "status": "answered",
+    "line": 1,
+    "quote": "Sela's work email is sela@cinderloop.example."
+   },
+   {
+    "request": "F1.14",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: not sure yet."
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: not sure yet."
+   },
+   {
+    "request": "F3.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: not sure yet."
+   },
+   {
+    "request": "F4.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: not sure yet."
+   }
+  ]
+ }
+}

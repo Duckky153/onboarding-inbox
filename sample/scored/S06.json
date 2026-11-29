@@ -1,0 +1,192 @@
+{
+  "client": "S06",
+  "set": "scored",
+  "note": "Sample data. Every company, person, number and message here is made up.",
+  "company": "Wickenby Labs",
+  "domain": "wickenby.example",
+  "day0": "2026-09-25",
+  "contact": "Corisande Tamura",
+  "specialist": "Lucy",
+  "messages": [
+    {
+      "id": "M1",
+      "kind": "kickoff",
+      "channel": "email",
+      "from_name": "Corisande Tamura",
+      "from_email": "corisande@wickenby.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Ilario Moncrieff"
+      ],
+      "date": "2026-09-25T09:14",
+      "subject": "Wickenby + benefits handoff",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Squeezing this in between board meetings, so forgive the bullets. Where we are:",
+        "",
+        "- 21 of us on W-2, everyone in California (mostly Oakland, a few in LA and Sacramento)",
+        "- one contractor on top of that, and a new hire who starts next month",
+        "- medical only, with Larkwhistle Health. renewal is February 1st",
+        "- our broker today is Gorsedale Benefit Partners. They're nice, but we hear from them",
+        "  about once a yaer, at renewal",
+        "- payroll is in Rippling, Ilario Moncrieff (cc'd) runs it and most of ops",
+        "",
+        "Ilario has the real roster and will send it over Monday. For anything paperwork-ish",
+        "he's probably faster than me anyway.",
+        "",
+        "Thanks!",
+        "Corisande"
+      ]
+    },
+    {
+      "id": "M2",
+      "kind": "team_list",
+      "channel": "email",
+      "from_name": "Ilario Moncrieff",
+      "from_email": "ilario@wickenby.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Corisande Tamura"
+      ],
+      "date": "2026-09-28T10:32",
+      "subject": "Re: Wickenby + benefits handoff",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Ilario here. Roster below, exported from Rippling this morning, plus our one contracter.",
+        "One fix to Corisande's note: we're 22 on W-2 today, not 21. She left out Rainer, who",
+        "started last Monday.",
+        "",
+        "name, location, type, start date, work email",
+        "Corisande Tamura, Oakland, W-2, , corisande@wickenby.example",
+        "Ilario Moncrieff, Oakland, W-2, , ilario@wickenby.example",
+        "Albertine Jankowski, San Francisco, W-2, , albertine@wickenby.example",
+        "Bastiaan Eastwick, Berkeley, W-2, , bastiaan@wickenby.example",
+        "Elodie Nwachukwu, Oakland, W-2, , elodie@wickenby.example",
+        "Ginevra Hollingworth, Oakland, W-2, , ginevra@wickenby.example",
+        "Kalinda Thorvaldsen, Alameda, W-2, , kalinda@wickenby.example",
+        "Tarquin Ugwu, Los Angeles, W-2, , tarquin@wickenby.example",
+        "Nevena Demopoulos, Oakland, W-2, , nevena.d@wickenby.example",
+        "Dorothea Fitzwilliam, Fremont, W-2, , dorothea@wickenby.example",
+        "Faustina Mazzarella, Pasadena, W-2, , faustina@wickenby.example",
+        "Brigida Kirkegaard, Oakland, W-2, , brigida@wickenby.example",
+        "Fiorella Lachowicz, San Jose, W-2, , fiorella@wickenby.example",
+        "Hortense Rautenberg, Oakland, W-2, , hortense@wickenby.example",
+        "Adelind Wexler, Berkeley, W-2, , adelind@wickenby.example",
+        "Eustace Yilmaz, Oakland, W-2, , eustace@wickenby.example",
+        "Filippa Zamora, Mountain View, W-2, , filippa@wickenby.example",
+        "Gaetano Bellweather, Sacramento, W-2, , gaetano@wickenby.example",
+        "Kirsi Dimitriou, Los Angeles, W-2, , kirsi@wickenby.example",
+        "Maelis Quarles, Oakland, W-2, , maelis@wickenby.example",
+        "Rainer Brzezinski, Sacramento, W-2, , rainer@wickenby.example",
+        "Undine Etxeberria, Santa Cruz, W-2, ,",
+        "Vasco Grabowski, Oakland, W-2, 10/19/26, vasco@wickenby.example",
+        "Nilufar Ishikawa, Davis, 1099, ,",
+        "",
+        "Pay runs biweekly, every other Friday.",
+        "Anything payroll related can go to peopleops@wickenby.example, which lands with me.",
+        "",
+        "Ilario"
+      ]
+    },
+    {
+      "id": "M3",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Corisande Tamura",
+      "from_email": "corisande@wickenby.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Ilario Moncrieff"
+      ],
+      "date": "2026-10-01T16:05",
+      "subject": "Re: Wickenby + benefits handoff",
+      "attachments": [
+        "Larkwhistle-renewal-notice-2027.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Back at my desk, so here's my part of your list.",
+        "",
+        "- Found Gorsedale's renewal notice, attached. It's dated Sept 22.",
+        "- Medical group number on it is LW7730418, plan year starts 2027-02-01.",
+        "- Legal name, straight off the notice: Wickenby Labs, Inc.",
+        "- I'll be signing the broker letter. Corisande Tamura, CEO.",
+        "- New hires: I think they get on the plan the first of the month after they start,",
+        "  but Ilario knows the detials better than I do.",
+        "- Undine's inbox got tangled up in our IT move. Ilario will send her address once",
+        "  it's working again.",
+        "- Census: Gorsedale says they'll have it to us early next week, and we'll pass it on.",
+        "",
+        "Corisande"
+      ]
+    },
+    {
+      "id": "M4",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Ilario Moncrieff",
+      "from_email": "ilario@wickenby.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Corisande Tamura"
+      ],
+      "date": "2026-10-06T11:20",
+      "subject": "Re: Wickenby + benefits handoff",
+      "attachments": [
+        "Wickenby-census-Gorsedale.xlsx",
+        "Wickenby-Section125-plan-doc.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Quick update on a few items:",
+        "",
+        "Gorsedale's census file came in Friday, it's attached.",
+        "Section 125: yes, we have a plan document. Attached as well.",
+        "",
+        "The new-hire wait I dont want to guess at. I've asked Gorsedale to pull what Larkwhistle",
+        "has on file and I'll confirm once they answer.",
+        "",
+        "Ilario",
+        "",
+        "On Fri, Sep 25, 2026 at 9:14 AM Corisande Tamura wrote:",
+        "> - 21 of us on W-2, everyone in California (mostly Oakland, a few in LA and Sacramento)",
+        "> - one contractor on top of that, and a new hire who starts next month"
+      ]
+    },
+    {
+      "id": "M5",
+      "kind": "call_notes",
+      "channel": "call_notes",
+      "from_name": "Lucy",
+      "from_email": "lucy@broker.example",
+      "role": "specialist",
+      "to": "you",
+      "cc": [],
+      "date": "2026-10-09T15:45",
+      "subject": "Call notes - Wickenby Labs",
+      "attachments": [],
+      "lines": [
+        "Intro call w/ Corisande T. + Ilario M., Fri 10/9, ~25 min",
+        "",
+        "- went over where things stand, both fine with the pace so far",
+        "- renewal 02/01/2027, matches the Larkwhistle notice",
+        "- cost audit walkthrough booked for Wed 10/14 at 1pm, both joining",
+        "- calendar invite goes out from me tonight",
+        "- BOR letter to go out for e-signature right after the walkthrough",
+        "- new-hire wait still open, I. waiting to hear from Gorsedale",
+        "- Undine's work email still not in, IT move per I.",
+        "- next: prep the audit for the 14th"
+      ]
+    }
+  ]
+}

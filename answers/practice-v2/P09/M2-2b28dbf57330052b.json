@@ -1,0 +1,52 @@
+{
+ "fingerprint": "2b28dbf57330052b",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 2,
+    "quote": "This is the renewal notice Merrowfield emailed us at the end of August,",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2026-12-01",
+    "line": 14,
+    "quote": "Renewal date: 1 Dec 2026",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Sorrelgate Data, Inc.",
+    "line": 13,
+    "quote": "Group: Sorrelgate Data, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical MH4092731",
+    "line": 21,
+    "quote": "Medical - group number MH4092731",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision MV4092738",
+    "line": 22,
+    "quote": "Vision - group number MV4092738",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

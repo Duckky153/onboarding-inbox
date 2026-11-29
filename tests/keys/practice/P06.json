@@ -1,0 +1,58 @@
+{
+  "client": "P06",
+  "messages": {
+    "M1": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 5, "text": "2 W-2 employees", "value": 2, "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_name", "line": 6, "text": "Isidore Pengelly", "value": "Isidore Pengelly", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_name", "line": 9, "text": "Agathe Moravec", "value": "Agathe Moravec", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_title", "line": 9, "text": "CEO", "value": "CEO", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {"fact": "audit.census", "line": 3, "text": "attached the census file", "value": "received", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_notice", "line": 11, "text": "2027 renewal notice", "value": "received", "sure": true, "kind": "new", "date": "2026-09-21"},
+        {"fact": "bor.legal_name", "line": 17, "text": "Brindlecove Software LLC", "value": "Brindlecove Software LLC", "sure": true, "kind": "new"},
+        {"fact": "audit.carrier", "line": 18, "text": "Coralthorne Health Plans", "value": "Coralthorne Health Plans", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 19, "text": "Medical group no. CH7730418", "value": "medical:CH7730418", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 20, "text": "Dental group no. CHD204961", "value": "dental:CHD204961", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 21, "text": "Vision group no. CHV588302", "value": "vision:CHV588302", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 22, "text": "2027-02-01", "value": "2027-02-01", "sure": true, "kind": "new"},
+        {"fact": "setup.waiting_period", "line": 23, "text": "the first of the month following date of hire", "value": "first of month after hire", "sure": true, "kind": "new"},
+        {"fact": "bor.current_broker", "line": 30, "text": "Wexmoor Benefit Partners", "value": "Wexmoor Benefit Partners", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {"fact": "payroll.tool", "line": 9, "text": "Deel", "value": "Deel", "sure": true, "kind": "new"},
+        {"fact": "payroll.schedule", "line": 9, "text": "twice a month", "value": "twice a month", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_email", "line": 10, "text": "ops@brindlecove.example", "value": "ops@brindlecove.example", "sure": true, "kind": "new"},
+        {"fact": "payroll.section125", "line": 11, "text": "Section 125: yes", "value": "yes", "sure": true, "kind": "new"}
+      ],
+      "employees": [
+        {"line": 6, "name": "Agathe Moravec", "state": "CA", "type": "w2", "start_date": null, "email": "agathe@brindlecove.example"},
+        {"line": 7, "name": "Isidore Pengelly", "state": "CA", "type": "w2", "start_date": null, "email": "isidore@brindlecove.example"}
+      ],
+      "questions": [],
+      "answers": []
+    },
+    "M4": {
+      "facts": [],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [],
+  "planted": [
+    {"case": "decoy:broker_contact", "fact": "bor.current_broker", "message": "M2"},
+    {"case": "decoy:call_booked", "fact": "audit.call_held", "message": "M4"}
+  ]
+}

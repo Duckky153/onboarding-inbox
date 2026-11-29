@@ -1,0 +1,603 @@
+{
+  "client": "S07",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 5,
+          "text": "16 of us on W-2",
+          "value": 16,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 6,
+          "text": "Bay Area",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 6,
+          "text": "Raleigh",
+          "value": "NC",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 7,
+          "text": "Wychbourne Health",
+          "value": "Wychbourne Health",
+          "sure": false,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 8,
+          "text": "March 1st",
+          "value": "2027-03-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 9,
+          "text": "Deel",
+          "value": "Deel",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 9,
+          "text": "Svea Barandiaran",
+          "value": "Svea Barandiaran",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 15,
+          "text": "is it normal for a renewal to come in this much higher, or should we push back?",
+          "kind": "advice"
+        }
+      ],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "payroll.schedule",
+          "line": 27,
+          "text": "twice a month",
+          "value": "twice a month",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 28,
+          "text": "payroll@larkspan.example",
+          "value": "payroll@larkspan.example",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 7,
+          "name": "Perdita Wrenshaw",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "perdita@larkspan.example"
+        },
+        {
+          "line": 8,
+          "name": "Svea Barandiaran",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "svea@larkspan.example"
+        },
+        {
+          "line": 9,
+          "name": "Casimir Olanrewaju",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "casimir@larkspan.example"
+        },
+        {
+          "line": 10,
+          "name": "Leontine Kurokawa",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "leontine@larkspan.example"
+        },
+        {
+          "line": 11,
+          "name": "Fridolin Esquivel",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "fridolin@larkspan.example"
+        },
+        {
+          "line": 12,
+          "name": "Rosalba Tiwari",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "rosalba@larkspan.example"
+        },
+        {
+          "line": 13,
+          "name": "Hamza Mendonca",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        },
+        {
+          "line": 14,
+          "name": "Severine Vasilakis",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "severine@larkspan.example"
+        },
+        {
+          "line": 15,
+          "name": "Crispin Oyarzun",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "crispin@larkspan.example"
+        },
+        {
+          "line": 16,
+          "name": "Valentina Moberly",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "valentina@larkspan.example"
+        },
+        {
+          "line": 17,
+          "name": "Konrad Pelletier",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "konrad@larkspan.example"
+        },
+        {
+          "line": 18,
+          "name": "Lisette Iwamoto",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "lisette@larkspan.example"
+        },
+        {
+          "line": 19,
+          "name": "Tadeo Jovanovic",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "tadeo@larkspan.example"
+        },
+        {
+          "line": 20,
+          "name": "Fenna Karlsson",
+          "state": "NC",
+          "type": "w2",
+          "start_date": null,
+          "email": "fenna@larkspan.example"
+        },
+        {
+          "line": 21,
+          "name": "Ingmar Laskaris",
+          "state": "NC",
+          "type": "w2",
+          "start_date": null,
+          "email": "ingmar@larkspan.example"
+        },
+        {
+          "line": 22,
+          "name": "Maelle Quezada",
+          "state": "NC",
+          "type": "w2",
+          "start_date": null,
+          "email": "maelle@larkspan.example"
+        },
+        {
+          "line": 23,
+          "name": "Bastian Rinaldi",
+          "state": "CA",
+          "type": "contractor",
+          "start_date": null,
+          "email": "bastian.r@larkspan.example"
+        },
+        {
+          "line": 24,
+          "name": "Wiebke Stavros",
+          "state": "NC",
+          "type": "contractor",
+          "start_date": null,
+          "email": null
+        }
+      ],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "audit.carrier",
+          "line": 5,
+          "text": "Wychbourne Health",
+          "value": "Wychbourne Health",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 6,
+          "text": "Larkspan Bio, Inc.",
+          "value": "Larkspan Bio, Inc.",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 7,
+          "text": "Perdita Wrenshaw",
+          "value": "Perdita Wrenshaw",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 7,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 12,
+          "text": "1 Feb 2027",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "correction"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 14,
+          "text": "Do you even need the old broker's census, or would an export straight from Deel do?",
+          "kind": "setup"
+        }
+      ],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "carrier",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R1",
+          "ask": "census",
+          "status": "promised",
+          "line": 8
+        },
+        {
+          "request": "R1",
+          "ask": "legal_name",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R1",
+          "ask": "signer",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R1",
+          "ask": "section125",
+          "status": "promised",
+          "line": 9
+        }
+      ]
+    },
+    "M4": {
+      "facts": [
+        {
+          "fact": "audit.renewal_notice",
+          "line": 5,
+          "text": "Wychbourne renewal letter",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-10-29"
+        },
+        {
+          "fact": "audit.census",
+          "line": 6,
+          "text": "The census is attached",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 7,
+          "text": "Medical group number is WYH5520718",
+          "value": "medical:WYH5520718",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 8,
+          "name": "Hamza Mendonca",
+          "email": "hamza@larkspan.example"
+        }
+      ],
+      "questions": [
+        {
+          "line": 12,
+          "text": "Should the NC people be on a different plan from the Bay Area folks?",
+          "kind": "advice"
+        }
+      ],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "renewal_notice",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R2",
+          "ask": "census",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R2",
+          "ask": "group_numbers",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R2",
+          "ask": "current_broker",
+          "status": "promised",
+          "line": 9
+        },
+        {
+          "request": "R2",
+          "ask": "work_emails",
+          "status": "answered",
+          "line": 8
+        }
+      ]
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked P and S through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 4,
+          "text": "2/1/27",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M6": {
+      "facts": [
+        {
+          "fact": "bor.signed_letter",
+          "line": 2,
+          "text": "Signed by Perdita Wrenshaw",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 2,
+          "text": "Perdita Wrenshaw",
+          "value": "Perdita Wrenshaw",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Hamza Mendonca"
+          ]
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [
+        {
+          "fact": "audit.carrier",
+          "value": "Wychbourne Health"
+        }
+      ],
+      "two_answers": [],
+      "broker_line": true
+    },
+    {
+      "id": "R2",
+      "after": "M3",
+      "asks": [
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Hamza Mendonca"
+          ]
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": true
+    }
+  ],
+  "planted": [
+    {
+      "case": "missing",
+      "fact": "setup.waiting_period",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "bor.current_broker",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "payroll.section125",
+      "message": null
+    },
+    {
+      "case": "unsure",
+      "fact": "audit.carrier",
+      "message": "M1"
+    },
+    {
+      "case": "corrected",
+      "fact": "audit.renewal_date",
+      "message": "M3"
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M1"
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M4"
+    },
+    {
+      "case": "setup_question",
+      "fact": null,
+      "message": "M3"
+    },
+    {
+      "case": "partial_reply",
+      "fact": null,
+      "message": "M3"
+    },
+    {
+      "case": "s125_not_sure",
+      "fact": "payroll.section125",
+      "message": null
+    },
+    {
+      "case": "decoy:hypothetical",
+      "fact": "audit.w2_count",
+      "message": "M1"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "client": "P09",
+  "messages": {
+    "M1": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 19, "text": "17 W-2 employees", "value": 17, "sure": true, "kind": "new"},
+        {"fact": "audit.carrier", "line": 20, "text": "Merrowfield Health", "value": "Merrowfield Health", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 21, "text": "12/1/26", "value": "2026-12-01", "sure": true, "kind": "new"},
+        {"fact": "payroll.tool", "line": 22, "text": "Gusto", "value": "Gusto", "sure": true, "kind": "new"},
+        {"fact": "payroll.schedule", "line": 22, "text": "every other Friday", "value": "every two weeks", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_name", "line": 22, "text": "Bertilde Kastner", "value": "Bertilde Kastner", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [
+        {"line": 8, "text": "can the folks who work out of state stay on our plan, or do they need their own?", "kind": "advice"}
+      ],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {"fact": "audit.renewal_notice", "line": 2, "text": "renewal notice", "value": "received", "sure": true, "kind": "new", "date": "2026-08-28"},
+        {"fact": "bor.legal_name", "line": 13, "text": "Sorrelgate Data, Inc.", "value": "Sorrelgate Data, Inc.", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 14, "text": "1 Dec 2026", "value": "2026-12-01", "sure": true, "kind": "same"},
+        {"fact": "audit.carrier", "line": 18, "text": "Merrowfield Health", "value": "Merrowfield Health", "sure": true, "kind": "same"},
+        {"fact": "bor.group_numbers", "line": 21, "text": "Medical - group number MH4092731", "value": "medical:MH4092731", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 22, "text": "Vision - group number MV4092738", "value": "vision:MV4092738", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 3, "text": "17 of us on W-2", "value": 17, "sure": true, "kind": "same"},
+        {"fact": "payroll.admin_name", "line": 28, "text": "Sigrun Ollerenshaw", "value": "Sigrun Ollerenshaw", "sure": true, "kind": "new"}
+      ],
+      "employees": [
+        {"line": 7, "name": "Ingrith Treloar", "state": "CA", "type": "w2", "start_date": null, "email": "ingrith@sorrelgate.example"},
+        {"line": 8, "name": "Halvard Pentreath", "state": "CA", "type": "w2", "start_date": null, "email": "halvard@sorrelgate.example"},
+        {"line": 9, "name": "Sigrun Ollerenshaw", "state": "CA", "type": "w2", "start_date": null, "email": "sigrun@sorrelgate.example"},
+        {"line": 10, "name": "Bertilde Kastner", "state": "CA", "type": "w2", "start_date": null, "email": "bertilde@sorrelgate.example"},
+        {"line": 11, "name": "Gethin Moorcroft", "state": "CA", "type": "w2", "start_date": null, "email": null},
+        {"line": 12, "name": "Aurelie Vantreese", "state": "CA", "type": "w2", "start_date": null, "email": "aurelie.v@sorrelgate.example"},
+        {"line": 13, "name": "Kasimira Dunphy", "state": "CO", "type": "w2", "start_date": null, "email": "kasimira@sorrelgate.example"},
+        {"line": 14, "name": "Elowen Treharne", "state": "CA", "type": "w2", "start_date": null, "email": "elowen@sorrelgate.example"},
+        {"line": 15, "name": "Nikolett Szalai", "state": "CO", "type": "w2", "start_date": null, "email": "nikolett@sorrelgate.example"},
+        {"line": 16, "name": "Tullia Brimble", "state": "CA", "type": "w2", "start_date": null, "email": "tullia@sorrelgate.example"},
+        {"line": 17, "name": "Abiodun Lowther", "state": "CA", "type": "w2", "start_date": null, "email": "abiodun@sorrelgate.example"},
+        {"line": 18, "name": "Mehitabel Ebdon", "state": "CA", "type": "w2", "start_date": null, "email": "mehitabel@sorrelgate.example"},
+        {"line": 19, "name": "Zuzana Altamirano", "state": "CA", "type": "w2", "start_date": null, "email": "zuzana@sorrelgate.example"},
+        {"line": 20, "name": "Matteus Quickfall", "state": "CO", "type": "w2", "start_date": null, "email": "matteus@sorrelgate.example"},
+        {"line": 21, "name": "Vesna Fennick", "state": "CA", "type": "w2", "start_date": null, "email": "vesna@sorrelgate.example"},
+        {"line": 22, "name": "Kristiane Wickerly", "state": "CA", "type": "w2", "start_date": null, "email": "kristiane@sorrelgate.example"},
+        {"line": 23, "name": "Oriel Castellane", "state": "CA", "type": "w2", "start_date": null, "email": "oriel@sorrelgate.example"},
+        {"line": 24, "name": "Ondine Farrant", "state": "CO", "type": "w2", "start_date": "2026-09-25", "email": "ondine@sorrelgate.example"}
+      ],
+      "questions": [],
+      "answers": [
+        {"request": "R1", "ask": "employee_list", "status": "answered", "line": 6}
+      ]
+    },
+    "M4": {
+      "facts": [
+        {"fact": "bor.signer_name", "line": 5, "text": "Ingrith Treloar", "value": "Ingrith Treloar", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_title", "line": 5, "text": "CEO", "value": "CEO", "sure": true, "kind": "new"},
+        {"fact": "setup.waiting_period", "line": 6, "text": "the first of the month after 30 days", "value": "first of month after 30 days", "sure": true, "kind": "new"}
+      ],
+      "employees": [
+        {"line": 7, "name": "Gethin Moorcroft", "email": "gethin.moorcroft@sorrelgate.example"}
+      ],
+      "questions": [],
+      "answers": [
+        {"request": "R2", "ask": "signer", "status": "answered", "line": 5},
+        {"request": "R2", "ask": "work_emails", "status": "answered", "line": 7},
+        {"request": "R2", "ask": "waiting_period", "status": "answered", "line": 6},
+        {"request": "R2", "ask": "census", "status": "promised", "line": 8}
+      ]
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M2",
+      "asks": [
+        {"group": "employee_list"},
+        {"group": "census"},
+        {"group": "current_broker"},
+        {"group": "signer"},
+        {"group": "waiting_period"},
+        {"group": "admin_email"},
+        {"group": "section125"}
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": true
+    },
+    {
+      "id": "R2",
+      "after": "M3",
+      "asks": [
+        {"group": "census"},
+        {"group": "current_broker"},
+        {"group": "signer"},
+        {"group": "work_emails", "names": ["Gethin Moorcroft"]},
+        {"group": "waiting_period"},
+        {"group": "section125"}
+      ],
+      "confirm": [],
+      "two_answers": [
+        {"fact": "payroll.admin_name", "values": ["Bertilde Kastner", "Sigrun Ollerenshaw"]}
+      ],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M4",
+      "asks": [
+        {"group": "census"},
+        {"group": "current_broker"},
+        {"group": "section125"}
+      ],
+      "confirm": [],
+      "two_answers": [
+        {"fact": "payroll.admin_name", "values": ["Bertilde Kastner", "Sigrun Ollerenshaw"]}
+      ],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {"case": "forwarded_kickoff", "fact": null, "message": "M1"},
+    {"case": "missing", "fact": "audit.census", "message": null},
+    {"case": "missing", "fact": "bor.current_broker", "message": null},
+    {"case": "missing", "fact": "payroll.section125", "message": null},
+    {"case": "two_answers", "fact": "payroll.admin_name", "message": "M3"},
+    {"case": "advice", "fact": null, "message": "M1"},
+    {"case": "partial_reply", "fact": null, "message": "M4"}
+  ]
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "6ac4fc177e2d4393",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 1,
+    "quote": "I'm the one who runs payroll in ADP",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Eulalie Ketteridge",
+    "line": 1,
+    "quote": "Eulalie Ketteridge here. I handle ops and I'm the one who runs payroll in ADP.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 9,
+    "quote": "We pay every other Friday.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 10,
+    "quote": "I think new hires get coverage from the 1st of the month after they start",
+    "sure": false,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Odessa Wrenfield",
+    "state": "CA",
+    "type": "w2",
+    "email": "odessa@kelderwick.example"
+   },
+   {
+    "line": 6,
+    "name": "Ansgar Quenby",
+    "state": "CA",
+    "type": "w2",
+    "email": "ansgar@kelderwick.example"
+   },
+   {
+    "line": 7,
+    "name": "Eulalie Ketteridge",
+    "state": "CA",
+    "type": "w2",
+    "email": "eulalie@kelderwick.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 5,
+    "quote": "Odessa Wrenfield | Los Angeles | W-2 | odessa@kelderwick.example"
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 9,
+    "quote": "We pay every other Friday."
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 10,
+    "quote": "I think new hires get coverage from the 1st of the month after they start, but I'd"
+   }
+  ]
+ }
+}

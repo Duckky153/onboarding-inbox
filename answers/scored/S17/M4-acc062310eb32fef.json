@@ -1,0 +1,17 @@
+{
+ "fingerprint": "acc062310eb32fef",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "is it smarter to stay with our current carrier at renewal or shop around this time?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

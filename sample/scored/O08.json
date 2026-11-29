@@ -1,0 +1,164 @@
+{
+ "client": "O08",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Quenmoor Labs",
+ "domain": "quenmoor.example",
+ "day0": "2026-10-05",
+ "contact": "Sanni Voss",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Sanni Voss",
+   "from_email": "sanni@quenmoor.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-05T09:18",
+   "subject": "New broker kickoff",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "We have about 31 W-2 folks and medical through",
+    "Larkspur Mutual. Moving over from our current broker.",
+    "I think renewal is in February, need to check.",
+    "Could you tell me if this plan is good for a small team?",
+    "Sanni"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Sanni Voss",
+   "from_email": "sanni@quenmoor.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-06T10:02",
+   "subject": "Fwd: Renewal notice",
+   "attachments": [
+    "renewal-notice.pdf"
+   ],
+   "lines": [
+    "Forwarding what came from our broker.",
+    "---------- Forwarded message ---------",
+    "From: Ivo Renn <ivo@cairnpath.example>",
+    "Date: 8/31/2026",
+    "Subject: Quenmoor Labs, Inc. renewal notice",
+    "",
+    "Quenmoor Labs, Inc. has medical coverage with Larkspur Mutual,",
+    "group number: medical: 7KQ8146.",
+    "Dental coverage, group number: dental: 48291073.",
+    "Renewal date: February 1, 2027. New hires start the first of the",
+    "month after 30 days. Mailing reference 9917402. Call 555-0138."
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "email",
+   "from_name": "Veera Jahr",
+   "from_email": "veera@quenmoor.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Sanni Voss"
+   ],
+   "date": "2026-10-07T14:26",
+   "subject": "People list",
+   "attachments": [
+    "people-list.txt"
+   ],
+   "lines": [
+    "Pasting the current list below.",
+    "Name | Work state | Type | Work email",
+    "Veera Jahr | CA | W-2 | veera@quenmoor.example",
+    "Sanni Voss | CA | W-2 | sanni@quenmoor.example",
+    "Tavi Orr | Oakland | employee | tavi@quenmoor.example",
+    "Pax Deren | CA | W-2 | pax@quenmoor.example",
+    "Uma Kett | CA | W-2 | uma@quenmoor.example",
+    "Jori Myhre | CA | W-2 | jori@quenmoor.example",
+    "Sena Marr | CA | W-2 | sena@quenmoor.example",
+    "Venn Hovde | CA | W-2 | venn@quenmoor.example",
+    "Olli Fen | CA | W-2 | olli@quenmoor.example",
+    "Tuuli Quill | CA | W-2 | tuuli@quenmoor.example",
+    "Oren Sable | CA | W-2 | oren@quenmoor.example",
+    "Dara Venn | CA | W-2 | dara@quenmoor.example",
+    "Eino Rook | CA | W-2 | eino@quenmoor.example",
+    "Fara Noll | CA | W-2 | fara@quenmoor.example",
+    "Reino Myhre | CA | W-2 | reino@quenmoor.example",
+    "Hali Krog | CA | W-2 | hali@quenmoor.example",
+    "Lauri Mott | CA | W-2 | lauri@quenmoor.example",
+    "Jem Vale | CA | W-2 | jem@quenmoor.example"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-08T11:30",
+   "subject": "Call notes",
+   "attachments": [],
+   "lines": [
+    "- Sanni and Veera on call",
+    "- Walked them through the cost audit",
+    "- Sanni asked: can a new hire join before the wait ends?",
+    "- BOR letter sent for e-signature"
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Sanni Voss",
+   "from_email": "sanni@quenmoor.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Veera Jahr"
+   ],
+   "date": "2026-10-09T15:04",
+   "subject": "A few items",
+   "attachments": [
+    "census-oct.xlsx"
+   ],
+   "lines": [
+    "Cairn Path Benefits is our current agency.",
+    "Veera Jahr, operations lead, will sign the BOR.",
+    "Our rule is the first of the month after 30 days.",
+    "Payroll is Gusto; I run it, sanni@quenmoor.example.",
+    "Every two weeks. Section 125, not sure yet.",
+    "Attached the census file."
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "signed_letter",
+   "channel": "esign",
+   "from_name": "Signing service",
+   "from_email": "no-reply@sign.example",
+   "role": "service",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-12T08:45",
+   "subject": "Completed: Broker of record letter",
+   "attachments": [
+    "BOR-letter-signed.pdf"
+   ],
+   "lines": [
+    "All parties have signed.",
+    "Signed by Veera Jahr on October 12, 2026.",
+    "The signed copy is attached."
+   ]
+  }
+ ]
+}

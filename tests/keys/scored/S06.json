@@ -1,0 +1,627 @@
+{
+  "client": "S06",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 5,
+          "text": "21 of us on W-2",
+          "value": 21,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 5,
+          "text": "California",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 7,
+          "text": "Larkwhistle Health",
+          "value": "Larkwhistle Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 7,
+          "text": "February 1st",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.current_broker",
+          "line": 8,
+          "text": "Gorsedale Benefit Partners",
+          "value": "Gorsedale Benefit Partners",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 10,
+          "text": "Rippling",
+          "value": "Rippling",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 10,
+          "text": "Ilario Moncrieff",
+          "value": "Ilario Moncrieff",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 4,
+          "text": "22 on W-2",
+          "value": 22,
+          "sure": true,
+          "kind": "correction"
+        },
+        {
+          "fact": "payroll.schedule",
+          "line": 33,
+          "text": "biweekly",
+          "value": "every two weeks",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 34,
+          "text": "peopleops@wickenby.example",
+          "value": "peopleops@wickenby.example",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 8,
+          "name": "Corisande Tamura",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "corisande@wickenby.example"
+        },
+        {
+          "line": 9,
+          "name": "Ilario Moncrieff",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "ilario@wickenby.example"
+        },
+        {
+          "line": 10,
+          "name": "Albertine Jankowski",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "albertine@wickenby.example"
+        },
+        {
+          "line": 11,
+          "name": "Bastiaan Eastwick",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "bastiaan@wickenby.example"
+        },
+        {
+          "line": 12,
+          "name": "Elodie Nwachukwu",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "elodie@wickenby.example"
+        },
+        {
+          "line": 13,
+          "name": "Ginevra Hollingworth",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "ginevra@wickenby.example"
+        },
+        {
+          "line": 14,
+          "name": "Kalinda Thorvaldsen",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "kalinda@wickenby.example"
+        },
+        {
+          "line": 15,
+          "name": "Tarquin Ugwu",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "tarquin@wickenby.example"
+        },
+        {
+          "line": 16,
+          "name": "Nevena Demopoulos",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "nevena.d@wickenby.example"
+        },
+        {
+          "line": 17,
+          "name": "Dorothea Fitzwilliam",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "dorothea@wickenby.example"
+        },
+        {
+          "line": 18,
+          "name": "Faustina Mazzarella",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "faustina@wickenby.example"
+        },
+        {
+          "line": 19,
+          "name": "Brigida Kirkegaard",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "brigida@wickenby.example"
+        },
+        {
+          "line": 20,
+          "name": "Fiorella Lachowicz",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "fiorella@wickenby.example"
+        },
+        {
+          "line": 21,
+          "name": "Hortense Rautenberg",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "hortense@wickenby.example"
+        },
+        {
+          "line": 22,
+          "name": "Adelind Wexler",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "adelind@wickenby.example"
+        },
+        {
+          "line": 23,
+          "name": "Eustace Yilmaz",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "eustace@wickenby.example"
+        },
+        {
+          "line": 24,
+          "name": "Filippa Zamora",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "filippa@wickenby.example"
+        },
+        {
+          "line": 25,
+          "name": "Gaetano Bellweather",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "gaetano@wickenby.example"
+        },
+        {
+          "line": 26,
+          "name": "Kirsi Dimitriou",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "kirsi@wickenby.example"
+        },
+        {
+          "line": 27,
+          "name": "Maelis Quarles",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "maelis@wickenby.example"
+        },
+        {
+          "line": 28,
+          "name": "Rainer Brzezinski",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "rainer@wickenby.example"
+        },
+        {
+          "line": 29,
+          "name": "Undine Etxeberria",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        },
+        {
+          "line": 30,
+          "name": "Vasco Grabowski",
+          "state": "CA",
+          "type": "w2",
+          "start_date": "2026-10-19",
+          "email": "vasco@wickenby.example"
+        },
+        {
+          "line": 31,
+          "name": "Nilufar Ishikawa",
+          "state": "CA",
+          "type": "contractor",
+          "start_date": null,
+          "email": null
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "employee_list",
+          "status": "answered",
+          "line": 3
+        },
+        {
+          "request": "R1",
+          "ask": "schedule",
+          "status": "answered",
+          "line": 33
+        },
+        {
+          "request": "R1",
+          "ask": "admin_email",
+          "status": "answered",
+          "line": 34
+        }
+      ]
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "audit.renewal_notice",
+          "line": 5,
+          "text": "renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-09-22"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 6,
+          "text": "Medical group number on it is LW7730418",
+          "value": "medical:LW7730418",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 6,
+          "text": "2027-02-01",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 7,
+          "text": "Wickenby Labs, Inc.",
+          "value": "Wickenby Labs, Inc.",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 8,
+          "text": "Corisande Tamura",
+          "value": "Corisande Tamura",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 8,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 9,
+          "text": "first of the month after they start",
+          "value": "first of month after hire",
+          "sure": false,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "renewal_notice",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R2",
+          "ask": "group_numbers",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R2",
+          "ask": "legal_name",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R2",
+          "ask": "signer",
+          "status": "answered",
+          "line": 8
+        },
+        {
+          "request": "R2",
+          "ask": "waiting_period",
+          "status": "answered",
+          "line": 9
+        },
+        {
+          "request": "R2",
+          "ask": "work_emails",
+          "status": "promised",
+          "line": 11
+        },
+        {
+          "request": "R2",
+          "ask": "census",
+          "status": "promised",
+          "line": 13
+        }
+      ]
+    },
+    "M4": {
+      "facts": [
+        {
+          "fact": "audit.census",
+          "line": 5,
+          "text": "census file came in Friday, it's attached",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 6,
+          "text": "yes",
+          "value": "yes",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R3",
+          "ask": "census",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R3",
+          "ask": "section125",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R3",
+          "ask": "waiting_period",
+          "status": "promised",
+          "line": 8
+        }
+      ]
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "audit.renewal_date",
+          "line": 4,
+          "text": "02/01/2027",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M1",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Undine Etxeberria"
+          ]
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M3",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Undine Etxeberria"
+          ]
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [
+        {
+          "fact": "setup.waiting_period",
+          "value": "first of month after hire"
+        }
+      ],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R4",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "work_emails",
+          "names": [
+            "Undine Etxeberria"
+          ]
+        }
+      ],
+      "confirm": [
+        {
+          "fact": "setup.waiting_period",
+          "value": "first of month after hire"
+        }
+      ],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "missing",
+      "fact": "setup.work_emails",
+      "message": null
+    },
+    {
+      "case": "unsure",
+      "fact": "setup.waiting_period",
+      "message": "M3"
+    },
+    {
+      "case": "corrected",
+      "fact": "audit.w2_count",
+      "message": "M2"
+    },
+    {
+      "case": "decoy:quoted_old",
+      "fact": "audit.w2_count",
+      "message": "M4"
+    },
+    {
+      "case": "decoy:call_booked",
+      "fact": "audit.call_held",
+      "message": "M5"
+    }
+  ]
+}

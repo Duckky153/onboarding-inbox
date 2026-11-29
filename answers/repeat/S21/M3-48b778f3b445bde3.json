@@ -1,0 +1,33 @@
+{
+ "fingerprint": "48b778f3b445bde3",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "bor.legal_name",
+    "value": "Tarnhollow Robotics, Inc.",
+    "line": 2,
+    "quote": "legal name on the Bellwyn paperwork is Tarnhollow Robotics, Inc.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 1,
+    "quote": "when does Hollisford find out we're leaving?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 2,
+    "quote": "legal name on the Bellwyn paperwork is Tarnhollow Robotics, Inc."
+   }
+  ]
+ }
+}

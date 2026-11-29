@@ -1,0 +1,159 @@
+{
+ "fingerprint": "e12417a38098fe91",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 3,
+    "quote": "Veera Jahr | CA | W-2 | veera@quenmoor.example",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 3,
+    "name": "Veera Jahr",
+    "state": "CA",
+    "type": "w2",
+    "email": "veera@quenmoor.example"
+   },
+   {
+    "line": 4,
+    "name": "Sanni Voss",
+    "state": "CA",
+    "type": "w2",
+    "email": "sanni@quenmoor.example"
+   },
+   {
+    "line": 5,
+    "name": "Tavi Orr",
+    "state": "CA",
+    "email": "tavi@quenmoor.example"
+   },
+   {
+    "line": 6,
+    "name": "Pax Deren",
+    "state": "CA",
+    "type": "w2",
+    "email": "pax@quenmoor.example"
+   },
+   {
+    "line": 7,
+    "name": "Uma Kett",
+    "state": "CA",
+    "type": "w2",
+    "email": "uma@quenmoor.example"
+   },
+   {
+    "line": 8,
+    "name": "Jori Myhre",
+    "state": "CA",
+    "type": "w2",
+    "email": "jori@quenmoor.example"
+   },
+   {
+    "line": 9,
+    "name": "Sena Marr",
+    "state": "CA",
+    "type": "w2",
+    "email": "sena@quenmoor.example"
+   },
+   {
+    "line": 10,
+    "name": "Venn Hovde",
+    "state": "CA",
+    "type": "w2",
+    "email": "venn@quenmoor.example"
+   },
+   {
+    "line": 11,
+    "name": "Olli Fen",
+    "state": "CA",
+    "type": "w2",
+    "email": "olli@quenmoor.example"
+   },
+   {
+    "line": 12,
+    "name": "Tuuli Quill",
+    "state": "CA",
+    "type": "w2",
+    "email": "tuuli@quenmoor.example"
+   },
+   {
+    "line": 13,
+    "name": "Oren Sable",
+    "state": "CA",
+    "type": "w2",
+    "email": "oren@quenmoor.example"
+   },
+   {
+    "line": 14,
+    "name": "Dara Venn",
+    "state": "CA",
+    "type": "w2",
+    "email": "dara@quenmoor.example"
+   },
+   {
+    "line": 15,
+    "name": "Eino Rook",
+    "state": "CA",
+    "type": "w2",
+    "email": "eino@quenmoor.example"
+   },
+   {
+    "line": 16,
+    "name": "Fara Noll",
+    "state": "CA",
+    "type": "w2",
+    "email": "fara@quenmoor.example"
+   },
+   {
+    "line": 17,
+    "name": "Reino Myhre",
+    "state": "CA",
+    "type": "w2",
+    "email": "reino@quenmoor.example"
+   },
+   {
+    "line": 18,
+    "name": "Hali Krog",
+    "state": "CA",
+    "type": "w2",
+    "email": "hali@quenmoor.example"
+   },
+   {
+    "line": 19,
+    "name": "Lauri Mott",
+    "state": "CA",
+    "type": "w2",
+    "email": "lauri@quenmoor.example"
+   },
+   {
+    "line": 20,
+    "name": "Jem Vale",
+    "state": "CA",
+    "type": "w2",
+    "email": "jem@quenmoor.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Pasting the current list below."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Pasting the current list below."
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "fingerprint": "b234677a0201b5dd",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "23",
+    "line": 17,
+    "quote": "we're ~23 W-2 last time I counted",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Ambervane Health",
+    "line": 18,
+    "quote": "carrier is Ambervane Health I think",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 19,
+    "quote": "renews Mar 1, like every year",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Merriwick Insurance Services",
+    "line": 20,
+    "quote": "broker is Merriwick Insurance Services",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 21,
+    "quote": "payroll is ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Gisela Haugland",
+    "line": 21,
+    "quote": "Gisela Haugland runs it",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "band": "11 to 25",
+ "client": "P09",
+ "set": "practice",
+ "w2_current": 17,
+ "upcoming_hires": 1,
+ "contractors": 0,
+ "states": [
+  "CA",
+  "CO"
+ ],
+ "payroll_tool": "Gusto",
+ "lines": [
+  "medical",
+  "vision"
+ ],
+ "day0": "2026-09-11",
+ "renewal_date": "2026-12-01",
+ "messages": [
+  "kickoff",
+  "notice_forward",
+  "team_list",
+  "reply"
+ ],
+ "cases": [
+  {
+   "case": "forwarded_kickoff"
+  },
+  {
+   "case": "missing",
+   "fact": "audit.census"
+  },
+  {
+   "case": "missing",
+   "fact": "bor.current_broker"
+  },
+  {
+   "case": "missing",
+   "fact": "payroll.section125"
+  },
+  {
+   "case": "two_answers",
+   "fact": "payroll.admin_name"
+  },
+  {
+   "case": "advice"
+  },
+  {
+   "case": "partial_reply"
+  }
+ ],
+ "decoys": [],
+ "date_formats": [
+  "3/1/27",
+  "next Friday",
+  "1 Mar 2027"
+ ],
+ "audit_call": "none",
+ "signed_letter": false,
+ "clean": false,
+ "writer": "claude"
+}

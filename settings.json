@@ -1,0 +1,20 @@
+{
+ "note": "Fixed before any AI read. The AI reader's settings and the build's hard caps.",
+ "command": "claude",
+ "command_version": "2.1.322",
+ "model": "claude-sonnet-5-5",
+ "provider_note": "Claude Sonnet 5.5, through the signed-in command line on an existing plan: no key, no per-call bill.",
+ "flags": ["-p", "--safe-mode", "--setting-sources", "", "--strict-mcp-config", "--tools", "", "--disable-slash-commands",
+           "--no-chrome", "--no-session-persistence", "--permission-mode", "dontAsk", "--permission-prompts", "none",
+           "--output-format", "stream-json", "--verbose", "--effort", "low"],
+ "env_keep": ["PATH", "HOME", "LANG", "TMPDIR", "USER", "LOGNAME", "CLAUDE_CONFIG_DIR"],
+ "refuse_if_set": ["ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN"],
+ "max_output_tokens": 4000,
+ "output_env": "CLAUDE_CODE_MAX_OUTPUT_TOKENS",
+ "instructions": "prompts/instructions-v2.txt",
+ "cap_calls": 600,
+ "cap_tokens": 6500000,
+ "worst_tokens_per_read": 12700,
+ "timeout_seconds": 240,
+ "specialist": "Lucy"
+}

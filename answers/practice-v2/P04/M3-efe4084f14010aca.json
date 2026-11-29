@@ -1,0 +1,127 @@
+{
+ "fingerprint": "efe4084f14010aca",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "8",
+    "line": 4,
+    "quote": "but we're 8 W-2 now, not 9.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Henrike Draycott",
+    "line": 16,
+    "quote": "the signer is Henrike Draycott, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 16,
+    "quote": "the signer is Henrike Draycott, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 7,
+    "quote": "Henrike Draycott - henrike@brackenlow.example - W2 - Oakland",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "UT",
+    "line": 13,
+    "quote": "Isaura Delacourt - isaura@brackenlow.example - W2 - Salt Lake City",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Henrike Draycott",
+    "state": "CA",
+    "type": "w2",
+    "email": "henrike@brackenlow.example"
+   },
+   {
+    "line": 8,
+    "name": "Ludovic Rautio",
+    "state": "CA",
+    "type": "w2",
+    "email": "ludovic@brackenlow.example"
+   },
+   {
+    "line": 9,
+    "name": "Zofia Ainsworth",
+    "state": "CA",
+    "type": "w2",
+    "email": "zofia@brackenlow.example"
+   },
+   {
+    "line": 10,
+    "name": "Emrys Nakagawa",
+    "state": "CA",
+    "type": "w2",
+    "email": "emrys@brackenlow.example"
+   },
+   {
+    "line": 11,
+    "name": "Anouk Ebbesen",
+    "state": "CA",
+    "type": "w2",
+    "email": "anouk@brackenlow.example"
+   },
+   {
+    "line": 12,
+    "name": "Aurelio Mazur",
+    "state": "CA",
+    "type": "w2",
+    "email": "aurelio@brackenlow.example"
+   },
+   {
+    "line": 13,
+    "name": "Isaura Delacourt",
+    "state": "UT",
+    "type": "w2",
+    "email": "isaura@brackenlow.example"
+   },
+   {
+    "line": 14,
+    "name": "Ottavio Tremblay",
+    "state": "UT",
+    "type": "w2"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Team list below, exported from payroll this mornign."
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 16,
+    "quote": "the signer is Henrike Draycott, CEO"
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 17,
+    "quote": "Census, I've asked Wynona at Tullwood for the file they used for us. I'll pass it along"
+   }
+  ]
+ }
+}

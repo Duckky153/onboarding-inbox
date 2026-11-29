@@ -1,0 +1,238 @@
+{
+ "fingerprint": "30d8ad71cb4c0967",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.tool",
+    "value": "Deel",
+    "line": 34,
+    "quote": "we run it through Deel, every other Friday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 34,
+    "quote": "every other Friday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@quillon.example",
+    "line": 35,
+    "quote": "payroll@quillon.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 37,
+    "quote": "there's a Section 125 plan doc on file for us",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 8,
+    "quote": "San Francisco, CA",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "WA",
+    "line": 13,
+    "quote": "Seattle, WA",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 8,
+    "name": "Dariusz Wozniak",
+    "state": "CA",
+    "type": "w2",
+    "email": "dariusz@quillon.example"
+   },
+   {
+    "line": 9,
+    "name": "Xiomara Huerta",
+    "state": "CA",
+    "type": "w2",
+    "email": "xiomara@quillon.example"
+   },
+   {
+    "line": 10,
+    "name": "Pranav Venkataraman",
+    "state": "CA",
+    "type": "w2",
+    "email": "pranav@quillon.example"
+   },
+   {
+    "line": 11,
+    "name": "Kaede Nakamura",
+    "state": "CA",
+    "type": "w2",
+    "email": "kaede@quillon.example"
+   },
+   {
+    "line": 12,
+    "name": "Thiago Carvalho",
+    "state": "CA",
+    "type": "w2",
+    "email": "thiago@quillon.example"
+   },
+   {
+    "line": 13,
+    "name": "Lisbeth Haugen",
+    "state": "WA",
+    "type": "w2",
+    "email": "lisbeth@quillon.example"
+   },
+   {
+    "line": 14,
+    "name": "Chidinma Adeleke",
+    "state": "CA",
+    "type": "w2",
+    "email": "chidinma@quillon.example"
+   },
+   {
+    "line": 15,
+    "name": "Meiling Zhao",
+    "state": "CA",
+    "type": "w2",
+    "email": "meiling@quillon.example"
+   },
+   {
+    "line": 16,
+    "name": "Marek Szczepanski",
+    "state": "WA",
+    "type": "w2",
+    "email": "marek@quillon.example"
+   },
+   {
+    "line": 17,
+    "name": "Bertrand Paquette",
+    "state": "CA",
+    "type": "w2",
+    "email": "bertrand@quillon.example"
+   },
+   {
+    "line": 18,
+    "name": "Rohan Bhattacharya",
+    "state": "CA",
+    "type": "w2",
+    "email": "rohan@quillon.example"
+   },
+   {
+    "line": 19,
+    "name": "Yvette Ellsworth",
+    "state": "WA",
+    "type": "w2",
+    "email": "yvette@quillon.example"
+   },
+   {
+    "line": 20,
+    "name": "Nayeli Quispe",
+    "state": "CA",
+    "type": "w2",
+    "email": "nayeli@quillon.example"
+   },
+   {
+    "line": 21,
+    "name": "Ladislav Eklund",
+    "state": "CA",
+    "type": "w2",
+    "email": "ladislav@quillon.example"
+   },
+   {
+    "line": 22,
+    "name": "Tendai Greaves",
+    "state": "CA",
+    "type": "w2",
+    "email": "tendai@quillon.example"
+   },
+   {
+    "line": 23,
+    "name": "Raffaella Pellegrino",
+    "state": "CA",
+    "type": "w2",
+    "email": "raffaella@quillon.example"
+   },
+   {
+    "line": 24,
+    "name": "Wenjie Gao",
+    "state": "CA",
+    "type": "w2",
+    "email": "wenjie@quillon.example"
+   },
+   {
+    "line": 25,
+    "name": "Natsuki Fujimoto",
+    "state": "WA",
+    "type": "w2",
+    "email": "natsuki@quillon.example"
+   },
+   {
+    "line": 26,
+    "name": "Kwabena Hargreaves",
+    "state": "CA",
+    "type": "w2",
+    "email": "kwabena@quillon.example"
+   },
+   {
+    "line": 27,
+    "name": "Filomena Cardenas",
+    "state": "CA",
+    "type": "w2",
+    "email": "filomena@quillon.example"
+   },
+   {
+    "line": 28,
+    "name": "Quintin Netherby",
+    "state": "CA",
+    "type": "w2",
+    "email": "quintin@quillon.example"
+   },
+   {
+    "line": 29,
+    "name": "Devika Subramaniam",
+    "state": "CA",
+    "type": "w2",
+    "email": "devika@quillon.example"
+   },
+   {
+    "line": 30,
+    "name": "Osvaldo Zaragoza",
+    "state": "CA",
+    "type": "w2",
+    "email": "osvaldo@quillon.example"
+   },
+   {
+    "line": 31,
+    "name": "Wiktoria Esterhazy",
+    "state": "WA",
+    "type": "w2",
+    "start_date": "2026-11-16",
+    "email": "wiktoria@quillon.example"
+   },
+   {
+    "line": 32,
+    "name": "Jareth Upshaw",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-12-01",
+    "email": "jareth@quillon.example"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

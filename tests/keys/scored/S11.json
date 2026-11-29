@@ -1,0 +1,484 @@
+{
+  "client": "S11",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "payroll.admin_name",
+          "line": 5,
+          "text": "Morwenna Tulloch",
+          "value": "Morwenna Tulloch",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.w2_count",
+          "line": 18,
+          "text": "10 of us on W-2",
+          "value": 10,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 19,
+          "text": "Bay Area",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 19,
+          "text": "Durham",
+          "value": "NC",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 20,
+          "text": "Hollowmere Health",
+          "value": "Hollowmere Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 21,
+          "text": "Feb 1",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 22,
+          "text": "ADP",
+          "value": "ADP",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.schedule",
+          "line": 22,
+          "text": "twice a month",
+          "value": "twice a month",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 4,
+          "text": "10 on W-2",
+          "value": 10,
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 22,
+          "text": "morwenna@copperwren.example",
+          "value": "morwenna@copperwren.example",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 23,
+          "text": "Copperwren Systems, Inc.",
+          "value": "Copperwren Systems, Inc.",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 7,
+          "name": "Ludovica Rennick",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "ludovica@copperwren.example"
+        },
+        {
+          "line": 8,
+          "name": "Zebedee Kirkwood",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "zeb@copperwren.example"
+        },
+        {
+          "line": 9,
+          "name": "Morwenna Tulloch",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "morwenna@copperwren.example"
+        },
+        {
+          "line": 10,
+          "name": "Percival Ikeda",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "percival@copperwren.example"
+        },
+        {
+          "line": 11,
+          "name": "Tabitha Brennick",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "tabitha@copperwren.example"
+        },
+        {
+          "line": 12,
+          "name": "Galen Fairlie",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        },
+        {
+          "line": 13,
+          "name": "Fiammetta Rusk",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "fiammetta@copperwren.example"
+        },
+        {
+          "line": 14,
+          "name": "Jago Treherne",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "jago@copperwren.example"
+        },
+        {
+          "line": 15,
+          "name": "Ifeoma Larkworthy",
+          "state": "NC",
+          "type": "w2",
+          "start_date": null,
+          "email": "ifeoma@copperwren.example"
+        },
+        {
+          "line": 16,
+          "name": "Ulrich Hasegawa",
+          "state": "NC",
+          "type": "w2",
+          "start_date": null,
+          "email": "ulrich@copperwren.example"
+        },
+        {
+          "line": 17,
+          "name": "Rupert Sallis",
+          "state": "CA",
+          "type": "contractor",
+          "start_date": null,
+          "email": "rupert.sallis@copperwren.example"
+        },
+        {
+          "line": 18,
+          "name": "Oriana Nkemelu",
+          "state": "NC",
+          "type": "contractor",
+          "start_date": null,
+          "email": null
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "employee_list",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R1",
+          "ask": "legal_name",
+          "status": "answered",
+          "line": 23
+        },
+        {
+          "request": "R1",
+          "ask": "admin_email",
+          "status": "answered",
+          "line": 22
+        }
+      ]
+    },
+    "M3": {
+      "facts": [],
+      "employees": [],
+      "questions": [
+        {
+          "line": 2,
+          "text": "once the letter's signed, do we tell our current broker ourselves or do you handle that?",
+          "kind": "setup"
+        }
+      ],
+      "answers": []
+    },
+    "M4": {
+      "facts": [
+        {
+          "fact": "audit.renewal_notice",
+          "line": 5,
+          "text": "Renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-10-02"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 6,
+          "text": "Medical group number on it is HMW5582017",
+          "value": "medical:HMW5582017",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 6,
+          "text": "2027-02-01",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 7,
+          "text": "Ludovica Rennick",
+          "value": "Ludovica Rennick",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 7,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 8,
+          "text": "the first of the month after 30 days",
+          "value": "first of month after 30 days",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 10,
+          "text": "not sure",
+          "value": "not sure",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 9,
+          "name": "Galen Fairlie",
+          "email": "galen.fairlie@copperwren.example"
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "renewal_notice",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R2",
+          "ask": "group_numbers",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R2",
+          "ask": "signer",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R2",
+          "ask": "waiting_period",
+          "status": "answered",
+          "line": 8
+        },
+        {
+          "request": "R2",
+          "ask": "work_emails",
+          "status": "answered",
+          "line": 9
+        },
+        {
+          "request": "R2",
+          "ask": "section125",
+          "status": "answered",
+          "line": 10
+        },
+        {
+          "request": "R2",
+          "ask": "census",
+          "status": "promised",
+          "line": 11
+        }
+      ]
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M1",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M3",
+      "asks": [
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Galen Fairlie"
+          ]
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "current_broker"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "forwarded_kickoff",
+      "fact": null,
+      "message": "M1"
+    },
+    {
+      "case": "missing",
+      "fact": "bor.current_broker",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "audit.census",
+      "message": null
+    },
+    {
+      "case": "setup_question",
+      "fact": null,
+      "message": "M3"
+    },
+    {
+      "case": "partial_reply",
+      "fact": null,
+      "message": "M4"
+    },
+    {
+      "case": "fact_elsewhere",
+      "fact": "bor.legal_name",
+      "message": "M2"
+    },
+    {
+      "case": "s125_not_sure",
+      "fact": "payroll.section125",
+      "message": "M4"
+    },
+    {
+      "case": "decoy:hypothetical",
+      "fact": "audit.w2_count",
+      "message": "M1"
+    }
+  ]
+}

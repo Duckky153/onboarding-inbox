@@ -1,0 +1,137 @@
+{
+ "fingerprint": "f26124de1176dcda",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.legal_name",
+    "value": "Cinderloop Labs, Inc.",
+    "line": 1,
+    "quote": "Legal name is Cinderloop Labs, Inc.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Reedway Benefits",
+    "line": 2,
+    "quote": "Current broker is Reedway Benefits.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Frode Grude",
+    "line": 3,
+    "quote": "Frode Grude, CEO, will sign the BOR letter.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 3,
+    "quote": "Frode Grude, CEO, will sign the BOR letter.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Rippling",
+    "line": 4,
+    "quote": "We use Rippling; Frode runs payroll,",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Frode",
+    "line": 4,
+    "quote": "We use Rippling; Frode runs payroll,",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "frode@cinderloop.example",
+    "line": 5,
+    "quote": "frode@cinderloop.example.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 5,
+    "quote": "Pay is every other Friday.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 3,
+    "quote": "Frode Grude, CEO, will sign the BOR letter."
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 3,
+    "quote": "Frode Grude, CEO, will sign the BOR letter."
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 4,
+    "quote": "We use Rippling; Frode runs payroll,"
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 4,
+    "quote": "We use Rippling; Frode runs payroll,"
+   },
+   {
+    "request": "F1.12",
+    "status": "answered",
+    "line": 4,
+    "quote": "We use Rippling; Frode runs payroll,"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 4,
+    "quote": "We use Rippling; Frode runs payroll,"
+   },
+   {
+    "request": "F1.13",
+    "status": "answered",
+    "line": 5,
+    "quote": "Pay is every other Friday."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "Pay is every other Friday."
+   },
+   {
+    "request": "F1.14",
+    "status": "promised",
+    "line": 6,
+    "quote": "I'll find the Section 125 doc."
+   },
+   {
+    "request": "F2.7",
+    "status": "promised",
+    "line": 6,
+    "quote": "I'll find the Section 125 doc."
+   }
+  ]
+ }
+}

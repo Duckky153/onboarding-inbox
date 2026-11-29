@@ -1,0 +1,371 @@
+{
+  "client": "P01",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 5,
+          "text": "5 W-2 employees",
+          "value": 5,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 6,
+          "text": "SF",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 6,
+          "text": "Salt Lake City",
+          "value": "UT",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 7,
+          "text": "Hollinmere Health",
+          "value": "Hollinmere Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 7,
+          "text": "January 1st",
+          "value": "2027-01-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 8,
+          "text": "Gusto",
+          "value": "Gusto",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 8,
+          "text": "Tobiah Gilvane",
+          "value": "Tobiah Gilvane",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "payroll.admin_email",
+          "line": 6,
+          "text": "payroll@thistlecomb.example",
+          "value": "payroll@thistlecomb.example",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_notice",
+          "line": 11,
+          "text": "renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-09-29"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 15,
+          "text": "Thistlecomb Labs, Inc.",
+          "value": "Thistlecomb Labs, Inc.",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 17,
+          "text": "Hollinmere Health",
+          "value": "Hollinmere Health",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 17,
+          "text": "2027-01-01",
+          "value": "2027-01-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 20,
+          "text": "Medical - group no. 61MQ80473",
+          "value": "medical:61MQ80473",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 21,
+          "text": "Dental - group no. 61DQ80474",
+          "value": "dental:61DQ80474",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 22,
+          "text": "Vision - group no. 61VQ80475",
+          "value": "vision:61VQ80475",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 24,
+          "text": "first of the month following date of hire",
+          "value": "first of month after hire",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "audit.census",
+          "line": 3,
+          "text": "Census is attached",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 4,
+          "text": "Mireille Quarshie",
+          "value": "Mireille Quarshie",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 4,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 6,
+          "text": "not sure",
+          "value": "not sure",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "census",
+          "status": "answered",
+          "line": 3
+        },
+        {
+          "request": "R1",
+          "ask": "signer",
+          "status": "answered",
+          "line": 4
+        },
+        {
+          "request": "R1",
+          "ask": "section125",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R1",
+          "ask": "employee_list",
+          "status": "promised",
+          "line": 9
+        }
+      ]
+    },
+    "M4": {
+      "facts": [],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "employee_list",
+          "status": "promised",
+          "line": 3
+        },
+        {
+          "request": "R2",
+          "ask": "current_broker",
+          "status": "promised",
+          "line": 8
+        }
+      ]
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked Mireille through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M6": {
+      "facts": [
+        {
+          "fact": "bor.signed_letter",
+          "line": 2,
+          "text": "Signed by Mireille Quarshie",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 2,
+          "text": "Mireille Quarshie",
+          "value": "Mireille Quarshie",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M3",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "schedule"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "schedule"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "missing",
+      "fact": "payroll.schedule",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "bor.current_broker",
+      "message": null
+    },
+    {
+      "case": "fact_elsewhere",
+      "fact": "payroll.admin_email",
+      "message": "M2"
+    },
+    {
+      "case": "s125_not_sure",
+      "fact": "payroll.section125",
+      "message": "M3"
+    },
+    {
+      "case": "notice_date",
+      "fact": "audit.renewal_date",
+      "message": "M2"
+    },
+    {
+      "case": "quoted_old",
+      "fact": "audit.w2_count",
+      "message": "M4"
+    },
+    {
+      "case": "hypothetical",
+      "fact": "audit.w2_count",
+      "message": "M1"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "fingerprint": "664b03d51e32a2d6",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "can our folks out east stay on the same medical plan as HQ, or do they need their own?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

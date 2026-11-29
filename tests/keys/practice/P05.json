@@ -1,0 +1,173 @@
+{
+  "client": "P05",
+  "messages": {
+    "M1": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 5, "text": "43 W-2 folks", "value": 43, "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 5, "text": "Oakland", "value": "CA", "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 6, "text": "Richmond, VA", "value": "VA", "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 6, "text": "Durham, NC", "value": "NC", "sure": true, "kind": "new"},
+        {"fact": "audit.carrier", "line": 7, "text": "Calderbrook", "value": "Calderbrook", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 7, "text": "Apr 1", "value": "2027-04-01", "sure": true, "kind": "new"},
+        {"fact": "bor.current_broker", "line": 7, "text": "Pellwright Benefits Group", "value": "Pellwright Benefits Group", "sure": true, "kind": "new"},
+        {"fact": "payroll.tool", "line": 8, "text": "Rippling", "value": "Rippling", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_name", "line": 8, "text": "Wrenna Quaife", "value": "Wrenna Quaife", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_name", "line": 9, "text": "Henrike Ashcombe", "value": "Henrike Ashcombe", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [
+        {"line": 12, "text": "are we overpaying for what we've got?", "kind": "advice"}
+      ],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {"fact": "payroll.admin_email", "line": 4, "text": "wrenna@tidewick.example", "value": "wrenna@tidewick.example", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_notice", "line": 12, "text": "Advance renewal notice", "value": "received", "sure": true, "kind": "new", "date": "2026-10-01"},
+        {"fact": "audit.carrier", "line": 19, "text": "Calderbrook Health Plans", "value": "Calderbrook Health Plans", "sure": true, "kind": "same"},
+        {"fact": "audit.renewal_date", "line": 20, "text": "2027-04-01", "value": "2027-04-01", "sure": true, "kind": "same"},
+        {"fact": "bor.group_numbers", "line": 22, "text": "Medical - group CB58209M", "value": "medical:CB58209M", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 23, "text": "Dental - group CB58209D", "value": "dental:CB58209D", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {"fact": "setup.waiting_period", "line": 50, "text": "1st of the month after 30 days", "value": "first of month after 30 days", "sure": false, "kind": "new"}
+      ],
+      "employees": [
+        {"line": 4, "name": "Jolyon Kilbride", "state": "CA", "type": "w2", "start_date": null, "email": "jolyon@tidewick.example"},
+        {"line": 5, "name": "Henrike Ashcombe", "state": "CA", "type": "w2", "start_date": null, "email": "henrike@tidewick.example"},
+        {"line": 6, "name": "Wrenna Quaife", "state": "CA", "type": "w2", "start_date": null, "email": "wrenna@tidewick.example"},
+        {"line": 7, "name": "Aurelio Garside", "state": "CA", "type": "w2", "start_date": null, "email": "aurelio@tidewick.example"},
+        {"line": 8, "name": "Cosima Netherwood", "state": "CA", "type": "w2", "start_date": null, "email": "cosima@tidewick.example"},
+        {"line": 9, "name": "Emrys Balogun", "state": "CA", "type": "w2", "start_date": null, "email": "emrys@tidewick.example"},
+        {"line": 10, "name": "Fenella Iyengar", "state": "CA", "type": "w2", "start_date": null, "email": "fenella@tidewick.example"},
+        {"line": 11, "name": "Hesper Arakawa", "state": "CA", "type": "w2", "start_date": null, "email": "hesper@tidewick.example"},
+        {"line": 12, "name": "Isolde Cisneros", "state": "CA", "type": "w2", "start_date": null, "email": "isolde@tidewick.example"},
+        {"line": 13, "name": "Jory Penhallow", "state": "CA", "type": "w2", "start_date": null, "email": "jory@tidewick.example"},
+        {"line": 14, "name": "Kerensa Udeh", "state": "CA", "type": "w2", "start_date": null, "email": "kerensa@tidewick.example"},
+        {"line": 15, "name": "Leocadia Furukawa", "state": "CA", "type": "w2", "start_date": null, "email": "leocadia.f@tidewick.example"},
+        {"line": 16, "name": "Mabyn Deshpande", "state": "CA", "type": "w2", "start_date": null, "email": "mabyn@tidewick.example"},
+        {"line": 17, "name": "Nerys Jaramillo", "state": "CA", "type": "w2", "start_date": null, "email": "nerys@tidewick.example"},
+        {"line": 18, "name": "Orrin Sedgwick", "state": "CA", "type": "w2", "start_date": null, "email": "orrin@tidewick.example"},
+        {"line": 19, "name": "Pelham Chukwu", "state": "CA", "type": "w2", "start_date": null, "email": "pelham@tidewick.example"},
+        {"line": 20, "name": "Quilla Truong", "state": "CA", "type": "w2", "start_date": null, "email": "quilla@tidewick.example"},
+        {"line": 21, "name": "Sabela Kulkarni", "state": "CA", "type": "w2", "start_date": null, "email": "sabela@tidewick.example"},
+        {"line": 22, "name": "Thibault Yelverton", "state": "CA", "type": "w2", "start_date": null, "email": "thibault@tidewick.example"},
+        {"line": 23, "name": "Vashti Ogawa", "state": "CA", "type": "w2", "start_date": null, "email": "vashti@tidewick.example"},
+        {"line": 24, "name": "Wystan Lozano", "state": "CA", "type": "w2", "start_date": null, "email": "wystan@tidewick.example"},
+        {"line": 25, "name": "Xanthe Mossop", "state": "CA", "type": "w2", "start_date": null, "email": "xanthe@tidewick.example"},
+        {"line": 26, "name": "Yannick Danjuma", "state": "CA", "type": "w2", "start_date": null, "email": "yannick@tidewick.example"},
+        {"line": 27, "name": "Zuleika Hamasaki", "state": "CA", "type": "w2", "start_date": null, "email": "zuleika@tidewick.example"},
+        {"line": 28, "name": "Anouk Echeverria", "state": "CA", "type": "w2", "start_date": null, "email": "anouk@tidewick.example"},
+        {"line": 29, "name": "Bronagh Kalu", "state": "CA", "type": "w2", "start_date": null, "email": "bronagh@tidewick.example"},
+        {"line": 30, "name": "Calla Wagle", "state": "CA", "type": "w2", "start_date": null, "email": "calla@tidewick.example"},
+        {"line": 31, "name": "Eudora Pacheco", "state": "CA", "type": "w2", "start_date": null, "email": "eudora@tidewick.example"},
+        {"line": 32, "name": "Gwilym Huynh", "state": "CA", "type": "w2", "start_date": null, "email": "gwilym@tidewick.example"},
+        {"line": 33, "name": "Jessamy Rane", "state": "CA", "type": "w2", "start_date": null, "email": "jessamy@tidewick.example"},
+        {"line": 34, "name": "Lowri Benavides", "state": "CA", "type": "w2", "start_date": null, "email": "lowri@tidewick.example"},
+        {"line": 35, "name": "Rafferty Ichikawa", "state": "CA", "type": "w2", "start_date": null, "email": null},
+        {"line": 36, "name": "Seraphina Dinh", "state": "CA", "type": "w2", "start_date": null, "email": "seraphina@tidewick.example"},
+        {"line": 37, "name": "Ulric Fashola", "state": "CA", "type": "w2", "start_date": null, "email": "ulric@tidewick.example"},
+        {"line": 38, "name": "Teodora Mbanefo", "state": "VA", "type": "w2", "start_date": null, "email": "teodora@tidewick.example"},
+        {"line": 39, "name": "Amadou Stanbridge", "state": "VA", "type": "w2", "start_date": null, "email": "amadou@tidewick.example"},
+        {"line": 40, "name": "Gaspard Nishimura", "state": "VA", "type": "w2", "start_date": null, "email": "gaspard@tidewick.example"},
+        {"line": 41, "name": "Lindiwe Carrow", "state": "VA", "type": "w2", "start_date": null, "email": "lindiwe@tidewick.example"},
+        {"line": 42, "name": "Dagny Quintanilla", "state": "VA", "type": "w2", "start_date": null, "email": "dagny@tidewick.example"},
+        {"line": 43, "name": "Ikenna Vosper", "state": "NC", "type": "w2", "start_date": null, "email": "ikenna@tidewick.example"},
+        {"line": 44, "name": "Rhiannon Sowande", "state": "NC", "type": "w2", "start_date": null, "email": "rhiannon@tidewick.example"},
+        {"line": 45, "name": "Takumi Abernant", "state": "NC", "type": "w2", "start_date": null, "email": "takumi@tidewick.example"},
+        {"line": 46, "name": "Ottavio Lathbury", "state": "NC", "type": "w2", "start_date": null, "email": "ottavio@tidewick.example"},
+        {"line": 47, "name": "Zinnia Olmedo", "state": "CA", "type": "w2", "start_date": "2026-11-16", "email": null},
+        {"line": 48, "name": "Haruki Saldana", "state": "CA", "type": "contractor", "start_date": null, "email": "haruki.saldana@tidewick.example"},
+        {"line": 49, "name": "Folasade Eskdale", "state": null, "type": "contractor", "start_date": null, "email": null}
+      ],
+      "questions": [],
+      "answers": [
+        {"request": "R1", "ask": "employee_list", "status": "answered", "line": 1},
+        {"request": "R1", "ask": "waiting_period", "status": "answered", "line": 50},
+        {"request": "R1", "ask": "census", "status": "promised", "line": 51}
+      ]
+    },
+    "M4": {
+      "facts": [],
+      "employees": [],
+      "questions": [
+        {"line": 1, "text": "can our 2 contractors get on the medical plan with everyone else?", "kind": "advice"}
+      ],
+      "answers": []
+    },
+    "M5": {
+      "facts": [
+        {"fact": "audit.census", "line": 4, "text": "Census from Pellwright is attached", "value": "received", "sure": true, "kind": "new"},
+        {"fact": "payroll.schedule", "line": 5, "text": "15th and the last day of the month", "value": "twice a month", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {"request": "R3", "ask": "census", "status": "answered", "line": 4},
+        {"request": "R3", "ask": "schedule", "status": "answered", "line": 5}
+      ]
+    },
+    "M6": {
+      "facts": [
+        {"fact": "setup.waiting_period", "line": 6, "text": "first of the month after 30 days", "value": "first of month after 30 days", "sure": true, "kind": "same"},
+        {"fact": "payroll.section125", "line": 7, "text": "Section 125: no", "value": "no", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 12, "text": "4/1/27", "value": "2027-04-01", "sure": true, "kind": "same"}
+      ],
+      "employees": [
+        {"line": 4, "name": "Rafferty Ichikawa", "email": "rafferty@tidewick.example"},
+        {"line": 5, "name": "Zinnia Olmedo", "email": "zinnia@tidewick.example"}
+      ],
+      "questions": [
+        {"line": 13, "text": "Is there a date you need those two by so the letter doesn't stall?", "kind": "setup"}
+      ],
+      "answers": [
+        {"request": "R4", "ask": "work_emails", "status": "answered", "line": 4},
+        {"request": "R4", "ask": "waiting_period", "status": "answered", "line": 6},
+        {"request": "R4", "ask": "section125", "status": "answered", "line": 7},
+        {"request": "R4", "ask": "legal_name", "status": "promised", "line": 8},
+        {"request": "R4", "ask": "signer", "status": "promised", "line": 8}
+      ]
+    }
+  },
+  "requests": [
+    {"id": "R1", "after": "M2",
+     "asks": [{"group": "employee_list"}, {"group": "census"}, {"group": "legal_name"}, {"group": "signer"},
+              {"group": "waiting_period"}, {"group": "schedule"}, {"group": "section125"}],
+     "confirm": [], "two_answers": [], "broker_line": true},
+    {"id": "R2", "after": "M3",
+     "asks": [{"group": "census"}, {"group": "legal_name"}, {"group": "signer"},
+              {"group": "work_emails", "names": ["Rafferty Ichikawa", "Zinnia Olmedo"]},
+              {"group": "schedule"}, {"group": "section125"}],
+     "confirm": [{"fact": "setup.waiting_period", "value": "first of month after 30 days"}],
+     "two_answers": [], "broker_line": false},
+    {"id": "R3", "after": "M4",
+     "asks": [{"group": "census"}, {"group": "legal_name"}, {"group": "signer"},
+              {"group": "work_emails", "names": ["Rafferty Ichikawa", "Zinnia Olmedo"]},
+              {"group": "schedule"}, {"group": "section125"}],
+     "confirm": [{"fact": "setup.waiting_period", "value": "first of month after 30 days"}],
+     "two_answers": [], "broker_line": true},
+    {"id": "R4", "after": "M5",
+     "asks": [{"group": "legal_name"}, {"group": "signer"},
+              {"group": "work_emails", "names": ["Rafferty Ichikawa", "Zinnia Olmedo"]},
+              {"group": "section125"}],
+     "confirm": [{"fact": "setup.waiting_period", "value": "first of month after 30 days"}],
+     "two_answers": [], "broker_line": false},
+    {"id": "R5", "after": "M6",
+     "asks": [{"group": "legal_name"}, {"group": "signer"}],
+     "confirm": [], "two_answers": [], "broker_line": false}
+  ],
+  "planted": [
+    {"case": "missing", "fact": "bor.legal_name", "message": null},
+    {"case": "missing", "fact": "bor.signer_title", "message": null},
+    {"case": "unsure", "fact": "setup.waiting_period", "message": "M3"},
+    {"case": "advice", "fact": null, "message": "M1"},
+    {"case": "advice", "fact": null, "message": "M4"},
+    {"case": "setup_question", "fact": null, "message": "M6"},
+    {"case": "decoy:notice_date", "fact": "audit.renewal_date", "message": "M2"}
+  ]
+}

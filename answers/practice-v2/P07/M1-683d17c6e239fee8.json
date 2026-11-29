@@ -1,0 +1,92 @@
+{
+ "fingerprint": "683d17c6e239fee8",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "5",
+    "line": 6,
+    "quote": "we're 5 on W-2 right now",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Cindervale Health",
+    "line": 8,
+    "quote": "through Cindervale Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 8,
+    "quote": "renews 3/1/27",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 10,
+    "quote": "Cindervale sent the renewal notice weirdly early (dated 9/14), it's attached",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Gullstone Benefit Advisors",
+    "line": 9,
+    "quote": "current broker is Gullstone Benefit Advisors",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Osric Takahara",
+    "line": 11,
+    "quote": "Osric Takahara will sign the broker letter",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 13,
+    "quote": "runs payroll in ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Evadne Sobczak",
+    "line": 13,
+    "quote": "Evadne Sobczak (cc'd) runs payroll",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 6,
+    "quote": "4 in the Bay Area",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 6,
+    "quote": "one in Richmond, VA",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

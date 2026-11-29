@@ -1,0 +1,93 @@
+{
+ "fingerprint": "2348775653a5f88c",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 16,
+    "quote": "Payroll runs every other Friday.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@hazelbrine.example",
+    "line": 17,
+    "quote": "payroll@hazelbrine.example, that's my inbox too.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical CVH604173",
+    "line": 19,
+    "quote": "our Cindervale medical group number is CVH604173",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 8,
+    "quote": "Honora Kaczmarek / Richmond, VA / W-2 / - /",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 4,
+    "name": "Clemency Dunsmore",
+    "type": "w2",
+    "email": "clemency@hazelbrine.example"
+   },
+   {
+    "line": 5,
+    "name": "Osric Takahara",
+    "type": "w2",
+    "email": "osric@hazelbrine.example"
+   },
+   {
+    "line": 6,
+    "name": "Evadne Sobczak",
+    "type": "w2",
+    "email": "evadne@hazelbrine.example"
+   },
+   {
+    "line": 7,
+    "name": "Ivo Trevelyan",
+    "type": "w2",
+    "email": "ivo@hazelbrine.example"
+   },
+   {
+    "line": 8,
+    "name": "Honora Kaczmarek",
+    "state": "VA",
+    "type": "w2"
+   },
+   {
+    "line": 9,
+    "name": "Emeric Valdivia",
+    "type": "w2",
+    "email": "emeric@hazelbrine.example"
+   },
+   {
+    "line": 10,
+    "name": "Annelise Okoye",
+    "state": "VA",
+    "type": "contractor"
+   },
+   {
+    "line": 11,
+    "name": "Anatole Strandberg",
+    "type": "contractor",
+    "email": "anatole@hazelbrine.example"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

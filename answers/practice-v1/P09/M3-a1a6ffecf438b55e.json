@@ -1,0 +1,155 @@
+{
+ "fingerprint": "a1a6ffecf438b55e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "17",
+    "line": 3,
+    "quote": "17 of us on W-2 today",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Sigrun Ollerenshaw",
+    "line": 28,
+    "quote": "I'm Sigrun Ollerenshaw and I run payroll here",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CO",
+    "line": 13,
+    "quote": "Denver CO",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Ingrith Treloar",
+    "type": "w2",
+    "email": "ingrith@sorrelgate.example"
+   },
+   {
+    "line": 8,
+    "name": "Halvard Pentreath",
+    "type": "w2",
+    "email": "halvard@sorrelgate.example"
+   },
+   {
+    "line": 9,
+    "name": "Sigrun Ollerenshaw",
+    "type": "w2",
+    "email": "sigrun@sorrelgate.example"
+   },
+   {
+    "line": 10,
+    "name": "Bertilde Kastner",
+    "type": "w2",
+    "email": "bertilde@sorrelgate.example"
+   },
+   {
+    "line": 11,
+    "name": "Gethin Moorcroft",
+    "type": "w2"
+   },
+   {
+    "line": 12,
+    "name": "Aurelie Vantreese",
+    "type": "w2",
+    "email": "aurelie.v@sorrelgate.example"
+   },
+   {
+    "line": 13,
+    "name": "Kasimira Dunphy",
+    "state": "CO",
+    "type": "w2",
+    "email": "kasimira@sorrelgate.example"
+   },
+   {
+    "line": 14,
+    "name": "Elowen Treharne",
+    "type": "w2",
+    "email": "elowen@sorrelgate.example"
+   },
+   {
+    "line": 15,
+    "name": "Nikolett Szalai",
+    "state": "CO",
+    "type": "w2",
+    "email": "nikolett@sorrelgate.example"
+   },
+   {
+    "line": 16,
+    "name": "Tullia Brimble",
+    "type": "w2",
+    "email": "tullia@sorrelgate.example"
+   },
+   {
+    "line": 17,
+    "name": "Abiodun Lowther",
+    "type": "w2",
+    "email": "abiodun@sorrelgate.example"
+   },
+   {
+    "line": 18,
+    "name": "Mehitabel Ebdon",
+    "type": "w2",
+    "email": "mehitabel@sorrelgate.example"
+   },
+   {
+    "line": 19,
+    "name": "Zuzana Altamirano",
+    "type": "w2",
+    "email": "zuzana@sorrelgate.example"
+   },
+   {
+    "line": 20,
+    "name": "Matteus Quickfall",
+    "state": "CO",
+    "type": "w2",
+    "email": "matteus@sorrelgate.example"
+   },
+   {
+    "line": 21,
+    "name": "Vesna Fennick",
+    "type": "w2",
+    "email": "vesna@sorrelgate.example"
+   },
+   {
+    "line": 22,
+    "name": "Kristiane Wickerly",
+    "type": "w2",
+    "email": "kristiane@sorrelgate.example"
+   },
+   {
+    "line": 23,
+    "name": "Oriel Castellane",
+    "type": "w2",
+    "email": "oriel@sorrelgate.example"
+   },
+   {
+    "line": 24,
+    "name": "Ondine Farrant",
+    "state": "CO",
+    "type": "w2",
+    "email": "ondine@sorrelgate.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Team list below, straight out of payroll with a little cleanup."
+   }
+  ]
+ }
+}

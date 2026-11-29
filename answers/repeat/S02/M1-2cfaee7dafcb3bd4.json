@@ -1,0 +1,82 @@
+{
+ "fingerprint": "2cfaee7dafcb3bd4",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "38",
+    "line": 6,
+    "quote": "38 W-2 on payroll today",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Keswold Health",
+    "line": 8,
+    "quote": "medical is with Keswold Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 8,
+    "quote": "renews 2/1/27",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Quarrington Benefits Group",
+    "line": 9,
+    "quote": "Quarrington Benefits Group",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 10,
+    "quote": "payroll is ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Ninian Strzelecki",
+    "line": 10,
+    "quote": "Ninian Strzelecki runs it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 7,
+    "quote": "most of us are at the Pasadena office",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 7,
+    "quote": "7 people in our Durham, NC lab",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 13,
+    "quote": "Is that normal for a company our size, or should we push back?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

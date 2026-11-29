@@ -1,0 +1,150 @@
+{
+ "fingerprint": "20b84738db9ade99",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "5",
+    "line": 3,
+    "quote": "5 W-2 on",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 6,
+    "quote": "pay schedule: every other Friday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Gwendolyn Fairweather",
+    "line": 16,
+    "quote": "Gwendolyn Fairweather",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 16,
+    "quote": "our CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 8,
+    "quote": "Pasadena CA",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 11,
+    "quote": "Richmond VA",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 13,
+    "quote": "Durham NC",
+    "sure": true,
+    "kind": "correction"
+   }
+  ],
+  "employees": [
+   {
+    "line": 8,
+    "name": "Gwendolyn Fairweather",
+    "state": "CA",
+    "type": "w2",
+    "email": "gwen@dovecrest.example"
+   },
+   {
+    "line": 9,
+    "name": "Tancred Oyelowo",
+    "state": "CA",
+    "type": "w2",
+    "email": "tancred@dovecrest.example"
+   },
+   {
+    "line": 10,
+    "name": "Seraphine Raftery",
+    "state": "CA",
+    "type": "w2",
+    "email": "seraphine@dovecrest.example"
+   },
+   {
+    "line": 11,
+    "name": "Bellamy Szymanski",
+    "state": "VA",
+    "type": "w2",
+    "email": "bellamy@dovecrest.example"
+   },
+   {
+    "line": 12,
+    "name": "Hyacinth Moreau",
+    "state": "CA",
+    "type": "w2",
+    "email": "hyacinth@dovecrest.example"
+   },
+   {
+    "line": 13,
+    "name": "Roderick Mahlangu",
+    "state": "NC",
+    "type": "w2",
+    "start_date": "2026-10-05"
+   },
+   {
+    "line": 14,
+    "name": "Sylvester Deveraux",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-10-19",
+    "email": "sylvester@dovecrest.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Team list below, pasted from our payroll export."
+   },
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 3,
+    "quote": "5 W-2 on"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 17,
+    "quote": "I've asked Nerissa to send it over."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 16,
+    "quote": "Broker letter gets signed by Gwendolyn Fairweather, our CEO."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 6,
+    "quote": "pay schedule: every other Friday"
+   }
+  ]
+ }
+}

@@ -1,0 +1,198 @@
+{
+  "client": "P01",
+  "set": "practice",
+  "note": "Sample data. Every company, person, number and message here is made up.",
+  "company": "Thistlecomb Labs",
+  "domain": "thistlecomb.example",
+  "day0": "2026-10-06",
+  "contact": "Mireille Quarshie",
+  "specialist": "Lucy",
+  "messages": [
+    {
+      "id": "M1",
+      "kind": "kickoff",
+      "channel": "email",
+      "from_name": "Mireille Quarshie",
+      "from_email": "mireille@thistlecomb.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Tobiah Gilvane"
+      ],
+      "date": "2026-10-06T09:12",
+      "subject": "switching brokers - Thistlecomb",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Good to finally connect. Quick brain dump so you have the basics befor we talk:",
+        "",
+        "- we're 5 W-2 employees right now, plus one contractor (Lorcan, does our design, 1099)",
+        "- everyone's in SF except Ismay, who works out of Salt Lake City",
+        "- medical is through Hollinmere Health, renews January 1st",
+        "- payroll is Gusto. Tobiah Gilvane (cc'd) runs it and basically all of ops",
+        "",
+        "If we convert Lorcan to W-2 after the new year we'd be 6, but nothing's decided there.",
+        "",
+        "Tobiah has the renewal packet and will forward it this afternoon. We'd rather not go",
+        "through another renewal with the current folks, hence this email.",
+        "",
+        "Thanks,",
+        "Mireille",
+        "",
+        "Mireille Quarshie"
+      ]
+    },
+    {
+      "id": "M2",
+      "kind": "notice_forward",
+      "channel": "email",
+      "from_name": "Tobiah Gilvane",
+      "from_email": "tobiah@thistlecomb.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Mireille Quarshie"
+      ],
+      "date": "2026-10-06T15:47",
+      "subject": "Fwd: Your 2027 renewal notice",
+      "attachments": [
+        "Hollinmere-2027-renewal.pdf"
+      ],
+      "lines": [
+        "Lucy - here's the renewal notice Mireille mentioned, the full packet is attached.",
+        "Ping me for anything ops or payroll related.",
+        "",
+        "Tobiah Gilvane",
+        "Operations",
+        "payroll inbox: payroll@thistlecomb.example",
+        "",
+        "---------- Forwarded message ---------",
+        "From: Hollinmere Health Group Services <groupservices@hollinmere.example>",
+        "Date: Tue, Sep 29, 2026 at 8:05 AM",
+        "Subject: Your 2027 renewal notice",
+        "",
+        "Notice date: 09/29/2026",
+        "",
+        "Dear Thistlecomb Labs, Inc.,",
+        "",
+        "Your group coverage with Hollinmere Health renews on 2027-01-01. The lines of coverage",
+        "below will renew for the new plan year:",
+        "",
+        "Medical - group no. 61MQ80473",
+        "Dental - group no. 61DQ80474",
+        "Vision - group no. 61VQ80475",
+        "",
+        "New hires are eligible on the first of the month following date of hire.",
+        "",
+        "Plan details and figures for 2027 are in the attached renewal. To report changes to",
+        "your group, call Group Services at 555-0147, weekdays 8 to 5 Pacific.",
+        "",
+        "Hollinmere Health Group Services"
+      ]
+    },
+    {
+      "id": "M3",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Tobiah Gilvane",
+      "from_email": "tobiah@thistlecomb.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Mireille Quarshie"
+      ],
+      "date": "2026-10-08T11:20",
+      "subject": "Re: Thistlecomb onboarding",
+      "attachments": [
+        "thistlecomb-census-2025.xlsx"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Census is attached, it's the one our old broker had us fill in last November.",
+        "Mireille Quarshie is signing the BOR letter, she's our CEO.",
+        "",
+        "Section 125 doc: not sure, honestly. Nobody here remebers setting one up and I couldn't",
+        "find anything in the shared drive.",
+        "",
+        "I'll export the roster with work emails on Monday and send it over then.",
+        "",
+        "Tobiah"
+      ]
+    },
+    {
+      "id": "M4",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Mireille Quarshie",
+      "from_email": "mireille@thistlecomb.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Tobiah Gilvane"
+      ],
+      "date": "2026-10-13T08:55",
+      "subject": "Re: Thistlecomb onboarding",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Tobiah's out til Thursday (family thing), so the roster slips a few days. He'll send it",
+        "when he's back.",
+        "",
+        "On the old agency, embarassingly I don't know their name. Corwin set all of that up and",
+        "he left in May. Best I found in my inbox is below, which doesn't name them either. I'll",
+        "go through the signed contracts folder this week and get you the name.",
+        "",
+        "Mireille",
+        "",
+        "> On 12/5/25, Corwin Petrosyan <corwin@thistlecomb.example> wrote:",
+        "> All signed for the 1st, we're staying on Hollinmere Health.",
+        "> 3 W-2s on the plan for now, Lorcan stays on 1099."
+      ]
+    },
+    {
+      "id": "M5",
+      "kind": "call_notes",
+      "channel": "call_notes",
+      "from_name": "Lucy",
+      "from_email": "lucy@broker.example",
+      "role": "specialist",
+      "to": "you",
+      "cc": [],
+      "date": "2026-10-14T16:20",
+      "subject": "Call notes - Thistlecomb Labs",
+      "attachments": [],
+      "lines": [
+        "Call w/ Mireille Q., Wed 10/14, ~30 min. Tobiah out.",
+        "",
+        "- walked Mireille through the cost audit, used their renewal packet as the baseline",
+        "- M. ok to proceed, BOR letter went out for e-signature right after we hung up",
+        "- old agency name still unknown, M. going thru the signed contracts folder",
+        "- roster w/ work emails: Tobiah back tmrw, will send",
+        "- didn't get to payroll details, pick up w/ Tobiah"
+      ]
+    },
+    {
+      "id": "M6",
+      "kind": "signed_letter",
+      "channel": "esign",
+      "from_name": "Signing service",
+      "from_email": "no-reply@sign.example",
+      "role": "service",
+      "to": "you",
+      "cc": [],
+      "date": "2026-10-15T09:41",
+      "subject": "Completed: Broker of record letter",
+      "attachments": [
+        "BOR-letter-signed.pdf"
+      ],
+      "lines": [
+        "All parties have signed.",
+        "Signed by Mireille Quarshie on Oct 15, 2026.",
+        "The signed copy is attached."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "fingerprint": "965544c646ea358e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "bor.signed_letter",
+    "value": "received",
+    "line": 1,
+    "quote": "All parties have signed.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Clemency Dunsmore",
+    "line": 2,
+    "quote": "Signed by Clemency Dunsmore on Oct 1, 2026.",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

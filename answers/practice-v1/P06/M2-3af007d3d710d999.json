@@ -1,0 +1,92 @@
+{
+ "fingerprint": "3af007d3d710d999",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Coralthorne Health Plans",
+    "line": 18,
+    "quote": "Carrier: Coralthorne Health Plans",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 22,
+    "quote": "Renewal date: 2027-02-01",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 2,
+    "quote": "Forwarding the renewal notice our current broker sent last Monday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 3,
+    "quote": "I also attached the census file they built for us back in April",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Brindlecove Software LLC",
+    "line": 17,
+    "quote": "Group name: Brindlecove Software LLC",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical CH7730418",
+    "line": 19,
+    "quote": "Medical group no. CH7730418",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental CHD204961",
+    "line": 20,
+    "quote": "Dental group no. CHD204961",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision CHV588302",
+    "line": 21,
+    "quote": "Vision group no. CHV588302",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Wexmoor Benefit Partners",
+    "line": 30,
+    "quote": "Account Manager, Wexmoor Benefit Partners",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 23,
+    "quote": "coverage starts the first of the month following date of hire",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

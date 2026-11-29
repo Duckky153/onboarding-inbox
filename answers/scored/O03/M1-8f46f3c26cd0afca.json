@@ -1,0 +1,44 @@
+{
+ "fingerprint": "8f46f3c26cd0afca",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "8",
+    "line": 2,
+    "quote": "We're 8 W-2 folks, I think.",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Cedarline Benefits",
+    "line": 3,
+    "quote": "Cedarline Benefits.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 3,
+    "quote": "On ADP, I run it.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Seren Venn",
+    "line": 3,
+    "quote": "I run it.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

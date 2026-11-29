@@ -1,0 +1,153 @@
+{
+ "client": "O05",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Cinderwake Labs",
+ "domain": "cinderwake.example",
+ "day0": "2026-10-05",
+ "contact": "Liesl Solano",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Liesl Solano",
+   "from_email": "liesl@cinderwake.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-05T09:12",
+   "subject": "New broker onboarding",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "We're a little startup in Oakland, 18 W-2s right now.",
+    "Currently with Wendlecroft Health through Brindle Benefits.",
+    "Can we move the plans before renewal? Also, should we",
+    "switch to a plan with a smaller deductible?",
+    "Liesl"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Liesl Solano",
+   "from_email": "liesl@cinderwake.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-07T10:03",
+   "subject": "Fwd: Cinderwake Labs renewal notice",
+   "attachments": [],
+   "lines": [
+    "---------- Forwarded message ---------",
+    "From: Jo Bell <jo@brindle.example>",
+    "Date: September 15, 2026",
+    "Subject: Cinderwake Labs renewal notice",
+    "",
+    "Cinderwake Labs, Inc. has Wendlecroft Health medical, group",
+    "number CWKMED7821, and Alderbrook dental, group number",
+    "CWKDENT4918. Renewal is December 1, 2026. New hires are",
+    "eligible the first of the month after hire. Details are in",
+    "the attached renewal.",
+    "Mailing reference: 583104. Service: 555-0136.",
+    "Jo Bell, Brindle Benefits"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "email",
+   "from_name": "Liesl Solano",
+   "from_email": "liesl@cinderwake.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-08T14:20",
+   "subject": "Team list",
+   "attachments": [
+    "cinderwake-census.xlsx"
+   ],
+   "lines": [
+    "Here's the census file and team list:",
+    "Name | State | Type | Start date | Work email",
+    "Liesl Solano | Oakland | W-2 | | liesl@cinderwake.example",
+    "Niko Tamm | CA | W-2 | | niko@cinderwake.example",
+    "Idun Venn | CA | W-2 | | idun@cinderwake.example",
+    "Oren Pike | CA | W-2 | | oren@cinderwake.example",
+    "Paz Rill | CA | W-2 | | paz@cinderwake.example",
+    "Ivo Marr | CA | W-2 | | ivo@cinderwake.example",
+    "Sela Quill | CA | W-2 | | sela@cinderwake.example",
+    "Bodil Oakes | CA | W-2 | | bodil@cinderwake.example",
+    "Uma Vale | CA | W-2 | | uma@cinderwake.example",
+    "Jori Flint | CA | W-2 | | jori@cinderwake.example",
+    "Lena Paju | CA | W-2 | | lena@cinderwake.example",
+    "Cato Wynn | CA | W-2 | | cato@cinderwake.example",
+    "Eris Lehto | CA | W-2 | | eris@cinderwake.example",
+    "Fenn Orlo | CA | W-2 | | fenn@cinderwake.example",
+    "Henni Jarvi | CA | W-2 | | henni@cinderwake.example",
+    "Dax Noll | CA | W-2 | | dax@cinderwake.example",
+    "Lotta Arlow | CA | W-2 | | lotta@cinderwake.example",
+    "Jonna Rask | CA | W-2 | | jonna@cinderwake.example"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-09T11:30",
+   "subject": "Call notes",
+   "attachments": [],
+   "lines": [
+    "- Walked Liesl through the cost audit on the call.",
+    "- Liesl asked: can we keep the current carrier?"
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Liesl Solano",
+   "from_email": "liesl@cinderwake.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-12T08:55",
+   "subject": "Onboarding details",
+   "attachments": [],
+   "lines": [
+    "Niko Tamm, CEO, will sign the BOR letter.",
+    "We use Gusto; Paz Rill runs payroll at",
+    "paz@cinderwake.example. Every two weeks.",
+    "Section 125? Not sure yet."
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "signed_letter",
+   "channel": "esign",
+   "from_name": "Signing service",
+   "from_email": "no-reply@sign.example",
+   "role": "service",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-13T16:10",
+   "subject": "Completed: Broker of record letter",
+   "attachments": [
+    "BOR-letter-signed.pdf"
+   ],
+   "lines": [
+    "All parties have signed.",
+    "Signed by Niko Tamm on October 13, 2026.",
+    "The signed copy is attached."
+   ]
+  }
+ ]
+}

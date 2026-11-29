@@ -1,0 +1,246 @@
+{
+ "fingerprint": "22e10e06716e5526",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 36,
+    "quote": "benefits begin the first of the month after 30 days",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 3,
+    "quote": "pulled from ADP first thing",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 8,
+    "quote": "Lucien Hackworth | Oakland",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 29,
+    "quote": "Raleigh, NC",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Celestine Ravenscroft",
+    "state": "CA",
+    "type": "w2",
+    "email": "celestine@fallowreach.example"
+   },
+   {
+    "line": 7,
+    "name": "Rowena Takeuchi",
+    "state": "CA",
+    "type": "w2",
+    "email": "rowena@fallowreach.example"
+   },
+   {
+    "line": 8,
+    "name": "Lucien Hackworth",
+    "state": "CA",
+    "type": "w2",
+    "email": "lucien@fallowreach.example"
+   },
+   {
+    "line": 9,
+    "name": "Lettice Fontenot",
+    "state": "CA",
+    "type": "w2",
+    "email": "lettice@fallowreach.example"
+   },
+   {
+    "line": 10,
+    "name": "Gervase Lindahl",
+    "state": "CA",
+    "type": "w2",
+    "email": "gervase@fallowreach.example"
+   },
+   {
+    "line": 11,
+    "name": "Kezia Olszewski",
+    "state": "CA",
+    "type": "w2",
+    "email": "kezia@fallowreach.example"
+   },
+   {
+    "line": 12,
+    "name": "Malachy Escobedo",
+    "state": "CA",
+    "type": "w2",
+    "email": "malachy@fallowreach.example"
+   },
+   {
+    "line": 13,
+    "name": "Philomena Sandvik",
+    "state": "CA",
+    "type": "w2",
+    "email": "philomena@fallowreach.example"
+   },
+   {
+    "line": 14,
+    "name": "Nnamdi Ellingboe",
+    "state": "CA",
+    "type": "w2",
+    "email": "nnamdi@fallowreach.example"
+   },
+   {
+    "line": 15,
+    "name": "Yolande Pickering",
+    "state": "CA",
+    "type": "w2",
+    "email": "yolande@fallowreach.example"
+   },
+   {
+    "line": 16,
+    "name": "Horatio Nevarez",
+    "state": "CA",
+    "type": "w2",
+    "email": "horatio@fallowreach.example"
+   },
+   {
+    "line": 17,
+    "name": "Gunnhild Tafoya",
+    "state": "CA",
+    "type": "w2",
+    "email": "gunnhild@fallowreach.example"
+   },
+   {
+    "line": 18,
+    "name": "Dacian Wetherby",
+    "state": "CA",
+    "type": "w2",
+    "email": "dacian@fallowreach.example"
+   },
+   {
+    "line": 19,
+    "name": "Marcelline Ogilvie",
+    "state": "CA",
+    "type": "w2",
+    "email": "marcelline@fallowreach.example"
+   },
+   {
+    "line": 20,
+    "name": "Vaclav Cormier",
+    "state": "CA",
+    "type": "w2",
+    "email": "vaclav@fallowreach.example"
+   },
+   {
+    "line": 21,
+    "name": "Iolanthe Rascon",
+    "state": "CA",
+    "type": "w2",
+    "email": "iolanthe@fallowreach.example"
+   },
+   {
+    "line": 22,
+    "name": "Faustino Kvamme",
+    "state": "CA",
+    "type": "w2",
+    "email": "faustino@fallowreach.example"
+   },
+   {
+    "line": 23,
+    "name": "Jovan Urbanski",
+    "state": "CA",
+    "type": "w2",
+    "email": "jovan@fallowreach.example"
+   },
+   {
+    "line": 24,
+    "name": "Amadeo Fjeldstad",
+    "state": "CA",
+    "type": "w2",
+    "email": "amadeo@fallowreach.example"
+   },
+   {
+    "line": 25,
+    "name": "Honorine Delgadillo",
+    "state": "CA",
+    "type": "w2",
+    "email": "honorine@fallowreach.example"
+   },
+   {
+    "line": 26,
+    "name": "Tullio Moberg",
+    "state": "CA",
+    "type": "w2",
+    "email": "tullio@fallowreach.example"
+   },
+   {
+    "line": 27,
+    "name": "Brigitta Galindo",
+    "state": "CA",
+    "type": "w2",
+    "email": "brigitta@fallowreach.example"
+   },
+   {
+    "line": 28,
+    "name": "Norberto Sowerby",
+    "state": "CA",
+    "type": "w2",
+    "email": "norberto@fallowreach.example"
+   },
+   {
+    "line": 29,
+    "name": "Bartholomew Quintana",
+    "state": "NC",
+    "type": "w2",
+    "email": "bart@fallowreach.example"
+   },
+   {
+    "line": 30,
+    "name": "Adaeze Penhaligon",
+    "state": "NC",
+    "type": "w2",
+    "email": "adaeze@fallowreach.example"
+   },
+   {
+    "line": 31,
+    "name": "Wilmer Thorsby",
+    "state": "NC",
+    "type": "w2"
+   },
+   {
+    "line": 32,
+    "name": "Venetia Oakenshaw",
+    "state": "NC",
+    "type": "w2",
+    "start_date": "2026-12-07"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Roster below, pulled from ADP first thing."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 36,
+    "quote": "benefits begin the first of the month after 30 days"
+   }
+  ]
+ }
+}

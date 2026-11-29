@@ -1,0 +1,111 @@
+{
+ "fingerprint": "1d7f8f4a5d9d6864",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 2,
+    "quote": "Oakland, CA",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "OR",
+    "line": 6,
+    "quote": "Portland, OR",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NV",
+    "line": 9,
+    "quote": "Nevada",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 2,
+    "name": "Seren Venn",
+    "state": "CA",
+    "type": "w2",
+    "email": "seren@pebblekite.example"
+   },
+   {
+    "line": 3,
+    "name": "Ilan Dahle",
+    "state": "CA",
+    "type": "w2",
+    "email": "ilan@pebblekite.example"
+   },
+   {
+    "line": 4,
+    "name": "Tavi Fjell",
+    "state": "CA",
+    "email": "tavi@pebblekite.example"
+   },
+   {
+    "line": 5,
+    "name": "Jori Eskola",
+    "state": "CA",
+    "type": "contractor",
+    "email": "jori@pebblekite.example"
+   },
+   {
+    "line": 6,
+    "name": "Eda Nox",
+    "state": "OR",
+    "type": "w2",
+    "email": "eda@pebblekite.example"
+   },
+   {
+    "line": 7,
+    "name": "Sumi Vale",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-11-02"
+   },
+   {
+    "line": 8,
+    "name": "Renn Orlo",
+    "state": "CA",
+    "type": "w2",
+    "email": "renn@pebblekite.example"
+   },
+   {
+    "line": 9,
+    "name": "Kiva Dahle",
+    "state": "NV",
+    "type": "contractor",
+    "email": "kiva@pebblekite.example"
+   },
+   {
+    "line": 10,
+    "name": "Oren Eskola",
+    "state": "CA",
+    "email": "oren@pebblekite.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 2,
+    "quote": "Seren Venn"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 2,
+    "quote": "Seren Venn"
+   }
+  ]
+ }
+}

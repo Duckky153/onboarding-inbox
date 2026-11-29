@@ -1,0 +1,133 @@
+{
+ "client": "S13",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Saltmeadow Audio",
+ "domain": "saltmeadow.example",
+ "day0": "2026-09-30",
+ "contact": "Thessaly Uriarte",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Thessaly Uriarte",
+   "from_email": "thessaly@saltmeadow.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Ivor Vrabel"
+   ],
+   "date": "2026-09-30T08:47",
+   "subject": "switching benefits brokers",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "Ivor said you're the one to start with, so here's the short version of where we stand.",
+    "",
+    "- 7 people on W-2 right now, all out of our Pasadena office",
+    "- 2 contractors on 1099 (design + some firmware work)",
+    "- two more hires signed, they start later this fall",
+    "- medical is Tessaline Health, renews Dec 1",
+    "- payroll is Rippling. Eulalia Zubiri, our office manager, runs it",
+    "",
+    "Main reason we're moving: our current broker takes a week to anwser anything, and with",
+    "the renewal this close that doesn't work for us.",
+    "",
+    "They also warned us last month that the renewal is going up again.",
+    "Is that just normal now for a company our size, or should we push back?",
+    "",
+    "Ivor is watching for the renewal notice and will forward it when it shows up.",
+    "",
+    "Thanks,",
+    "Thessaly",
+    "",
+    "Thessaly Uriarte | CEO"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Ivor Vrabel",
+   "from_email": "ivor@saltmeadow.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Thessaly Uriarte"
+   ],
+   "date": "2026-10-01T14:12",
+   "subject": "Fwd: Group renewal notice",
+   "attachments": [
+    "Tessaline-renewal-packet-2026.pdf"
+   ],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "Renewal notice is below, it showed up this morning. Full packet is attached (it's long).",
+    "Thessaly's out at a trade show til Monday, so I'm your contact for docs this week.",
+    "",
+    "Ivor",
+    "",
+    "---------- Forwarded message ---------",
+    "From: Tessaline Health Group Renewals <renewals@tessaline.example>",
+    "Date: Thu, Oct 1, 2026 at 6:52 AM",
+    "Subject: Group renewal notice",
+    "",
+    "Notice date: 1 Oct 2026",
+    "Mailing ref. 88301927",
+    "",
+    "Employer: Saltmeadow Audio, Inc.",
+    "",
+    "Your group coverage with Tessaline Health renews effective 12/01/2026. The line of",
+    "coverage below carries over to the new plan year.",
+    "",
+    "Line of coverage      Group number",
+    "Medical               TS4471906",
+    "",
+    "Waiting period for new hires: first of the month after 30 days of employment.",
+    "",
+    "Details for the new plan year are in the attached renewal packet. For questions about",
+    "this notice, contact your broker of record, Ferncastle Insurance Services, or call",
+    "Tessaline Group Services at 555-0163, Monday to Friday, 8 to 5 Pacific.",
+    "",
+    "Tessaline Health Group Renewals"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Thessaly Uriarte",
+   "from_email": "thessaly@saltmeadow.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Ivor Vrabel"
+   ],
+   "date": "2026-10-06T10:31",
+   "subject": "Re: Saltmeadow onboarding",
+   "attachments": [
+    "saltmeadow-census-2025.xlsx",
+    "Saltmeadow-Section125-POP-2024.pdf"
+   ],
+   "lines": [
+    "Hi Lucy,",
+    "",
+    "Back from the show, working down your list:",
+    "",
+    "- Census attached, same file our old broker had us fill in last fall.",
+    "- Signer for the BOR letter will be me, Thessaly Uriarte, CEO.",
+    "- Section 125: yes, we have a POP plan document from 2024. Attatched as well.",
+    "- Team list: I'd like to send it once both new hires are fully onboarded, so early",
+    "  next week.",
+    "- The two payroll items I handed to Eulalia. She's out til Thursday and will send them",
+    "  over herself.",
+    "",
+    "Thessaly"
+   ]
+  }
+ ]
+}

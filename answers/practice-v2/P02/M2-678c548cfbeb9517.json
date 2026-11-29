@@ -1,0 +1,60 @@
+{
+ "fingerprint": "678c548cfbeb9517",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Sorrelfield",
+    "line": 11,
+    "quote": "Your group health coverage with Sorrelfield Health is coming up for renewal.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 15,
+    "quote": "Renewal date: 2027-03-01",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 1,
+    "quote": "Forwarding the renewal email our carrier sent last week.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Velloway Analytics, Inc.",
+    "line": 13,
+    "quote": "Employer: Velloway Analytics, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical SF0418823",
+    "line": 14,
+    "quote": "Coverage: Medical, group number SF0418823",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 16,
+    "quote": "New hire eligibility: first of the month following date of hire",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

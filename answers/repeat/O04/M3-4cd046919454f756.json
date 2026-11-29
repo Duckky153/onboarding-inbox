@@ -1,0 +1,103 @@
+{
+ "fingerprint": "4cd046919454f756",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 1,
+    "quote": "Here's the census file",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 3,
+    "quote": "Oakland CA",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NV",
+    "line": 7,
+    "quote": "Nevada",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 3,
+    "name": "Nella Voss",
+    "state": "CA",
+    "email": "nella@cinderloop.example"
+   },
+   {
+    "line": 4,
+    "name": "Frode Grude",
+    "state": "CA",
+    "type": "w2",
+    "email": "frode@cinderloop.example"
+   },
+   {
+    "line": 5,
+    "name": "Ivo Renn",
+    "state": "CA",
+    "type": "w2",
+    "email": "ivo@cinderloop.example"
+   },
+   {
+    "line": 6,
+    "name": "Sela Kett",
+    "state": "CA"
+   },
+   {
+    "line": 7,
+    "name": "Pavi Dorn",
+    "state": "NV",
+    "type": "w2",
+    "email": "pavi@cinderloop.example"
+   },
+   {
+    "line": 8,
+    "name": "Kalle Vey",
+    "state": "CA",
+    "type": "contractor",
+    "email": "kalle@cinderloop.example"
+   },
+   {
+    "line": 9,
+    "name": "Lumi Arq",
+    "state": "CA",
+    "type": "w2",
+    "email": "lumi@cinderloop.example"
+   },
+   {
+    "line": 10,
+    "name": "Gitte Yune",
+    "state": "CA",
+    "type": "w2",
+    "email": "gitte@cinderloop.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "the list we use internally"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here's the census file"
+   }
+  ]
+ }
+}

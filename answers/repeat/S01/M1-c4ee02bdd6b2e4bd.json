@@ -1,0 +1,74 @@
+{
+ "fingerprint": "c4ee02bdd6b2e4bd",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "4",
+    "line": 6,
+    "quote": "4 W-2 employees, plus two contractors",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Varrowmede Health",
+    "line": 8,
+    "quote": "medical only, through Varrowmede Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 8,
+    "quote": "renews Jan 1",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Tamsworth Benefits Group",
+    "line": 9,
+    "quote": "broker today is Tamsworth Benefits Group",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 10,
+    "quote": "Marit runs payroll in Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Marit",
+    "line": 10,
+    "quote": "Marit runs payroll in Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NV",
+    "line": 7,
+    "quote": "Tavi, our engineer, works remote from Reno",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Tavi",
+    "state": "NV"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

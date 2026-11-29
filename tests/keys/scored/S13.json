@@ -1,0 +1,323 @@
+{
+ "client": "S13",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 5,
+     "text": "7 people on W-2",
+     "value": 7,
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 5,
+     "text": "Pasadena",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 8,
+     "text": "Tessaline Health",
+     "value": "Tessaline Health",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 8,
+     "text": "Dec 1",
+     "value": "2026-12-01",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 9,
+     "text": "Rippling",
+     "value": "Rippling",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 9,
+     "text": "Eulalia Zubiri",
+     "value": "Eulalia Zubiri",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 15,
+     "text": "Is that just normal now for a company our size, or should we push back?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_notice",
+     "line": 11,
+     "text": "renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-10-01"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 16,
+     "text": "Saltmeadow Audio, Inc.",
+     "value": "Saltmeadow Audio, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 18,
+     "text": "Tessaline Health",
+     "value": "Tessaline Health",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 18,
+     "text": "12/01/2026",
+     "value": "2026-12-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 22,
+     "text": "Medical               TS4471906",
+     "value": "medical:TS4471906",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 24,
+     "text": "first of the month after 30 days of employment",
+     "value": "first of month after 30 days",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 27,
+     "text": "Ferncastle Insurance Services",
+     "value": "Ferncastle Insurance Services",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "audit.census",
+     "line": 5,
+     "text": "Census attached",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 6,
+     "text": "Thessaly Uriarte",
+     "value": "Thessaly Uriarte",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 6,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 7,
+     "text": "Section 125: yes",
+     "value": "yes",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R2",
+     "ask": "employee_list",
+     "status": "promised",
+     "line": 8
+    },
+    {
+     "request": "R2",
+     "ask": "census",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R2",
+     "ask": "signer",
+     "status": "answered",
+     "line": 6
+    },
+    {
+     "request": "R2",
+     "ask": "admin_email",
+     "status": "promised",
+     "line": 10
+    },
+    {
+     "request": "R2",
+     "ask": "schedule",
+     "status": "promised",
+     "line": 10
+    },
+    {
+     "request": "R2",
+     "ask": "section125",
+     "status": "answered",
+     "line": 7
+    }
+   ]
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "current_broker"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": true
+  },
+  {
+   "id": "R2",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "missing",
+   "fact": "payroll.schedule",
+   "message": null
+  },
+  {
+   "case": "missing",
+   "fact": "payroll.admin_email",
+   "message": null
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "decoy:notice_date",
+   "fact": "audit.renewal_date",
+   "message": "M2"
+  },
+  {
+   "case": "decoy:odd_number",
+   "fact": "bor.group_numbers",
+   "message": "M2"
+  }
+ ]
+}

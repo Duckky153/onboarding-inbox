@@ -1,0 +1,66 @@
+{
+ "fingerprint": "b510231982a26590",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "17",
+    "line": 19,
+    "quote": "17 W-2 employees as of this week",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Merrowfield Health",
+    "line": 20,
+    "quote": "medical is through Merrowfield Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2026-12-01",
+    "line": 21,
+    "quote": "plan year renews 12/1/26",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 22,
+    "quote": "payroll is Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 22,
+    "quote": "every other Friday",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Bertilde Kastner",
+    "line": 22,
+    "quote": "Bertilde Kastner runs it",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 8,
+    "quote": "can the folks who work out of state stay on our plan, or do they need their own?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

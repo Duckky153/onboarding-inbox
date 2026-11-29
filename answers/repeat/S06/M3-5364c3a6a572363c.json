@@ -1,0 +1,147 @@
+{
+ "fingerprint": "5364c3a6a572363c",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 5,
+    "quote": "Found Gorsedale's renewal notice, attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 6,
+    "quote": "plan year starts 2027-02-01",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical LW7730418",
+    "line": 6,
+    "quote": "Medical group number on it is LW7730418",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Wickenby Labs, Inc.",
+    "line": 7,
+    "quote": "Wickenby Labs, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Corisande Tamura",
+    "line": 8,
+    "quote": "Corisande Tamura",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 8,
+    "quote": "CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 9,
+    "quote": "I think they get on the plan the first of the month after they start,",
+    "sure": false,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "Found Gorsedale's renewal notice, attached."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 5,
+    "quote": "Found Gorsedale's renewal notice, attached."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "Medical group number on it is LW7730418"
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 6,
+    "quote": "Medical group number on it is LW7730418"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 7,
+    "quote": "Wickenby Labs, Inc."
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 7,
+    "quote": "Wickenby Labs, Inc."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 8,
+    "quote": "Corisande Tamura"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 8,
+    "quote": "Corisande Tamura"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 9,
+    "quote": "I think they get on the plan the first of the month after they start,"
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 9,
+    "quote": "I think they get on the plan the first of the month after they start,"
+   },
+   {
+    "request": "F2.6",
+    "status": "promised",
+    "line": 11,
+    "quote": "Ilario will send her address once"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 13,
+    "quote": "Gorsedale says they'll have it to us early next week"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 13,
+    "quote": "Gorsedale says they'll have it to us early next week"
+   }
+  ]
+ }
+}

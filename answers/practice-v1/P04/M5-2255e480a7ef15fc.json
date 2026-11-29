@@ -1,0 +1,26 @@
+{
+ "fingerprint": "2255e480a7ef15fc",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked them both through the cost audit",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 5,
+    "quote": "once I sign, do you let Tullwood know or is that on us?",
+    "kind": "setup"
+   }
+  ],
+  "requests": []
+ }
+}

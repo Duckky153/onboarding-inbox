@@ -1,0 +1,28 @@
+{
+ "fingerprint": "2b691bd9356fd926",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M7",
+  "facts": [
+   {
+    "fact": "bor.signed_letter",
+    "value": "received",
+    "line": 1,
+    "quote": "All parties have signed.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Albrecht Applegarth",
+    "line": 2,
+    "quote": "Signed by Albrecht Applegarth on Oct 1, 2026.",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

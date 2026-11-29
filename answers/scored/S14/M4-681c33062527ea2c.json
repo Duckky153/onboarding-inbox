@@ -1,0 +1,22 @@
+{
+ "fingerprint": "681c33062527ea2c",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 1,
+    "quote": "People out here keep asking me:",
+    "kind": "unsure"
+   },
+   {
+    "line": 2,
+    "quote": "should we move the east coast folks to a different medical plan, or keep everyone on one?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

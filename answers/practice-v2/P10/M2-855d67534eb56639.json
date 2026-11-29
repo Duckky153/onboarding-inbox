@@ -1,0 +1,84 @@
+{
+ "fingerprint": "855d67534eb56639",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "bor.legal_name",
+    "value": "Ostlewick Analytics, Inc.",
+    "line": 16,
+    "quote": "Employer: Ostlewick Analytics, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Ambergate Health Plan",
+    "line": 17,
+    "quote": "Carrier: Ambergate Health Plan",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical AMB40731",
+    "line": 18,
+    "quote": "Medical group # AMB40731",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision AMV22958",
+    "line": 19,
+    "quote": "Vision group # AMV22958",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 20,
+    "quote": "Renewal effective: 1 Feb 2027",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 21,
+    "quote": "New hire eligibility: first of the month following 30 days of employment",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Corrandale Benefits Group",
+    "line": 30,
+    "quote": "Account Executive, Corrandale Benefits Group",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 2,
+    "quote": "Fwding what Edwina at our broker sent us last week, their PDF is attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 3,
+    "quote": "Also attached the census file they put together for this renewal, figured you'd want it.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

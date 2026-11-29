@@ -1,0 +1,385 @@
+{
+ "client": "S08",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 19,
+     "text": "37 W-2",
+     "value": 37,
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 20,
+     "text": "Oakland",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 20,
+     "text": "Minneapolis",
+     "value": "MN",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 21,
+     "text": "Raleigh",
+     "value": "NC",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 22,
+     "text": "Talliford Health Plans",
+     "value": "Talliford Health Plans",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 23,
+     "text": "4/1/27",
+     "value": "2027-04-01",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 24,
+     "text": "Dunmarsh Benefits Group",
+     "value": "Dunmarsh Benefits Group",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 25,
+     "text": "Gusto",
+     "value": "Gusto",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 25,
+     "text": "Jolanta Kilgallen",
+     "value": "Jolanta Kilgallen",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 8,
+     "text": "will our three remote people be covered on this plan in their home states?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "payroll.schedule",
+     "line": 5,
+     "text": "every other Friday",
+     "value": "every two weeks",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 6,
+     "text": "payroll@sallowmere.example",
+     "value": "payroll@sallowmere.example",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_notice",
+     "line": 16,
+     "text": "renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-09-28"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 19,
+     "text": "Sallowmere Robotics, Inc.",
+     "value": "Sallowmere Robotics, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 21,
+     "text": "Talliford Health Plans",
+     "value": "Talliford Health Plans",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 21,
+     "text": "04/01/2027",
+     "value": "2027-04-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 23,
+     "text": "Medical - group number TH4471820",
+     "value": "medical:TH4471820",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 25,
+     "text": "first of the month after 30 days",
+     "value": "first of month after 30 days",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 9,
+     "text": "Is that one fine, or should I pull a fresh export out of Gusto?",
+     "kind": "setup"
+    }
+   ],
+   "answers": [
+    {
+     "request": "R1",
+     "ask": "renewal_notice",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R1",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R1",
+     "ask": "admin_email",
+     "status": "answered",
+     "line": 6
+    },
+    {
+     "request": "R1",
+     "ask": "legal_name",
+     "status": "answered",
+     "line": 19
+    },
+    {
+     "request": "R1",
+     "ask": "group_numbers",
+     "status": "answered",
+     "line": 23
+    },
+    {
+     "request": "R1",
+     "ask": "waiting_period",
+     "status": "answered",
+     "line": 25
+    }
+   ]
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "bor.signer_name",
+     "line": 5,
+     "text": "Orsolya Vandermeer",
+     "value": "Orsolya Vandermeer",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 5,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 6,
+     "text": "yes",
+     "value": "yes",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.census",
+     "line": 7,
+     "text": "Census attached",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 11,
+     "text": "Apr 1",
+     "value": "2027-04-01",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 12,
+     "text": "Once I sign, how soon can you start working with the carrier on our behalf?",
+     "kind": "setup"
+    }
+   ],
+   "answers": [
+    {
+     "request": "R2",
+     "ask": "signer",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R2",
+     "ask": "section125",
+     "status": "answered",
+     "line": 6
+    },
+    {
+     "request": "R2",
+     "ask": "census",
+     "status": "answered",
+     "line": 7
+    },
+    {
+     "request": "R2",
+     "ask": "employee_list",
+     "status": "promised",
+     "line": 8
+    }
+   ]
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": true
+  },
+  {
+   "id": "R2",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "employee_list"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "forwarded_kickoff",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M2"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M3"
+  },
+  {
+   "case": "partial_reply",
+   "fact": null,
+   "message": "M3"
+  }
+ ]
+}

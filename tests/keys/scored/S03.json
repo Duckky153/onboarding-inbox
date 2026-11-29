@@ -1,0 +1,592 @@
+{
+ "client": "S03",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 19,
+     "text": "16 on W-2",
+     "value": 16,
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 20,
+     "text": "SF",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 20,
+     "text": "Arizona",
+     "value": "AZ",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 21,
+     "text": "Sablemoor Health",
+     "value": "Sablemoor Health",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 21,
+     "text": "first of February",
+     "value": "2027-02-01",
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 22,
+     "text": "Wexcombe Benefit Partners",
+     "value": "Wexcombe Benefit Partners",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 23,
+     "text": "ADP",
+     "value": "ADP",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 23,
+     "text": "Marisela Iturbe",
+     "value": "Marisela Iturbe",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_notice",
+     "line": 11,
+     "text": "Your group renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-09-10"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 18,
+     "text": "Tessellane Robotics, Inc.",
+     "value": "Tessellane Robotics, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 19,
+     "text": "Sablemoor Health",
+     "value": "Sablemoor Health",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 20,
+     "text": "Medical - group number SBM771042",
+     "value": "medical:SBM771042",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 21,
+     "text": "Dental - group number SBD350918",
+     "value": "dental:SBD350918",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 22,
+     "text": "Vision - group number SBV582266",
+     "value": "vision:SBV582266",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 23,
+     "text": "1 Feb 2027",
+     "value": "2027-02-01",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R1",
+     "ask": "renewal_date",
+     "status": "answered",
+     "line": 23
+    },
+    {
+     "request": "R1",
+     "ask": "renewal_notice",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R1",
+     "ask": "legal_name",
+     "status": "answered",
+     "line": 18
+    },
+    {
+     "request": "R1",
+     "ask": "group_numbers",
+     "status": "answered",
+     "line": 20
+    }
+   ]
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "payroll.schedule",
+     "line": 24,
+     "text": "twice a month",
+     "value": "twice a month",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 25,
+     "text": "payroll@tessellane.example",
+     "value": "payroll@tessellane.example",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 5,
+     "name": "Meriel Achterkamp",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "meriel@tessellane.example"
+    },
+    {
+     "line": 6,
+     "name": "Radomir Dabrowski",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "radomir@tessellane.example"
+    },
+    {
+     "line": 7,
+     "name": "Marisela Iturbe",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "marisela@tessellane.example"
+    },
+    {
+     "line": 8,
+     "name": "Kenelm Hesketh",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "kenelm@tessellane.example"
+    },
+    {
+     "line": 9,
+     "name": "Loveday Pargeter",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "loveday.p@tessellane.example"
+    },
+    {
+     "line": 10,
+     "name": "Sidonie Lamontagne",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "sidonie@tessellane.example"
+    },
+    {
+     "line": 11,
+     "name": "Nicanor Ancheta",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "nicanor@tessellane.example"
+    },
+    {
+     "line": 12,
+     "name": "Pernille Bergqvist",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "pernille@tessellane.example"
+    },
+    {
+     "line": 13,
+     "name": "Osmund Nankervis",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "osmund@tessellane.example"
+    },
+    {
+     "line": 14,
+     "name": "Yevgenia Zamfir",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "yevgenia@tessellane.example"
+    },
+    {
+     "line": 15,
+     "name": "Oswin Barraclough",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": null
+    },
+    {
+     "line": 16,
+     "name": "Clotilde Desjardins",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "clotilde@tessellane.example"
+    },
+    {
+     "line": 17,
+     "name": "Fabrizio Castellucci",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "fabrizio.c@tessellane.example"
+    },
+    {
+     "line": 18,
+     "name": "Ulrika Mortensen",
+     "state": "AZ",
+     "type": "w2",
+     "start_date": null,
+     "email": "ulrika@tessellane.example"
+    },
+    {
+     "line": 19,
+     "name": "Lemuel Wetherell",
+     "state": "AZ",
+     "type": "w2",
+     "start_date": null,
+     "email": "lemuel@tessellane.example"
+    },
+    {
+     "line": 20,
+     "name": "Zdenek Juhasz",
+     "state": "AZ",
+     "type": "w2",
+     "start_date": null,
+     "email": "zdenek@tessellane.example"
+    },
+    {
+     "line": 21,
+     "name": "Calixta Rautenbach",
+     "state": "CA",
+     "type": "contractor",
+     "start_date": null,
+     "email": null
+    }
+   ],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R2",
+     "ask": "employee_list",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R2",
+     "ask": "admin_email",
+     "status": "answered",
+     "line": 25
+    },
+    {
+     "request": "R2",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 24
+    },
+    {
+     "request": "R2",
+     "ask": "census",
+     "status": "promised",
+     "line": 26
+    }
+   ]
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "bor.signer_name",
+     "line": 5,
+     "text": "Meriel Achterkamp",
+     "value": "Meriel Achterkamp",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 5,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.census",
+     "line": 6,
+     "text": "Attached the census",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 8,
+     "text": "Section 125: yes",
+     "value": "yes",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 7,
+     "name": "Oswin Barraclough",
+     "email": "oswin@tessellane.example"
+    }
+   ],
+   "questions": [
+    {
+     "line": 12,
+     "text": "Is a PDF of the census ok, or do you need it as a spreadsheet?",
+     "kind": "setup"
+    }
+   ],
+   "answers": [
+    {
+     "request": "R3",
+     "ask": "census",
+     "status": "answered",
+     "line": 6
+    },
+    {
+     "request": "R3",
+     "ask": "signer",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R3",
+     "ask": "work_emails",
+     "status": "answered",
+     "line": 7
+    },
+    {
+     "request": "R3",
+     "ask": "waiting_period",
+     "status": "promised",
+     "line": 9
+    },
+    {
+     "request": "R3",
+     "ask": "section125",
+     "status": "answered",
+     "line": 8
+    }
+   ]
+  },
+  "M5": {
+   "facts": [],
+   "employees": [],
+   "questions": [
+    {
+     "line": 6,
+     "text": "once I sign the letter, how long until Sablemoor treats you as our broker?",
+     "kind": "setup"
+    }
+   ],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.renewal_date",
+     "value": "2027-02-01"
+    }
+   ],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R2",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Oswin Barraclough"
+     ]
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R4",
+   "after": "M4",
+   "asks": [
+    {
+     "group": "waiting_period"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "forwarded_kickoff",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "missing",
+   "fact": "setup.waiting_period",
+   "message": null
+  },
+  {
+   "case": "unsure",
+   "fact": "audit.renewal_date",
+   "message": "M1"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M5"
+  },
+  {
+   "case": "decoy:call_booked",
+   "fact": "audit.call_held",
+   "message": "M5"
+  }
+ ]
+}

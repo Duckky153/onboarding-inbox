@@ -1,0 +1,645 @@
+{
+ "client": "O06",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "payroll.work_states",
+     "line": 2,
+     "text": "California",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.w2_count",
+     "line": 2,
+     "text": "14 W-2 folks",
+     "value": 14,
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 3,
+     "text": "Alderwick Benefits",
+     "value": "Alderwick Benefits",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 4,
+     "text": "Brindle Health",
+     "value": "Brindle Health",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 4,
+     "text": "Jan 1, 2027",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 5,
+     "text": "Could you send the BOR letter?",
+     "kind": "setup"
+    },
+    {
+     "line": 6,
+     "text": "should we switch to a different medical plan?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_notice",
+     "line": 5,
+     "text": "renewal",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-08-20"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 7,
+     "text": "Juniper Current Labs, Inc.",
+     "value": "Juniper Current Labs, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 8,
+     "text": "Brindle Health",
+     "value": "Brindle Health",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 8,
+     "text": "Medical coverage, Brindle Health, group 7KQ4M81",
+     "value": "medical:7KQ4M81",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 9,
+     "text": "Dental coverage, group DENT8841",
+     "value": "dental:DENT8841",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 10,
+     "text": "Vision coverage, group VSN2048",
+     "value": "vision:VSN2048",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 11,
+     "text": "January 1, 2027",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 12,
+     "text": "the first of the month after hire",
+     "value": "first of month after hire",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "audit.census",
+     "line": 1,
+     "text": "census file",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 3,
+     "name": "Femke Venn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "femke@junipercurrent.example"
+    },
+    {
+     "line": 4,
+     "name": "Ragna Iri",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ragna@junipercurrent.example"
+    },
+    {
+     "line": 5,
+     "name": "Nella Sletten",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "nella@junipercurrent.example"
+    },
+    {
+     "line": 6,
+     "name": "Pax Orlin",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "pax@junipercurrent.example"
+    },
+    {
+     "line": 7,
+     "name": "Tavi Ren",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "tavi@junipercurrent.example"
+    },
+    {
+     "line": 8,
+     "name": "Uma Fenn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "uma@junipercurrent.example"
+    },
+    {
+     "line": 9,
+     "name": "Signe Lunde",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "signe@junipercurrent.example"
+    },
+    {
+     "line": 10,
+     "name": "Xavi Lorn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "xavi@junipercurrent.example"
+    },
+    {
+     "line": 11,
+     "name": "Mette Hakala",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "mette@junipercurrent.example"
+    },
+    {
+     "line": 12,
+     "name": "Asta Ulvik",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "asta@junipercurrent.example"
+    },
+    {
+     "line": 13,
+     "name": "Elin Nori",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "elin@junipercurrent.example"
+    },
+    {
+     "line": 14,
+     "name": "Cato Venn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "cato@junipercurrent.example"
+    },
+    {
+     "line": 15,
+     "name": "Dara Quill",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "dara@junipercurrent.example"
+    },
+    {
+     "line": 16,
+     "name": "Ilka Sorn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ilka@junipercurrent.example"
+    },
+    {
+     "line": 17,
+     "name": "Fia Tveit",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "fia@junipercurrent.example"
+    },
+    {
+     "line": 18,
+     "name": "Oda Hakala",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "oda@junipercurrent.example"
+    },
+    {
+     "line": 19,
+     "name": "Ebba Orin",
+     "state": "OR",
+     "type": "contractor",
+     "start_date": null,
+     "email": "ebba@junipercurrent.example"
+    },
+    {
+     "line": 20,
+     "name": "Ivo Marn",
+     "state": "CA",
+     "type": "contractor",
+     "start_date": null,
+     "email": "ivo@junipercurrent.example"
+    },
+    {
+     "line": 21,
+     "name": "Jori Hakala",
+     "state": "CA",
+     "type": "w2",
+     "start_date": "2026-10-05",
+     "email": "jori@junipercurrent.example"
+    }
+   ],
+   "questions": [],
+   "answers": []
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "audit.call_held",
+     "line": 1,
+     "text": "Walked Femke and Ragna through the cost audit",
+     "value": "held",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 2,
+     "text": "Does the medical plan cover a therapist?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "bor.legal_name",
+     "line": 1,
+     "text": "Juniper Current Labs, Inc.",
+     "value": "Juniper Current Labs, Inc.",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 2,
+     "text": "Rell Sato",
+     "value": "Rell Sato",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 2,
+     "text": "Chief Executive Officer",
+     "value": "Chief Executive Officer",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 4,
+     "text": "not sure",
+     "value": "not sure",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 5,
+     "text": "Ragna",
+     "value": "Ragna",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R3",
+     "ask": "signer",
+     "status": "answered",
+     "line": 2
+    },
+    {
+     "request": "R3",
+     "ask": "admin_name",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R3",
+     "ask": "section125",
+     "status": "promised",
+     "line": 3
+    }
+   ]
+  },
+  "M6": {
+   "facts": [
+    {
+     "fact": "payroll.tool",
+     "line": 1,
+     "text": "Gusto",
+     "value": "Gusto",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 1,
+     "text": "every other Friday",
+     "value": "every two weeks",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 2,
+     "text": "Can contractors join the medical plan?",
+     "kind": "advice"
+    }
+   ],
+   "answers": [
+    {
+     "request": "R4",
+     "ask": "payroll_tool",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R4",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 1
+    }
+   ]
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.w2_count",
+     "value": 14
+    }
+   ],
+   "two_answers": [],
+   "broker_line": true
+  },
+  {
+   "id": "R2",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.w2_count",
+     "value": 14
+    }
+   ],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "signer"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R4",
+   "after": "M5",
+   "asks": [
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "setup.waiting_period",
+     "values": [
+      "first of month after hire",
+      "not sure"
+     ]
+    }
+   ],
+   "broker_line": false
+  },
+  {
+   "id": "R5",
+   "after": "M6",
+   "asks": [
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "setup.waiting_period",
+     "values": [
+      "first of month after hire",
+      "not sure"
+     ]
+    }
+   ],
+   "broker_line": true
+  }
+ ],
+ "planted": [
+  {
+   "case": "unsure",
+   "fact": "audit.w2_count",
+   "message": "M1"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M6"
+  },
+  {
+   "case": "two_answers",
+   "fact": "setup.waiting_period",
+   "message": "M5"
+  },
+  {
+   "case": "partial_reply",
+   "fact": null,
+   "message": "M5"
+  },
+  {
+   "case": "missing",
+   "fact": "payroll.admin_email",
+   "message": null
+  },
+  {
+   "case": "missing",
+   "fact": "payroll.section125",
+   "message": null
+  },
+  {
+   "case": "decoy:notice_date",
+   "fact": "audit.renewal_notice",
+   "message": "M2"
+  }
+ ]
+}

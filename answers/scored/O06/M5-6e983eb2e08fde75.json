@@ -1,0 +1,73 @@
+{
+ "fingerprint": "6e983eb2e08fde75",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.legal_name",
+    "value": "Juniper Current Labs, Inc.",
+    "line": 1,
+    "quote": "the company legal name is Juniper Current Labs, Inc.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Rell Sato",
+    "line": 2,
+    "quote": "Rell Sato, our founder, will sign",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "Chief Executive Officer",
+    "line": 2,
+    "quote": "title is Chief Executive Officer",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 2,
+    "quote": "Rell Sato, our founder, will sign; title is Chief Executive Officer."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 2,
+    "quote": "Rell Sato, our founder, will sign; title is Chief Executive Officer."
+   },
+   {
+    "request": "F3.2",
+    "status": "answered",
+    "line": 2,
+    "quote": "Rell Sato, our founder, will sign; title is Chief Executive Officer."
+   },
+   {
+    "request": "F1.12",
+    "status": "promised",
+    "line": 3,
+    "quote": "I\u2019ll find the Section 125 document and send it later."
+   },
+   {
+    "request": "F2.9",
+    "status": "promised",
+    "line": 3,
+    "quote": "I\u2019ll find the Section 125 document and send it later."
+   },
+   {
+    "request": "F3.6",
+    "status": "promised",
+    "line": 3,
+    "quote": "I\u2019ll find the Section 125 document and send it later."
+   }
+  ]
+ }
+}

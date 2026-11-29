@@ -1,0 +1,24 @@
+{
+ "fingerprint": "602deda246bc30bd",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 6,
+    "quote": "M. asked: \"once I sign the letter, how long until Sablemoor treats you as our broker?\"",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F4.1",
+    "status": "promised",
+    "line": 8,
+    "quote": "new-hire wait still with Radomir, he'll email it"
+   }
+  ]
+ }
+}

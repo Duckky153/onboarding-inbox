@@ -1,0 +1,55 @@
+{
+ "fingerprint": "457ff3574731d0a2",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "payroll.admin_name",
+    "value": "Torsten Mulcahy",
+    "line": 6,
+    "quote": "Torsten Mulcahy took it over and he's",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "torsten@pindrelle.example",
+    "line": 7,
+    "quote": "Use torsten@pindrelle.example for anything payroll.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "no",
+    "line": 9,
+    "quote": "Section 125: no, we don't have one.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F4.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "Use torsten@pindrelle.example for anything payroll."
+   },
+   {
+    "request": "F4.6",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125: no, we don't have one."
+   },
+   {
+    "request": "F4.4",
+    "status": "promised",
+    "line": 12,
+    "quote": "I'll send the address as soon as it exists."
+   }
+  ]
+ }
+}

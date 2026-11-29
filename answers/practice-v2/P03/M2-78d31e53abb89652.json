@@ -1,0 +1,91 @@
+{
+ "fingerprint": "78d31e53abb89652",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 17,
+    "quote": "1 Apr 2027",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Quellbrook Health",
+    "line": 16,
+    "quote": "Your group's health coverage with Quellbrook Health is scheduled to renew on",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Renewal notice from Quellbrook is below, and the full renewal PDF is attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 4,
+    "quote": "I also attached the census file Fenwright had us fill out back in March.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical QB7730418",
+    "line": 19,
+    "quote": "Medical - group number QB7730418",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 21,
+    "quote": "Eligibility for new employees: coverage begins on the first of the month after 30 days",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 17,
+    "quote": "1 Apr 2027"
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 3,
+    "quote": "Renewal notice from Quellbrook is below, and the full renewal PDF is attached."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 4,
+    "quote": "I also attached the census file Fenwright had us fill out back in March."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 19,
+    "quote": "Medical - group number QB7730418"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 21,
+    "quote": "Eligibility for new employees: coverage begins on the first of the month after 30 days"
+   }
+  ]
+ }
+}

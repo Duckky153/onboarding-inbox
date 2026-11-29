@@ -1,0 +1,79 @@
+{
+ "fingerprint": "467011429df124f8",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "5",
+    "line": 5,
+    "quote": "we're 5 W-2 employees right now",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Hollinmere Health",
+    "line": 7,
+    "quote": "medical is through Hollinmere Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 7,
+    "quote": "renews January 1st",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 8,
+    "quote": "payroll is Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Tobiah Gilvane",
+    "line": 8,
+    "quote": "Tobiah Gilvane (cc'd) runs it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 6,
+    "quote": "everyone's in SF",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "UT",
+    "line": 6,
+    "quote": "Ismay, who works out of Salt Lake City",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Lorcan",
+    "type": "contractor"
+   },
+   {
+    "line": 6,
+    "name": "Ismay",
+    "state": "UT"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

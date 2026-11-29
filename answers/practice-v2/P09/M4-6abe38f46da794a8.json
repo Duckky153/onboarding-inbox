@@ -1,0 +1,85 @@
+{
+ "fingerprint": "6abe38f46da794a8",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Ingrith Treloar",
+    "line": 5,
+    "quote": "Ingrith Treloar, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "Ingrith Treloar, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 6,
+    "quote": "New hires start on the plan the first of the month after 30 days.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Gethin",
+    "email": "gethin.moorcroft@sorrelgate.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "Census: Halvard asked our old broker for theirs, should land later this week."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "I'll be the one signing the broker of record letter. Ingrith Treloar, CEO."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "New hires start on the plan the first of the month after 30 days."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "Census: Halvard asked our old broker for theirs, should land later this week."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "I'll be the one signing the broker of record letter. Ingrith Treloar, CEO."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "Gethin's email is fixed: gethin.moorcroft@sorrelgate.example"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 6,
+    "quote": "New hires start on the plan the first of the month after 30 days."
+   }
+  ]
+ }
+}

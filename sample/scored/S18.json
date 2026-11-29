@@ -1,0 +1,181 @@
+{
+  "client": "S18",
+  "set": "scored",
+  "note": "Sample data. Every company, person, number and message here is made up.",
+  "company": "Siltmoor Instruments",
+  "domain": "siltmoor.example",
+  "day0": "2026-09-23",
+  "contact": "Tovah Esterhuizen",
+  "specialist": "Lucy",
+  "messages": [
+    {
+      "id": "M1",
+      "kind": "kickoff",
+      "channel": "email",
+      "from_name": "Tovah Esterhuizen",
+      "from_email": "tovah@siltmoor.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Folke Szabados"
+      ],
+      "date": "2026-09-23T08:41",
+      "subject": "Siltmoor <> benefits handoff",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Tovah from Siltmoor. Thanks for the time last week, we're ready to get goign on this.",
+        "",
+        "Quick lay of the land:",
+        "- 6 W-2 employees as of today. Two more have signed offers and start this fall,",
+        "  Folke's list will show both of them",
+        "- payroll runs through Rippling. Folke Szabados (cc'd) handles it end to end",
+        "",
+        "I'll be the signer on the broker of record letter: Tovah Esterhuizen, Co-founder & CEO.",
+        "",
+        "Folke has the renewal email from our broker and the employee list, and he said he'd send",
+        "both over today. Honestly the renewal snuck up on us, so I'm glad this is moving.",
+        "",
+        "Tovah"
+      ]
+    },
+    {
+      "id": "M2",
+      "kind": "notice_forward",
+      "channel": "email",
+      "from_name": "Folke Szabados",
+      "from_email": "folke@siltmoor.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Tovah Esterhuizen"
+      ],
+      "date": "2026-09-23T11:17",
+      "subject": "Fwd: Your group renewal notice",
+      "attachments": [
+        "Drummelin-renewal-Siltmoor.pdf",
+        "Siltmoor-census-2025.xlsx"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Renewal notice from our broker is below, and the PDF they sent with it is attached.",
+        "Also attached: the census file they put together for us last year, figured it'd help.",
+        "Team list is next, I'm exporting it this afternoon.",
+        "",
+        "Folke",
+        "",
+        "---------- Forwarded message ---------",
+        "From: Lavrans Nyberg <lavrans.nyberg@corviston.example>",
+        "Date: Thu, Sep 10, 2026 at 9:14 AM",
+        "Subject: Your group renewal notice",
+        "",
+        "Hi Tovah and Folke,",
+        "",
+        "Your group medical renewal is attached. A summary of what Drummelin has on file:",
+        "",
+        "Notice date: 10 Sep 2026",
+        "Mailing ref: QS8812047",
+        "Employer: Siltmoor Instruments, Inc.",
+        "Carrier: Drummelin Health Plans",
+        "Medical group no.: DH5180264",
+        "Renewal date: 1 Dec 2026",
+        "Eligibility for new hires: first of the month after 30 days of employment",
+        "",
+        "Plan details for the coming plan year are in the attached renewal. Please look it over",
+        "and let me know if anything about your group has changed since last year.",
+        "",
+        "Thanks,",
+        "Lavrans Nyberg",
+        "Senior Account Manager",
+        "Corviston Insurance Services",
+        "555-0162"
+      ]
+    },
+    {
+      "id": "M3",
+      "kind": "team_list",
+      "channel": "email",
+      "from_name": "Folke Szabados",
+      "from_email": "folke@siltmoor.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Tovah Esterhuizen"
+      ],
+      "date": "2026-09-23T15:52",
+      "subject": "Siltmoor team list + payroll details",
+      "attachments": [
+        "Siltmoor-Section125-plan-document.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Team list below. The last two rows are the new hires, their start dates are in column 4.",
+        "",
+        "name | location | type | start | work email",
+        "Tovah Esterhuizen | San Francisco | W-2 |  | tovah@siltmoor.example",
+        "Folke Szabados | Oakland | W-2 |  | folke@siltmoor.example",
+        "Zdenka Ruskova | San Francisco | W-2 |  | zdenka@siltmoor.example",
+        "Isidro Fairbrother | Berkeley | W-2 |  | isidro@siltmoor.example",
+        "Henna Toivonen | Salt Lake City, UT | W-2 |  | henna@siltmoor.example",
+        "Arvo Strathearn | Ogden, UT | W-2 |  | arvo@siltmoor.example",
+        "Liesbeth Dellacroce | San Francisco | W-2 | Oct 19 | liesbeth@siltmoor.example",
+        "Yuval Hallworth | Salt Lake City, UT | W-2 | Nov 2 | yuval@siltmoor.example",
+        "",
+        "IT set up both new hires' inboxs already, so all eight emails above work.",
+        "",
+        "Payroll bits:",
+        "- we pay on the 1st and the 15th of every month",
+        "- send payroll stuff to payroll@siltmoor.example, that inbox is mine",
+        "- Section 125: yes, we have a plan document. PDF attached.",
+        "",
+        "That's everything from us for now. Talk Friday.",
+        "Folke"
+      ]
+    },
+    {
+      "id": "M4",
+      "kind": "call_notes",
+      "channel": "call_notes",
+      "from_name": "Lucy",
+      "from_email": "lucy@broker.example",
+      "role": "specialist",
+      "to": "you",
+      "cc": [],
+      "date": "2026-09-25T14:20",
+      "subject": "Call notes - Siltmoor Instruments",
+      "attachments": [],
+      "lines": [
+        "Call w/ Tovah E. + Folke S., Fri 9/25, ~40 min",
+        "",
+        "- walked both of them through the cost audit, start to finish, notice + census as base",
+        "- Tovah ok to move forward. BOR letter out for e-signature to her right after the call",
+        "- docs all in: notice, census, S125 plan doc. List has both new hires w/ start dates",
+        "- nothing open on their side rn",
+        "- next: watch for the signed letter, then start the carrier paperwork w/ Drummelin"
+      ]
+    },
+    {
+      "id": "M5",
+      "kind": "signed_letter",
+      "channel": "esign",
+      "from_name": "Signing service",
+      "from_email": "no-reply@sign.example",
+      "role": "service",
+      "to": "you",
+      "cc": [],
+      "date": "2026-09-28T09:06",
+      "subject": "Completed: Broker of record letter",
+      "attachments": [
+        "BOR-letter-signed.pdf"
+      ],
+      "lines": [
+        "All parties have signed.",
+        "Signed by Tovah Esterhuizen on Sep 28, 2026.",
+        "The signed copy is attached."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+ "fingerprint": "08027690c4dd9b86",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Cressida Wickersham",
+    "line": 5,
+    "quote": "me, Cressida Wickersham, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "me, Cressida Wickersham, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Ambervane Health",
+    "line": 7,
+    "quote": "The notice says Ambervane Health, so he had the carrier right.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical AVH3318205",
+    "line": 8,
+    "quote": "Medical group number on it is AVH3318205",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 8,
+    "quote": "it renews 03/01/2027",
+    "sure": false,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 6,
+    "quote": "Found the renewal notice in Alaric's inbox, it's dated 10/2. Attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 9,
+    "quote": "Attached the census Merriwick had us fill out in April.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 13,
+    "quote": "do you send it for e-signature, or do I print, sign and scan it?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 7,
+    "quote": "The notice says Ambervane Health, so he had the carrier right."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 6,
+    "quote": "Found the renewal notice in Alaric's inbox, it's dated 10/2. Attached."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 9,
+    "quote": "Attached the census Merriwick had us fill out in April."
+   },
+   {
+    "request": "F1.6",
+    "status": "promised",
+    "line": 11,
+    "quote": "I'll send it by Friday."
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 8,
+    "quote": "Medical group number on it is AVH3318205"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 5,
+    "quote": "Signer for the broker letter: me, Cressida Wickersham, CEO."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 10,
+    "quote": "Mirabel's email is mirabel.dziedzic@kestrelwain.example"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 7,
+    "quote": "The notice says Ambervane Health, so he had the carrier right."
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 6,
+    "quote": "Found the renewal notice in Alaric's inbox, it's dated 10/2. Attached."
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 9,
+    "quote": "Attached the census Merriwick had us fill out in April."
+   },
+   {
+    "request": "F2.4",
+    "status": "promised",
+    "line": 11,
+    "quote": "I'll send it by Friday."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 8,
+    "quote": "Medical group number on it is AVH3318205"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "Signer for the broker letter: me, Cressida Wickersham, CEO."
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 10,
+    "quote": "Mirabel's email is mirabel.dziedzic@kestrelwain.example"
+   },
+   {
+    "request": "F2.9",
+    "status": "answered",
+    "line": 10,
+    "quote": "Mirabel's email is mirabel.dziedzic@kestrelwain.example"
+   }
+  ]
+ }
+}

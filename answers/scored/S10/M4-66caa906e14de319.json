@@ -1,0 +1,79 @@
+{
+ "fingerprint": "66caa906e14de319",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Matthias Cheverton",
+    "line": 5,
+    "quote": "Matthias Cheverton, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "Matthias Cheverton, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2026-12-01",
+    "line": 11,
+    "quote": "We renew 2026-12-01",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 8,
+    "name": "Rozalia",
+    "state": "CA"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 5,
+    "quote": "Matthias Cheverton, CEO"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 5,
+    "quote": "Matthias Cheverton, CEO"
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "Matthias Cheverton, CEO"
+   },
+   {
+    "request": "F1.5",
+    "status": "promised",
+    "line": 7,
+    "quote": "Checking with our lawyer, will send what she says"
+   },
+   {
+    "request": "F2.3",
+    "status": "promised",
+    "line": 7,
+    "quote": "Checking with our lawyer, will send what she says"
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 7,
+    "quote": "Checking with our lawyer, will send what she says"
+   }
+  ]
+ }
+}

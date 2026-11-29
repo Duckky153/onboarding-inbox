@@ -1,0 +1,76 @@
+{
+ "fingerprint": "7f9948260bc64abb",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "26",
+    "line": 16,
+    "quote": "26 W-2 right now",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 16,
+    "quote": "23 in California",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 16,
+    "quote": "3 in the Raleigh office",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Thornwyck Health",
+    "line": 18,
+    "quote": "medical is with Thornwyck Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 18,
+    "quote": "renews the first of March",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Bartholomew Quintana",
+    "line": 20,
+    "quote": "BOR letter signer: Bartholomew Quintana",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 21,
+    "quote": "payroll is ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Rowena Takeuchi",
+    "line": 21,
+    "quote": "Rowena Takeuchi runs it",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

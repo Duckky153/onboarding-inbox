@@ -1,0 +1,83 @@
+{
+ "fingerprint": "4a22016ecea6ab61",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.tool",
+    "value": "Deel",
+    "line": 9,
+    "quote": "we're on Deel and I run it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Isidore Pengelly",
+    "line": 9,
+    "quote": "I run it",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "ops@brindlecove.example",
+    "line": 10,
+    "quote": "ops@brindlecove.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 9,
+    "quote": "twice a month",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 11,
+    "quote": "Section 125: yes, we've got the plan doc",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 6,
+    "quote": "Agathe Moravec     Oakland    W-2    agathe@brindlecove.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.w2_count",
+    "value": "2",
+    "line": 7,
+    "quote": "Isidore Pengelly   Berkeley   W-2    isidore@brindlecove.example",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Agathe Moravec",
+    "state": "CA",
+    "type": "w2",
+    "email": "agathe@brindlecove.example"
+   },
+   {
+    "line": 7,
+    "name": "Isidore Pengelly",
+    "state": "CA",
+    "type": "w2",
+    "email": "isidore@brindlecove.example"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

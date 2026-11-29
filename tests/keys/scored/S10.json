@@ -1,0 +1,616 @@
+{
+  "client": "S10",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 6,
+          "text": "7 of us on W-2",
+          "value": 7,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 7,
+          "text": "Tamberlin Health",
+          "value": "Tamberlin Health",
+          "sure": false,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 8,
+          "text": "December 1st",
+          "value": "2026-12-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 9,
+          "text": "Gusto",
+          "value": "Gusto",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 9,
+          "text": "Sorcha Vaillancourt",
+          "value": "Sorcha Vaillancourt",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 12,
+          "text": "can our 2 contractors get on the medical plan if they want, or is it W-2 only?",
+          "kind": "advice"
+        }
+      ],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.renewal_notice",
+          "line": 11,
+          "text": "renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-09-01"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 17,
+          "text": "Tamberlin Health",
+          "value": "Tamberlin Health",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 17,
+          "text": "12/01/2026",
+          "value": "2026-12-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 20,
+          "text": "Medical - group no. TH40827Q",
+          "value": "medical:TH40827Q",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 21,
+          "text": "Dental - group no. TD5531870",
+          "value": "dental:TD5531870",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 22,
+          "text": "Vision - group no. TV2209AK",
+          "value": "vision:TV2209AK",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 24,
+          "text": "first of the month after 30 days",
+          "value": "first of month after 30 days",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "employee_list",
+          "status": "promised",
+          "line": 4
+        },
+        {
+          "request": "R1",
+          "ask": "carrier",
+          "status": "answered",
+          "line": 17
+        },
+        {
+          "request": "R1",
+          "ask": "renewal_notice",
+          "status": "answered",
+          "line": 1
+        },
+        {
+          "request": "R1",
+          "ask": "group_numbers",
+          "status": "answered",
+          "line": 20
+        },
+        {
+          "request": "R1",
+          "ask": "waiting_period",
+          "status": "answered",
+          "line": 24
+        }
+      ]
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "payroll.schedule",
+          "line": 19,
+          "text": "every other Friday",
+          "value": "every two weeks",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 7,
+          "name": "Matthias Cheverton",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "matthias@pindrelle.example"
+        },
+        {
+          "line": 8,
+          "name": "Sorcha Vaillancourt",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "sorcha@pindrelle.example"
+        },
+        {
+          "line": 9,
+          "name": "Torsten Mulcahy",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "torsten@pindrelle.example"
+        },
+        {
+          "line": 10,
+          "name": "Rozalia Birkett",
+          "state": "ID",
+          "type": "w2",
+          "start_date": null,
+          "email": "rozalia@pindrelle.example"
+        },
+        {
+          "line": 11,
+          "name": "Hilario Prewitt",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "hilario@pindrelle.example"
+        },
+        {
+          "line": 12,
+          "name": "Domenica Quaile",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        },
+        {
+          "line": 13,
+          "name": "Gunnar Yarrow",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "gunnar@pindrelle.example"
+        },
+        {
+          "line": 14,
+          "name": "Ottavia Hollinrake",
+          "state": "CA",
+          "type": "contractor",
+          "start_date": null,
+          "email": "ottavia@hollinrakestudio.example"
+        },
+        {
+          "line": 15,
+          "name": "Ignacy Glanville",
+          "state": "CA",
+          "type": "contractor",
+          "start_date": null,
+          "email": null
+        }
+      ],
+      "questions": [
+        {
+          "line": 17,
+          "text": "Did you want the contractors on this list too, or should I take them off?",
+          "kind": "setup"
+        }
+      ],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "employee_list",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R2",
+          "ask": "schedule",
+          "status": "answered",
+          "line": 19
+        }
+      ]
+    },
+    "M4": {
+      "facts": [
+        {
+          "fact": "bor.signer_name",
+          "line": 5,
+          "text": "Matthias Cheverton",
+          "value": "Matthias Cheverton",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 5,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 8,
+          "text": "Fresno",
+          "value": "CA",
+          "sure": true,
+          "kind": "correction"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 11,
+          "text": "2026-12-01",
+          "value": "2026-12-01",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [
+        {
+          "line": 8,
+          "name": "Rozalia Birkett",
+          "state": "CA"
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R3",
+          "ask": "signer",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R3",
+          "ask": "legal_name",
+          "status": "promised",
+          "line": 7
+        }
+      ]
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "payroll.admin_name",
+          "line": 6,
+          "text": "Torsten Mulcahy",
+          "value": "Torsten Mulcahy",
+          "sure": true,
+          "kind": "correction"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 7,
+          "text": "torsten@pindrelle.example",
+          "value": "torsten@pindrelle.example",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 9,
+          "text": "no",
+          "value": "no",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R4",
+          "ask": "work_emails",
+          "status": "promised",
+          "line": 12
+        },
+        {
+          "request": "R4",
+          "ask": "admin_email",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R4",
+          "ask": "section125",
+          "status": "answered",
+          "line": 9
+        }
+      ]
+    },
+    "M6": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked them through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 6,
+          "text": "does the letter have to wait on the legal name, or can we fix that later?",
+          "kind": "setup"
+        }
+      ],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M1",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [
+        {
+          "fact": "audit.carrier",
+          "value": "Tamberlin Health"
+        }
+      ],
+      "two_answers": [],
+      "broker_line": true
+    },
+    {
+      "id": "R2",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M3",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Domenica Quaile"
+          ]
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R4",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Domenica Quaile"
+          ]
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R5",
+      "after": "M5",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "current_broker"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Domenica Quaile"
+          ]
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "missing",
+      "fact": "bor.legal_name",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "audit.census",
+      "message": null
+    },
+    {
+      "case": "missing",
+      "fact": "bor.current_broker",
+      "message": null
+    },
+    {
+      "case": "unsure",
+      "fact": "audit.carrier",
+      "message": "M1"
+    },
+    {
+      "case": "corrected",
+      "fact": "payroll.work_states",
+      "message": "M4"
+    },
+    {
+      "case": "corrected",
+      "fact": "payroll.admin_name",
+      "message": "M5"
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M1"
+    },
+    {
+      "case": "setup_question",
+      "fact": null,
+      "message": "M3"
+    },
+    {
+      "case": "setup_question",
+      "fact": null,
+      "message": "M6"
+    },
+    {
+      "case": "partial_reply",
+      "fact": null,
+      "message": "M4"
+    },
+    {
+      "case": "decoy:notice_date",
+      "fact": "audit.renewal_date",
+      "message": "M2"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+ "fingerprint": "210ccf98ebfc0879",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 15,
+    "quote": "Your group's coverage with Dunmarrow Health is set to renew on 02/01/2027.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Dunmarrow Health",
+    "line": 15,
+    "quote": "Your group's coverage with Dunmarrow Health is set to renew on 02/01/2027.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "As promised, the renewal notice Dunmarrow emailed us last week. The pdf is attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical DM8841207",
+    "line": 18,
+    "quote": "  Medical     group no. DM8841207",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental DD8841215",
+    "line": 19,
+    "quote": "  Dental      group no. DD8841215",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision DV8841223",
+    "line": 20,
+    "quote": "  Vision      group no. DV8841223",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

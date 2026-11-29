@@ -1,0 +1,17 @@
+{
+ "fingerprint": "5225dff41ad46199",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "is the Thornwyck medical plan the right one for them, or should we look at something else?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

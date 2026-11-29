@@ -1,0 +1,42 @@
+{
+ "note": "Every result sentence the README and the 'How it was tested' sheet print, filled by summaries.py from the saved runs. Written before the scored read; rewritten after the final reviews (lock.json lists each change).",
+ "opening": "On {clients} made-up clients it had not seen, the AI found {found} of {keyed} facts, each with the line it came from, and got {wrong} wrong. Plain keyword rules with no AI found {rfound} and got {rwrong} wrong. The AI marked {advice} of the {advice_keyed} plan questions for the licensed broker; the keyword rules marked {radvice}.",
+ "missed_bars": "As first scored, it missed {kl} of the {ml} targets that scorer measured. With the corrected scoring it misses {km} of {m} on the same code and {k} of {m} after the code fixes. The table lists every one.",
+ "demo": "On the client shown on the page, it found {a} of {b} facts with {c} wrong and marked {q} of {qk} plan questions (the scorer locked before the read counts {la} of {b} with {lc} wrong: the same values, two held as unsure); of its {missed} misses, {shown} is marked on the page, because the others repeat a fact the page already shows.",
+ "cost": "The scored read used {calls} AI calls for {msgs} messages, retries included, and about {tokens} tokens, with no per-call charge (about ${usd} at list price).",
+ "join": "On the AI's own run, {pe} of the key's {pk} follow-ups were asked exactly as the key says (the keyword rules: {rpe}). With the answer key in place of the AI, the engine's follow-ups and question routing matched the key's on {k} of {m} clients.",
+ "rules_locked": "As first scored, team-list rows were scored before code filled in the default type, and there the keyword rules were ahead: {rows} of {keyed} right to the AI's {ai_rows}.",
+ "not_measured": "not measured",
+ "not_met": " · not met",
+ "wrong_locked": "{n}, counting only facts the key held in that message",
+ "false_locked": "{n} questions",
+ "false_after": "{n} questions; {k} of {m} messages with no plan question",
+ "ticked_locked": "{n}, counting the AI's claims before code checked each had its fact",
+ "sheet_facts_title": "Facts · {clients} made-up clients the AI had not seen",
+ "sheet_head": [
+  "",
+  "AI",
+  "Keyword rules"
+ ],
+ "sheet_facts_rows": [
+  "Found, tied to its line",
+  "Wrong",
+  "Missed"
+ ],
+ "sheet_rules_line": "Keyword rules: plain word matching with no AI, written from the labeling rules before any message was seen, then revised once on the practice clients.",
+ "sheet_questions_title": "Plan questions",
+ "sheet_questions_rows": [
+  "Marked for the broker",
+  "Other questions marked by mistake"
+ ],
+ "sheet_note": "These are the one scored read's counts. After fixing bugs that AI reviewers found on these clients, the same answers score {found} found, {wrong} of {filled} returned wrong and {advice} of {advice_keyed} plan questions; {k} of the {m} targets set before the read were missed. Rows marked \"Missed by the AI\" on the page come from the answer key.",
+ "family": "On the {sn} clients written by Claude helpers, the AI found {sa} of {sb} facts, got {sw} wrong and marked {sq} of {sqk} plan questions; on the {on} written by another company's AI, it found {oa} of {ob}{below}, got {ow} wrong and marked {oq} of {oqk}. The keyword rules found {rs} and {ro}.",
+ "below_bar": ", below the 9 in 10 bar",
+ "family_rules_q": "All {k} plan questions the keyword rules missed were in the second group.",
+ "after": "After that read, AI reviewers found bugs in the code and in the scoring, many of them on these same clients. The same saved answers were run through the fixed code and scored again, with no new AI call: {found} of {keyed} found, {wrong} of the {filled} facts returned wrong, and {advice} of {advice_keyed} plan questions.",
+ "repeat_locked": "{n}, matched by exact line",
+ "repeat_after": "{n}, matched by overlapping lines",
+ "sheet_q_fixed": "The AI flagged the one it missed too; the code passed on only half of it, which is now fixed.",
+ "asks_given": "In the AI's follow-ups, {g} of {a} asks for a single fact asked again for something the client had already sent: each time, the AI had missed the fact or pointed at a line code could not confirm (the keyword rules: {rg} of {ra}).",
+ "early": "A value counts as wrong only when the key never holds it for that fact; {e} values the key gives only in a later message (a current broker read off a renewal notice's sign-off, twice, and a payroll email) are counted as right, and the {wrong} wrong are counted beside them."
+}

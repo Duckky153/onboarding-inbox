@@ -1,0 +1,26 @@
+{
+ "fingerprint": "68e1ef42ad015d26",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 2,
+    "quote": "Walked them through the cost audit",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 3,
+    "quote": "Sanni asked: can a new hire join before the wait ends?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

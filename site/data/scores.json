@@ -1,0 +1,52 @@
+{
+ "tables": [
+  {
+   "title": "Facts · 30 made-up clients the AI had not seen",
+   "head": [
+    "",
+    "AI",
+    "Keyword rules"
+   ],
+   "rows": [
+    [
+     "Found, tied to its line",
+     "617 of 650",
+     "582 of 650"
+    ],
+    [
+     "Wrong",
+     "2",
+     "9"
+    ],
+    [
+     "Missed",
+     "31",
+     "59"
+    ]
+   ],
+   "line": "Keyword rules: plain word matching with no AI, written from the labeling rules before any message was seen, then revised once on the practice clients."
+  },
+  {
+   "title": "Plan questions",
+   "head": [
+    "",
+    "AI",
+    "Keyword rules"
+   ],
+   "rows": [
+    [
+     "Marked for the broker",
+     "34 of 35",
+     "29 of 35"
+    ],
+    [
+     "Other questions marked by mistake",
+     "2",
+     "4"
+    ]
+   ],
+   "line": "The AI flagged the one it missed too; the code passed on only half of it, which is now fixed."
+  }
+ ],
+ "note": "These are the one scored read's counts. After fixing bugs that AI reviewers found on these clients, the same answers score 618 found, 3 of 670 returned wrong and 35 of 35 plan questions; 5 of the 16 targets set before the read were missed. Rows marked \"Missed by the AI\" on the page come from the answer key."
+}

@@ -1,0 +1,93 @@
+{
+ "fingerprint": "4db55054346368f9",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Renewal notice from Sablemoor below",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Tessellane Robotics, Inc.",
+    "line": 18,
+    "quote": "Employer: Tessellane Robotics, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical SBM771042",
+    "line": 20,
+    "quote": "Medical - group number SBM771042",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental SBD350918",
+    "line": 21,
+    "quote": "Dental - group number SBD350918",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision SBV582266",
+    "line": 22,
+    "quote": "Vision - group number SBV582266",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 23,
+    "quote": "Renewal date: 1 Feb 2027",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Sablemoor Health",
+    "line": 19,
+    "quote": "Carrier: Sablemoor Health",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 23,
+    "quote": "Renewal date: 1 Feb 2027"
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 3,
+    "quote": "Renewal notice from Sablemoor below"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 18,
+    "quote": "Employer: Tessellane Robotics, Inc."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 20,
+    "quote": "Medical - group number SBM771042"
+   }
+  ]
+ }
+}

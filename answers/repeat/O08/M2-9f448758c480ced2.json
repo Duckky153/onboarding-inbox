@@ -1,0 +1,92 @@
+{
+ "fingerprint": "9f448758c480ced2",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Larkspur Mutual",
+    "line": 7,
+    "quote": "Quenmoor Labs, Inc. has medical coverage with Larkspur Mutual,",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 10,
+    "quote": "Renewal date: February 1, 2027.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Quenmoor Labs, Inc.",
+    "line": 7,
+    "quote": "Quenmoor Labs, Inc. has medical coverage with Larkspur Mutual,",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical 7KQ8146",
+    "line": 8,
+    "quote": "group number: medical: 7KQ8146.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental 48291073",
+    "line": 9,
+    "quote": "Dental coverage, group number: dental: 48291073.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 10,
+    "quote": "New hires start the first of the",
+    "line_end": 11,
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 1,
+    "quote": "Forwarding what came from our broker."
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 10,
+    "quote": "Renewal date: February 1, 2027."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "Quenmoor Labs, Inc. has medical coverage with Larkspur Mutual,"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 8,
+    "quote": "group number: medical: 7KQ8146."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 10,
+    "quote": "New hires start the first of the"
+   }
+  ]
+ }
+}

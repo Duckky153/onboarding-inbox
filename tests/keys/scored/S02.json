@@ -1,0 +1,538 @@
+{
+  "client": "S02",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 6,
+          "text": "38 W-2",
+          "value": 38,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 7,
+          "text": "Pasadena",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.work_states",
+          "line": 7,
+          "text": "Durham, NC",
+          "value": "NC",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 8,
+          "text": "Keswold Health",
+          "value": "Keswold Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 8,
+          "text": "2/1/27",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.current_broker",
+          "line": 9,
+          "text": "Quarrington Benefits Group",
+          "value": "Quarrington Benefits Group",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 10,
+          "text": "ADP",
+          "value": "ADP",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 10,
+          "text": "Ninian Strzelecki",
+          "value": "Ninian Strzelecki",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 13,
+          "text": "Is that normal for a company our size, or should we push back?",
+          "kind": "advice"
+        }
+      ],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.renewal_notice",
+          "line": 10,
+          "text": "Group renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-09-21"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 14,
+          "text": "Ombrevale Labs, Inc.",
+          "value": "Ombrevale Labs, Inc.",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 17,
+          "text": "Lindenholm Health Plans",
+          "value": "Lindenholm Health Plans",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 17,
+          "text": "1 Feb 2027",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 20,
+          "text": "Medical    group no. LH58830214",
+          "value": "medical:LH58830214",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 21,
+          "text": "Vision     group no. LV58830219",
+          "value": "vision:LV58830219",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "renewal_notice",
+          "status": "answered",
+          "line": 3
+        },
+        {
+          "request": "R1",
+          "ask": "legal_name",
+          "status": "answered",
+          "line": 14
+        },
+        {
+          "request": "R1",
+          "ask": "group_numbers",
+          "status": "answered",
+          "line": 20
+        }
+      ]
+    },
+    "M3": {
+      "facts": [],
+      "employees": [],
+      "questions": [
+        {
+          "line": 2,
+          "text": "can our folks out east stay on the same medical plan as HQ, or do they need their own?",
+          "kind": "advice"
+        }
+      ],
+      "answers": []
+    },
+    "M4": {
+      "facts": [
+        {
+          "fact": "bor.signer_name",
+          "line": 5,
+          "text": "Casimira Tregenza",
+          "value": "Casimira Tregenza",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 5,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 6,
+          "text": "ninian@ombrevale.example",
+          "value": "ninian@ombrevale.example",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 7,
+          "text": "the first of the month after 60 days",
+          "value": "first of month after 60 days",
+          "sure": false,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R3",
+          "ask": "signer",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R3",
+          "ask": "admin_email",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R3",
+          "ask": "waiting_period",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R3",
+          "ask": "census",
+          "status": "promised",
+          "line": 9
+        },
+        {
+          "request": "R3",
+          "ask": "employee_list",
+          "status": "promised",
+          "line": 10
+        }
+      ]
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "audit.carrier",
+          "line": 5,
+          "text": "Lindenholm Health Plans",
+          "value": "Lindenholm Health Plans",
+          "sure": true,
+          "kind": "correction"
+        },
+        {
+          "fact": "audit.census",
+          "line": 8,
+          "text": "The census from Quarrington is attached",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 9,
+          "text": "Section 125: yes",
+          "value": "yes",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 14,
+          "text": "Do you need the signed BOR letter before the audit walkthrough, or can it come after?",
+          "kind": "setup"
+        }
+      ],
+      "answers": [
+        {
+          "request": "R4",
+          "ask": "carrier",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R4",
+          "ask": "census",
+          "status": "answered",
+          "line": 8
+        },
+        {
+          "request": "R4",
+          "ask": "section125",
+          "status": "answered",
+          "line": 9
+        },
+        {
+          "request": "R4",
+          "ask": "employee_list",
+          "status": "promised",
+          "line": 11
+        }
+      ]
+    },
+    "M6": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked C + N through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 4,
+          "text": "February 1st",
+          "value": "2027-02-01",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M1",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": true
+    },
+    {
+      "id": "R2",
+      "after": "M2",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [
+        {
+          "fact": "audit.carrier",
+          "values": [
+            "Keswold Health",
+            "Lindenholm Health Plans"
+          ]
+        }
+      ],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M3",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [
+        {
+          "fact": "audit.carrier",
+          "values": [
+            "Keswold Health",
+            "Lindenholm Health Plans"
+          ]
+        }
+      ],
+      "broker_line": true
+    },
+    {
+      "id": "R4",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [
+        {
+          "fact": "setup.waiting_period",
+          "value": "first of month after 60 days"
+        }
+      ],
+      "two_answers": [
+        {
+          "fact": "audit.carrier",
+          "values": [
+            "Keswold Health",
+            "Lindenholm Health Plans"
+          ]
+        }
+      ],
+      "broker_line": false
+    },
+    {
+      "id": "R5",
+      "after": "M5",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "schedule"
+        }
+      ],
+      "confirm": [
+        {
+          "fact": "setup.waiting_period",
+          "value": "first of month after 60 days"
+        }
+      ],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "missing",
+      "fact": "payroll.schedule",
+      "message": null
+    },
+    {
+      "case": "unsure",
+      "fact": "setup.waiting_period",
+      "message": "M4"
+    },
+    {
+      "case": "two_answers",
+      "fact": "audit.carrier",
+      "message": "M2"
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M1"
+    },
+    {
+      "case": "advice",
+      "fact": null,
+      "message": "M3"
+    },
+    {
+      "case": "setup_question",
+      "fact": null,
+      "message": "M5"
+    },
+    {
+      "case": "partial_reply",
+      "fact": null,
+      "message": "M4"
+    },
+    {
+      "case": "decoy:hypothetical",
+      "fact": "audit.w2_count",
+      "message": "M1"
+    }
+  ]
+}

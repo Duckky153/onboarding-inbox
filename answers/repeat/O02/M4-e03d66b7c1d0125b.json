@@ -1,0 +1,194 @@
+{
+ "fingerprint": "e03d66b7c1d0125b",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "4",
+    "line": 1,
+    "quote": "we're four W-2 employees today",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Brisvane Labs, Inc.",
+    "line": 2,
+    "quote": "The company legal name is Brisvane Labs, Inc.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Pinecone Benefit House",
+    "line": 3,
+    "quote": "Our current broker is Pinecone Benefit House.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Ivo",
+    "line": 4,
+    "quote": "Ivo will sign the letter, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 4,
+    "quote": "Ivo will sign the letter, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 5,
+    "quote": "I use Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Berit",
+    "line": 5,
+    "quote": "I handle payroll at berit@brisvane.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "berit@brisvane.example",
+    "line": 5,
+    "quote": "berit@brisvane.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 6,
+    "quote": "We run payroll every other Friday.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 6,
+    "quote": "Section 125, not sure.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Ivo",
+    "email": "ivo.brask@brisvane.example"
+   },
+   {
+    "line": 7,
+    "name": "Tavi",
+    "start_date": "2026-10-05"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 4,
+    "quote": "Ivo will sign the letter, CEO."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 5,
+    "quote": "I use Gusto"
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 5,
+    "quote": "I handle payroll at berit@brisvane.example"
+   },
+   {
+    "request": "F1.12",
+    "status": "answered",
+    "line": 6,
+    "quote": "We run payroll every other Friday."
+   },
+   {
+    "request": "F1.13",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125, not sure."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 4,
+    "quote": "Ivo will sign the letter, CEO."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 5,
+    "quote": "I use Gusto"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "I handle payroll at berit@brisvane.example"
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 6,
+    "quote": "We run payroll every other Friday."
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125, not sure."
+   },
+   {
+    "request": "F3.1",
+    "status": "answered",
+    "line": 4,
+    "quote": "Ivo will sign the letter, CEO."
+   },
+   {
+    "request": "F3.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "I use Gusto"
+   },
+   {
+    "request": "F3.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "I handle payroll at berit@brisvane.example"
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 6,
+    "quote": "We run payroll every other Friday."
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125, not sure."
+   }
+  ]
+ }
+}

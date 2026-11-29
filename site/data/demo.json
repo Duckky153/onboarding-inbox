@@ -1,0 +1,7019 @@
+{
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "client": {
+  "name": "Quillmont Labs",
+  "kickoff": "Kickoff Mon Nov 16"
+ },
+ "stages": [
+  {
+   "n": 1,
+   "name": "Free cost audit",
+   "tag": "Day 0–2"
+  },
+  {
+   "n": 2,
+   "name": "BOR letter signed",
+   "tag": "Day 2–3"
+  },
+  {
+   "n": 3,
+   "name": "Carriers set up · plans live",
+   "tag": "Same day"
+  },
+  {
+   "n": 4,
+   "name": "Compliance & payroll integrated",
+   "tag": "Day 10"
+  }
+ ],
+ "messages": [
+  {
+   "step": 1,
+   "day": 0,
+   "kind": "Kickoff email"
+  },
+  {
+   "step": 2,
+   "day": 0,
+   "kind": "Renewal notice"
+  },
+  {
+   "step": 3,
+   "day": 0,
+   "kind": "Team list"
+  },
+  {
+   "step": 4,
+   "day": 0,
+   "kind": "Follow-up"
+  },
+  {
+   "step": 5,
+   "day": 1,
+   "kind": "Client reply"
+  },
+  {
+   "step": 6,
+   "day": 1,
+   "kind": "Call notes"
+  },
+  {
+   "step": 7,
+   "day": 1,
+   "kind": "Follow-up"
+  },
+  {
+   "step": 8,
+   "day": 3,
+   "kind": "Signed letter"
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "type": "message",
+   "date": "2026-11-16T09:12",
+   "msg": "M1",
+   "before": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "1 of 6 facts in. Waiting on the client for 5 more."
+     },
+     {
+      "n": 2,
+      "status": "not_started",
+      "line": "0 of 5 facts in."
+     },
+     {
+      "n": 3,
+      "status": "not_started",
+      "line": "0 of 3 facts in."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "2 of 6 facts in. Waiting on the client for 4 more."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "1 of 6 facts in. Waiting on the client for 5 more.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "About 14, not sure",
+        "under": "",
+        "note": "Missed by the AI",
+        "status": "muted",
+        "muted": true,
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Jan, not sure",
+        "under": "Kickoff email · Day 0",
+        "status": "open",
+        "msg": "M1",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Kickoff email · Day 0",
+        "status": "ring",
+        "msg": "M1",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "0 of 5 facts in.",
+      "rows": [
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "0 of 3 facts in.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "2 of 6 facts in. Waiting on the client for 4 more.",
+      "rows": [
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, WA (from the email)",
+        "under": "Kickoff email · Day 0",
+        "status": "open",
+        "msg": "M1",
+        "lines": [
+         2,
+         3
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "ring",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "ring",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "question",
+      "to": "broker",
+      "label": "For the licensed broker",
+      "value": "Honestly, are we better off on an HSA plan?",
+      "status": "broker",
+      "lines": [
+       6
+      ]
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.renewal_date",
+      "label": "Renewal date",
+      "value": "Jan, not sure",
+      "was": null,
+      "status": "open",
+      "lines": [
+       4
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.work_states",
+      "label": "Work states",
+      "value": "CA, AZ, WA (from the email)",
+      "was": null,
+      "status": "open",
+      "lines": [
+       2,
+       3
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.carrier",
+      "label": "Medical carrier",
+      "value": "Sablecrest",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       4
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.tool",
+      "label": "Payroll tool",
+      "value": "Gusto",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       5
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.admin_name",
+      "label": "Runs payroll",
+      "value": "Noor",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       5
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.w2_count",
+      "label": "W-2 employees",
+      "value": "About 14, not sure",
+      "status": "muted",
+      "note": "Missed by the AI",
+      "lines": [],
+      "chip": false,
+      "muted": true
+     }
+    ]
+   },
+   "after": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "1 of 6 facts in. Waiting on the client for 5 more."
+     },
+     {
+      "n": 2,
+      "status": "not_started",
+      "line": "0 of 5 facts in."
+     },
+     {
+      "n": 3,
+      "status": "not_started",
+      "line": "0 of 3 facts in."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "2 of 6 facts in. Waiting on the client for 4 more."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "1 of 6 facts in. Waiting on the client for 5 more.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "About 14, not sure",
+        "under": "",
+        "note": "Missed by the AI",
+        "status": "muted",
+        "muted": true,
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Jan, not sure",
+        "under": "Kickoff email · Day 0",
+        "status": "open",
+        "msg": "M1",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "0 of 5 facts in.",
+      "rows": [
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "0 of 3 facts in.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "2 of 6 facts in. Waiting on the client for 4 more.",
+      "rows": [
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, WA (from the email)",
+        "under": "Kickoff email · Day 0",
+        "status": "open",
+        "msg": "M1",
+        "lines": [
+         2,
+         3
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "question",
+      "to": "broker",
+      "label": "For the licensed broker",
+      "value": "Honestly, are we better off on an HSA plan?",
+      "status": "broker",
+      "lines": [
+       6
+      ]
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.renewal_date",
+      "label": "Renewal date",
+      "value": "Jan, not sure",
+      "was": null,
+      "status": "open",
+      "lines": [
+       4
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.work_states",
+      "label": "Work states",
+      "value": "CA, AZ, WA (from the email)",
+      "was": null,
+      "status": "open",
+      "lines": [
+       2,
+       3
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.carrier",
+      "label": "Medical carrier",
+      "value": "Sablecrest",
+      "was": null,
+      "status": "done",
+      "lines": [
+       4
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.tool",
+      "label": "Payroll tool",
+      "value": "Gusto",
+      "was": null,
+      "status": "done",
+      "lines": [
+       5
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.admin_name",
+      "label": "Runs payroll",
+      "value": "Noor",
+      "was": null,
+      "status": "done",
+      "lines": [
+       5
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.w2_count",
+      "label": "W-2 employees",
+      "value": "About 14, not sure",
+      "status": "muted",
+      "note": "Missed by the AI",
+      "lines": [],
+      "chip": false,
+      "muted": true
+     }
+    ]
+   },
+   "source": {
+    "head": "EMAIL · MON NOV 16, 9:12 AM",
+    "from": "Nikhil Sato",
+    "sub": "to you · cc Noor Sadeghpour",
+    "subject": "KICKING OFF BENEFITS",
+    "lines": [
+     {
+      "text": "Hi! Excited to get going. Quick dump of where we are:",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "~14 of us, most in the Bay Area, Anika in Phoenix and",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Rhys is remote in Seattle.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "We're on Sablecrest for medical. Renews in Jan, I think.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Payroll is on Gusto, Noor runs it.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Honestly, are we better off on an HSA plan?",
+      "tint": "question",
+      "muted": false
+     },
+     {
+      "text": "Noor will send the team list. I'll forward the renewal",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "notice tonight.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "N",
+      "tint": null,
+      "muted": false
+     }
+    ],
+    "attachments": []
+   },
+   "panel": "Facts found",
+   "problem": [
+    "A plan question for the broker.",
+    "The renewal date isn't confirmed."
+   ],
+   "feeds": [
+    1,
+    4
+   ]
+  },
+  {
+   "step": 2,
+   "type": "message",
+   "date": "2026-11-16T18:40",
+   "msg": "M2",
+   "before": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "3 of 6 facts in. Waiting on the client for 3 more."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "3 of 5 facts in. Waiting on the client for 2 more."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "1 of 3 facts in. Waiting on the client for 2 more."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "2 of 6 facts in. Waiting on the client for 4 more."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "3 of 6 facts in. Waiting on the client for 3 more.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "About 14, not sure",
+        "under": "",
+        "note": "Missed by the AI",
+        "status": "muted",
+        "muted": true,
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "ring",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "ring",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "3 of 5 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "ring",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "ring",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "ring",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "1 of 3 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "ring",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "2 of 6 facts in. Waiting on the client for 4 more.",
+      "rows": [
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, WA (from the email)",
+        "under": "Kickoff email · Day 0",
+        "status": "open",
+        "msg": "M1",
+        "lines": [
+         2,
+         3
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "audit.carrier",
+      "label": "Medical carrier",
+      "value": "Sablecrest",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       7
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.renewal_date",
+      "label": "Renewal date",
+      "value": "Feb 1, 2027",
+      "was": "was Jan, not sure",
+      "status": "ring",
+      "lines": [
+       8
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.renewal_notice",
+      "label": "Renewal notice",
+      "value": "Received, dated Nov 2",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       8
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.legal_name",
+      "label": "Legal name",
+      "value": "QUILLMONT LABS INC",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       7
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.current_broker",
+      "label": "Current broker",
+      "value": "Fernhollow Benefits",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       13
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.group_numbers",
+      "label": "Group numbers",
+      "value": "Medical •••• 2276, Dental •••• 8830",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       9,
+       10
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "setup.waiting_period",
+      "label": "New-hire wait",
+      "value": "First of month after 30 days",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       11
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "after": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "3 of 6 facts in. Waiting on the client for 3 more."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "3 of 5 facts in. Waiting on the client for 2 more."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "1 of 3 facts in. Waiting on the client for 2 more."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "2 of 6 facts in. Waiting on the client for 4 more."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "3 of 6 facts in. Waiting on the client for 3 more.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "About 14, not sure",
+        "under": "",
+        "note": "Missed by the AI",
+        "status": "muted",
+        "muted": true,
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "3 of 5 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "1 of 3 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "2 of 6 facts in. Waiting on the client for 4 more.",
+      "rows": [
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, WA (from the email)",
+        "under": "Kickoff email · Day 0",
+        "status": "open",
+        "msg": "M1",
+        "lines": [
+         2,
+         3
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "audit.carrier",
+      "label": "Medical carrier",
+      "value": "Sablecrest",
+      "was": null,
+      "status": "done",
+      "lines": [
+       7
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.renewal_date",
+      "label": "Renewal date",
+      "value": "Feb 1, 2027",
+      "was": "was Jan, not sure",
+      "status": "done",
+      "lines": [
+       8
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.renewal_notice",
+      "label": "Renewal notice",
+      "value": "Received, dated Nov 2",
+      "was": null,
+      "status": "done",
+      "lines": [
+       8
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.legal_name",
+      "label": "Legal name",
+      "value": "QUILLMONT LABS INC",
+      "was": null,
+      "status": "done",
+      "lines": [
+       7
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.current_broker",
+      "label": "Current broker",
+      "value": "Fernhollow Benefits",
+      "was": null,
+      "status": "done",
+      "lines": [
+       13
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.group_numbers",
+      "label": "Group numbers",
+      "value": "Medical •••• 2276, Dental •••• 8830",
+      "was": null,
+      "status": "done",
+      "lines": [
+       9,
+       10
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "setup.waiting_period",
+      "label": "New-hire wait",
+      "value": "First of month after 30 days",
+      "was": null,
+      "status": "done",
+      "lines": [
+       11
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "source": {
+    "head": "EMAIL · MON NOV 16, 6:40 PM",
+    "from": "Nikhil Sato",
+    "sub": "to you · cc Noor Sadeghpour",
+    "subject": "FWD: YOUR SABLECREST RENEWAL NOTICE",
+    "lines": [
+     {
+      "text": "Notice from our broker below. Turns out it's Feb 1, not Jan.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "---------- Forwarded message ---------",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "From: Gretchen Albers <gretchen@fernhollow.example>",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Date: Mon, Nov 2, 2026 at 8:04 AM",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Subject: Your Sablecrest renewal notice",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Sablecrest Health Plan renewal for QUILLMONT LABS INC",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Notice date 11/02/2026. Renewal date 02/01/2027.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Medical: group no. SHM402276",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Dental: group no. SHD918830",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "New-hire wait: 1st of the month after 30 days.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Full details are in the attached renewal.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Gretchen Albers | Fernhollow Benefits | 555-0147",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "> On Jan 9, 2026, Nikhil Sato wrote:",
+      "tint": null,
+      "muted": true
+     },
+     {
+      "text": "> Thanks Gretchen, so we're set, effective 2/1/2026.",
+      "tint": null,
+      "muted": true
+     }
+    ],
+    "attachments": [
+     "Sablecrest-renewal-2027.pdf"
+    ]
+   },
+   "panel": "Facts found",
+   "problem": [
+    "7 facts from the renewal notice."
+   ],
+   "feeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "step": 3,
+   "type": "message",
+   "date": "2026-11-16T19:05",
+   "msg": "M3",
+   "before": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "6 of 6 facts in. The audit call is next."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "3 of 5 facts in. Waiting on the client for 2 more."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "4 of 6 facts in. Waiting on the client for 2 more."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call is next.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "ring",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "ring",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "ring",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "3 of 5 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "ring",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "4 of 6 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "ring",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, WA",
+        "under": "Team list · Day 0",
+        "status": "ring",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "setup.work_emails",
+      "label": "Work emails",
+      "value": "15 of 16 W-2",
+      "was": null,
+      "status": "open",
+      "lines": [
+       19
+      ],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.w2_count",
+      "label": "W-2 employees",
+      "value": "14, plus 2 starting Dec 1",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.employee_list",
+      "label": "Team list",
+      "value": "16 W-2, 1 contractor",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.census",
+      "label": "Census file",
+      "value": "Received",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       2
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "setup.start_dates",
+      "label": "Start dates",
+      "value": "Dec 1",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       19,
+       20
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.admin_email",
+      "label": "Payroll email",
+      "value": "noor@quillmont.example",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       3
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.work_states",
+      "label": "Work states",
+      "value": "CA, AZ, WA",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "after": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "6 of 6 facts in. The audit call is next."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "3 of 5 facts in. Waiting on the client for 2 more."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "4 of 6 facts in. Waiting on the client for 2 more."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call is next.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "3 of 5 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "4 of 6 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, WA",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "setup.work_emails",
+      "label": "Work emails",
+      "value": "15 of 16 W-2",
+      "was": null,
+      "status": "open",
+      "lines": [
+       19
+      ],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.w2_count",
+      "label": "W-2 employees",
+      "value": "14, plus 2 starting Dec 1",
+      "was": null,
+      "status": "done",
+      "lines": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.employee_list",
+      "label": "Team list",
+      "value": "16 W-2, 1 contractor",
+      "was": null,
+      "status": "done",
+      "lines": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.census",
+      "label": "Census file",
+      "value": "Received",
+      "was": null,
+      "status": "done",
+      "lines": [
+       2
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "setup.start_dates",
+      "label": "Start dates",
+      "value": "Dec 1",
+      "was": null,
+      "status": "done",
+      "lines": [
+       19,
+       20
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.admin_email",
+      "label": "Payroll email",
+      "value": "noor@quillmont.example",
+      "was": null,
+      "status": "done",
+      "lines": [
+       3
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.work_states",
+      "label": "Work states",
+      "value": "CA, AZ, WA",
+      "was": null,
+      "status": "done",
+      "lines": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "source": {
+    "head": "CHAT · MON NOV 16, 7:05 PM",
+    "from": "Noor Sadeghpour",
+    "sub": "to you",
+    "subject": "",
+    "lines": [
+     {
+      "text": "Hi! Team list below.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Census file attached: quillmont-census.xlsx",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "For payroll, reach me at noor@quillmont.example",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "name, location, type, work email, start date",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Nikhil Sato, SF, W-2, nikhil@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Noor Sadeghpour, SF, W-2, noor@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Ilse Varga, Oakland, W-2, ilse@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Corwin Abeyta, SF, W2, corwin@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Saoirse Nakashima, Berkeley, W-2, saoirse@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Anika Pellerin, Phoenix, W-2, anika@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Benedikt Mbatha, SF, W-2, benedikt@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Thandi Rasmussen, San Jose, W-2, thandi@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Pilar Iwasaki, SF, W2, pilar@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Rhys Wendt, Seattle, W-2, rhys@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Idris Zeller, Oakland, W-2, idris@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Beatrix Nwosu, SF, W-2, beatrix@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Kaveh Brannigan, Palo Alto, W-2, kaveh@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Linnea Cordero, SF, W2, linnea@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Hana Diaz, Oakland, W-2, , 12/1/26",
+      "tint": "blank",
+      "muted": false
+     },
+     {
+      "text": "Mattias Ybarra, SF, W-2, mattias@quillmont.example, 2026-12-01",
+      "tint": "lrow",
+      "muted": false
+     },
+     {
+      "text": "Xenia Koval, Lisbon PT, contractor, xenia@quillmont.example",
+      "tint": "lrow",
+      "muted": false
+     }
+    ],
+    "attachments": [
+     "quillmont-census.xlsx"
+    ]
+   },
+   "panel": "Facts found",
+   "problem": [
+    "One person on the list has no work email."
+   ],
+   "feeds": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "step": 4,
+   "type": "followup",
+   "date": "2026-11-16T19:15",
+   "msg": null,
+   "before": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "6 of 6 facts in. The audit call is next."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "3 of 5 facts in. Waiting on the client for 2 more."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "4 of 6 facts in. Waiting on the client for 2 more."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call is next.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "3 of 5 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "4 of 6 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, WA",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "bor.signer_name",
+      "label": "Signer",
+      "value": "Name and title not given yet",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "setup.work_emails",
+      "label": "Work emails",
+      "value": "No email for Hana Diaz",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.schedule",
+      "label": "Pay schedule",
+      "value": "Not given yet",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.section125",
+      "label": "Section 125 doc",
+      "value": "Not given yet",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "question",
+      "to": "broker",
+      "label": "For the licensed broker",
+      "value": "Nikhil's question",
+      "status": "broker",
+      "muted": true,
+      "lines": []
+     }
+    ]
+   },
+   "after": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "6 of 6 facts in. The audit call is next."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "3 of 5 facts in. Waiting on the client for 2 more."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "4 of 6 facts in. Waiting on the client for 2 more."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call is next.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "3 of 5 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "4 of 6 facts in. Waiting on the client for 2 more.",
+      "rows": [
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, WA",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "bor.signer_name",
+      "label": "Signer",
+      "value": "Name and title not given yet",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "setup.work_emails",
+      "label": "Work emails",
+      "value": "No email for Hana Diaz",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.schedule",
+      "label": "Pay schedule",
+      "value": "Not given yet",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.section125",
+      "label": "Section 125 doc",
+      "value": "Not given yet",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "question",
+      "to": "broker",
+      "label": "For the licensed broker",
+      "value": "Nikhil's question",
+      "status": "broker",
+      "muted": true,
+      "lines": []
+     }
+    ]
+   },
+   "source": {
+    "head": "DRAFT · TO NIKHIL · CC NOOR",
+    "from": "Lucy",
+    "sub": "Specialist",
+    "subject": "RE: KICKING OFF BENEFITS",
+    "lines": [
+     {
+      "text": "Hi Nikhil and Noor,",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Thanks for the renewal notice, the team list and the census file.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Here's what I still need:",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "1. Who will sign the broker of record letter, and what is their title?",
+      "tint": "ask",
+      "muted": false
+     },
+     {
+      "text": "2. Could you send Hana Diaz's work email once it's set up? It's blank on the list.",
+      "tint": "ask",
+      "muted": false
+     },
+     {
+      "text": "3. How often do you run payroll?",
+      "tint": "ask",
+      "muted": false
+     },
+     {
+      "text": "4. Do you have a Section 125 plan document? If so, could you send it?",
+      "tint": "ask",
+      "muted": false
+     },
+     {
+      "text": "Nikhil, I've passed your plan question to the licensed broker on your account, who will answer you directly.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Best,",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Lucy",
+      "tint": null,
+      "muted": false
+     }
+    ],
+    "attachments": []
+   },
+   "panel": "Follow-up, written by code",
+   "problem": [
+    "Asks Nikhil and Noor for 4 things."
+   ],
+   "feeds": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "step": 5,
+   "type": "message",
+   "date": "2026-11-17T10:02",
+   "msg": "M4",
+   "before": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "6 of 6 facts in. The audit call is next."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "4 of 5 facts in. Waiting on the client for the signer's title."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call is next.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "ring",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "ring",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "4 of 5 facts in. Waiting on the client for the signer's title.",
+      "rows": [
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Nikhil",
+        "under": "Client reply · Day 1",
+        "status": "ring",
+        "msg": "M4",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "ring",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document.",
+      "rows": [
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not sure",
+        "under": "Client reply · Day 1",
+        "status": "open",
+        "msg": "M4",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Every two weeks",
+        "under": "Client reply · Day 1",
+        "status": "ring",
+        "msg": "M4",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, CO",
+        "under": "Client reply · Day 1",
+        "status": "ring",
+        "msg": "M4",
+        "lines": [
+         6
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "question",
+      "to": "broker",
+      "label": "For the licensed broker",
+      "value": "Can our part-time designer join, and which plan fits her?",
+      "status": "broker",
+      "lines": [
+       7
+      ]
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.section125",
+      "label": "Section 125 doc",
+      "value": "Not sure",
+      "was": null,
+      "status": "open",
+      "lines": [
+       4
+      ],
+      "chip": true,
+      "note": "For the specialist"
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.signer_title",
+      "label": "Signer's title",
+      "value": "Not given yet",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "setup.work_emails",
+      "label": "Work emails",
+      "value": "No email for Hana Diaz",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.signer_name",
+      "label": "Signer",
+      "value": "Nikhil",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       2
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.schedule",
+      "label": "Pay schedule",
+      "value": "Every two weeks",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       3
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.work_states",
+      "label": "Work states",
+      "value": "CA, AZ, CO",
+      "was": "was WA",
+      "status": "ring",
+      "lines": [
+       6
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "after": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "6 of 6 facts in. The audit call is next."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "4 of 5 facts in. Waiting on the client for the signer's title."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call is next.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "No call notes yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "4 of 5 facts in. Waiting on the client for the signer's title.",
+      "rows": [
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "Not given yet",
+        "under": "",
+        "status": "open",
+        "msg": null,
+        "lines": []
+       },
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Nikhil",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document.",
+      "rows": [
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not sure",
+        "under": "Client reply · Day 1",
+        "status": "open",
+        "msg": "M4",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Every two weeks",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, CO",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         6
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "question",
+      "to": "broker",
+      "label": "For the licensed broker",
+      "value": "Can our part-time designer join, and which plan fits her?",
+      "status": "broker",
+      "lines": [
+       7
+      ]
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.section125",
+      "label": "Section 125 doc",
+      "value": "Not sure",
+      "was": null,
+      "status": "open",
+      "lines": [
+       4
+      ],
+      "chip": true,
+      "note": "For the specialist"
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.signer_title",
+      "label": "Signer's title",
+      "value": "Not given yet",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "setup.work_emails",
+      "label": "Work emails",
+      "value": "No email for Hana Diaz",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.signer_name",
+      "label": "Signer",
+      "value": "Nikhil",
+      "was": null,
+      "status": "done",
+      "lines": [
+       2
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.schedule",
+      "label": "Pay schedule",
+      "value": "Every two weeks",
+      "was": null,
+      "status": "done",
+      "lines": [
+       3
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "payroll.work_states",
+      "label": "Work states",
+      "value": "CA, AZ, CO",
+      "was": "was WA",
+      "status": "done",
+      "lines": [
+       6
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "source": {
+    "head": "EMAIL · TUE NOV 17, 10:02 AM",
+    "from": "Noor Sadeghpour",
+    "sub": "to you · cc Nikhil Sato",
+    "subject": "RE: KICKING OFF BENEFITS",
+    "lines": [
+     {
+      "text": "Hi Lucy,",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Nikhil is the signer on our side.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Payroll runs every other Friday.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Section 125 doc: not sure we have one, tbh.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Hana's email isn't set up yet, I'll send it when it is.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Also Rhys moved to Denver, CO last month, so not WA.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Can our part-time designer join, and which plan fits her?",
+      "tint": "question",
+      "muted": false
+     },
+     {
+      "text": "Thnaks,",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Noor",
+      "tint": null,
+      "muted": false
+     }
+    ],
+    "attachments": []
+   },
+   "panel": "Facts found",
+   "problem": [
+    "A plan question for the broker.",
+    "The client isn't sure about the Section 125 document."
+   ],
+   "feeds": [
+    2,
+    4
+   ]
+  },
+  {
+   "step": 6,
+   "type": "message",
+   "date": "2026-11-17T14:30",
+   "msg": "M5",
+   "before": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "open",
+      "line": "6 of 6 facts in. The call notes say the audit call was held. Waiting for approval."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "5 of 5 facts in. Waiting on the signed letter."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document."
+     }
+    ],
+    "progress": 0,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The call notes say the audit call was held. Waiting for approval.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "Held Nov 17",
+        "under": "Call notes · Day 1",
+        "status": "ring",
+        "msg": "M5",
+        "lines": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "5 of 5 facts in. Waiting on the signed letter.",
+      "rows": [
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Nikhil",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "CEO",
+        "under": "Call notes · Day 1",
+        "status": "ring",
+        "msg": "M5",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document.",
+      "rows": [
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not sure",
+        "under": "Client reply · Day 1",
+        "status": "open",
+        "msg": "M4",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Every two weeks",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, CO",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         6
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "question",
+      "to": "specialist",
+      "label": "For the specialist",
+      "value": "When do people get new ID cards?",
+      "status": "open",
+      "lines": [
+       4
+      ]
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.call_held",
+      "label": "Audit call",
+      "value": "Held Nov 17",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       2
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.signer_title",
+      "label": "Signer's title",
+      "value": "CEO",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       3
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "after": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "done",
+      "line": "6 of 6 facts in. The audit call was held Nov 17."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "5 of 5 facts in. Waiting on the signed letter."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document."
+     }
+    ],
+    "progress": 1,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call was held Nov 17.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "Held Nov 17",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "5 of 5 facts in. Waiting on the signed letter.",
+      "rows": [
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Nikhil",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "CEO",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document.",
+      "rows": [
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not sure",
+        "under": "Client reply · Day 1",
+        "status": "open",
+        "msg": "M4",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Every two weeks",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, CO",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         6
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "question",
+      "to": "specialist",
+      "label": "For the specialist",
+      "value": "When do people get new ID cards?",
+      "status": "open",
+      "lines": [
+       4
+      ]
+     },
+     {
+      "kind": "fact",
+      "fid": "audit.call_held",
+      "label": "Audit call",
+      "value": "Held Nov 17",
+      "was": null,
+      "status": "done",
+      "lines": [
+       2
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.signer_title",
+      "label": "Signer's title",
+      "value": "CEO",
+      "was": null,
+      "status": "done",
+      "lines": [
+       3
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "source": {
+    "head": "CALL NOTES · TUE NOV 17, 2:30 PM",
+    "from": "Lucy",
+    "sub": "Call with Nikhil Sato and Noor Sadeghpour",
+    "subject": "COST AUDIT CALL",
+    "lines": [
+     {
+      "text": "w/ Nikhil + Noor",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "- Walked Nikhil and Noor through the cost audit.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "- Nikhil signs the BOR letter. Title: CEO.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "- Noor asked: When do people get new ID cards?",
+      "tint": "question",
+      "muted": false
+     },
+     {
+      "text": "- BOR letter to Nikhil for e-signature after the call.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "- Hana's email still to come from Noor.",
+      "tint": null,
+      "muted": false
+     }
+    ],
+    "attachments": []
+   },
+   "panel": "Facts found",
+   "problem": [
+    "The audit call was held.",
+    "A question for the specialist."
+   ],
+   "feeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "step": 7,
+   "type": "followup",
+   "date": "2026-11-17T17:30",
+   "msg": null,
+   "before": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "done",
+      "line": "6 of 6 facts in. The audit call was held Nov 17."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "5 of 5 facts in. Waiting on the signed letter."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document."
+     }
+    ],
+    "progress": 1,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call was held Nov 17.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "Held Nov 17",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "5 of 5 facts in. Waiting on the signed letter.",
+      "rows": [
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Nikhil",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "CEO",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document.",
+      "rows": [
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not sure",
+        "under": "Client reply · Day 1",
+        "status": "open",
+        "msg": "M4",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Every two weeks",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, CO",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         6
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "setup.work_emails",
+      "label": "Work emails",
+      "value": "Promised by the client",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "question",
+      "to": "broker",
+      "label": "For the licensed broker",
+      "value": "Noor's question",
+      "status": "broker",
+      "muted": true,
+      "lines": []
+     },
+     {
+      "kind": "question",
+      "to": "specialist",
+      "label": "For the specialist",
+      "value": "Noor's question",
+      "status": "open",
+      "muted": true,
+      "lines": []
+     }
+    ]
+   },
+   "after": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "done",
+      "line": "6 of 6 facts in. The audit call was held Nov 17."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "5 of 5 facts in. Waiting on the signed letter."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document."
+     }
+    ],
+    "progress": 1,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call was held Nov 17.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "Held Nov 17",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "5 of 5 facts in. Waiting on the signed letter.",
+      "rows": [
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Nikhil",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "CEO",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Not back yet",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document.",
+      "rows": [
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not sure",
+        "under": "Client reply · Day 1",
+        "status": "open",
+        "msg": "M4",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Every two weeks",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, CO",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         6
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "setup.work_emails",
+      "label": "Work emails",
+      "value": "Promised by the client",
+      "status": "open",
+      "lines": [],
+      "chip": false
+     },
+     {
+      "kind": "question",
+      "to": "broker",
+      "label": "For the licensed broker",
+      "value": "Noor's question",
+      "status": "broker",
+      "muted": true,
+      "lines": []
+     },
+     {
+      "kind": "question",
+      "to": "specialist",
+      "label": "For the specialist",
+      "value": "Noor's question",
+      "status": "open",
+      "muted": true,
+      "lines": []
+     }
+    ]
+   },
+   "source": {
+    "head": "DRAFT · TO NIKHIL · CC NOOR",
+    "from": "Lucy",
+    "sub": "Specialist",
+    "subject": "RE: KICKING OFF BENEFITS",
+    "lines": [
+     {
+      "text": "Hi Nikhil and Noor,",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Thanks for the reply and the call.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "I'll watch for Hana Diaz's work email once it's set up.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Noor, I've passed your plan question to the licensed broker on your account, who will answer you directly.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "I'll get back to you separately on your other question.",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Best,",
+      "tint": null,
+      "muted": false
+     },
+     {
+      "text": "Lucy",
+      "tint": null,
+      "muted": false
+     }
+    ],
+    "attachments": []
+   },
+   "panel": "Follow-up, written by code",
+   "problem": [
+    "Nothing new to ask. Watches for 1 thing the client promised."
+   ],
+   "feeds": [
+    3
+   ]
+  },
+  {
+   "step": 8,
+   "type": "message",
+   "date": "2026-11-19T11:20",
+   "msg": "M6",
+   "before": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "done",
+      "line": "6 of 6 facts in. The audit call was held Nov 17."
+     },
+     {
+      "n": 2,
+      "status": "open",
+      "line": "5 of 5 facts in. The letter came back signed. Waiting for approval."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document."
+     }
+    ],
+    "progress": 1,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call was held Nov 17.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "Held Nov 17",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "5 of 5 facts in. The letter came back signed. Waiting for approval.",
+      "rows": [
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Nikhil Sato",
+        "under": "Signed letter · Day 3",
+        "status": "ring",
+        "msg": "M6",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "CEO",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Signed Nov 19 by Nikhil Sato",
+        "under": "Signed letter · Day 3",
+        "status": "ring",
+        "msg": "M6",
+        "lines": [
+         1,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document.",
+      "rows": [
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not sure",
+        "under": "Client reply · Day 1",
+        "status": "open",
+        "msg": "M4",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Every two weeks",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, CO",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         6
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "bor.signer_name",
+      "label": "Signer",
+      "value": "Nikhil Sato",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       2
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.signed_letter",
+      "label": "Signed letter",
+      "value": "Signed Nov 19 by Nikhil Sato",
+      "was": null,
+      "status": "ring",
+      "lines": [
+       1,
+       2
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "after": {
+    "tracker": [
+     {
+      "n": 1,
+      "status": "done",
+      "line": "6 of 6 facts in. The audit call was held Nov 17."
+     },
+     {
+      "n": 2,
+      "status": "done",
+      "line": "5 of 5 facts in. The letter came back signed Nov 19."
+     },
+     {
+      "n": 3,
+      "status": "open",
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email."
+     },
+     {
+      "n": 4,
+      "status": "open",
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document."
+     }
+    ],
+    "progress": 2,
+    "stage_views": [
+     {
+      "n": 1,
+      "line": "6 of 6 facts in. The audit call was held Nov 17.",
+      "rows": [
+       {
+        "fid": "audit.w2_count",
+        "label": "W-2 employees",
+        "value": "14, plus 2 starting Dec 1",
+        "under": "Counted from the team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.employee_list",
+        "label": "Team list",
+        "value": "16 W-2, 1 contractor",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21
+        ]
+       },
+       {
+        "fid": "audit.carrier",
+        "label": "Medical carrier",
+        "value": "Sablecrest",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "audit.renewal_date",
+        "label": "Renewal date",
+        "value": "Feb 1, 2027",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.renewal_notice",
+        "label": "Renewal notice",
+        "value": "Received, dated Nov 2",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         8
+        ]
+       },
+       {
+        "fid": "audit.census",
+        "label": "Census file",
+        "value": "Received",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "audit.call_held",
+        "label": "Audit call",
+        "value": "Held Nov 17",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "line": "5 of 5 facts in. The letter came back signed Nov 19.",
+      "rows": [
+       {
+        "fid": "bor.legal_name",
+        "label": "Legal name",
+        "value": "QUILLMONT LABS INC",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         7
+        ]
+       },
+       {
+        "fid": "bor.group_numbers",
+        "label": "Group numbers",
+        "value": "Medical •••• 2276, Dental •••• 8830",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         9,
+         10
+        ]
+       },
+       {
+        "fid": "bor.current_broker",
+        "label": "Current broker",
+        "value": "Fernhollow Benefits",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         13
+        ]
+       },
+       {
+        "fid": "bor.signer_name",
+        "label": "Signer",
+        "value": "Nikhil Sato",
+        "under": "Signed letter · Day 3",
+        "status": "done",
+        "msg": "M6",
+        "lines": [
+         2
+        ]
+       },
+       {
+        "fid": "bor.signer_title",
+        "label": "Signer's title",
+        "value": "CEO",
+        "under": "Call notes · Day 1",
+        "status": "done",
+        "msg": "M5",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "bor.signed_letter",
+        "label": "Signed letter",
+        "value": "Signed Nov 19 by Nikhil Sato",
+        "under": "Signed letter · Day 3",
+        "status": "done",
+        "msg": "M6",
+        "lines": [
+         1,
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "line": "2 of 3 facts in. Waiting on the client for 1 work email.",
+      "rows": [
+       {
+        "fid": "setup.work_emails",
+        "label": "Work emails",
+        "value": "15 of 16 W-2",
+        "under": "Team list · Day 0",
+        "status": "open",
+        "msg": "M3",
+        "lines": [
+         19
+        ]
+       },
+       {
+        "fid": "setup.start_dates",
+        "label": "Start dates",
+        "value": "Dec 1",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         19,
+         20
+        ]
+       },
+       {
+        "fid": "setup.waiting_period",
+        "label": "New-hire wait",
+        "value": "First of month after 30 days",
+        "under": "Renewal notice · Day 0",
+        "status": "done",
+        "msg": "M2",
+        "lines": [
+         11
+        ]
+       },
+       {
+        "fid": "setup.carriers_confirm",
+        "label": "Carrier setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "line": "5 of 6 facts in. The client isn't sure about the Section 125 document.",
+      "rows": [
+       {
+        "fid": "payroll.section125",
+        "label": "Section 125 doc",
+        "value": "Not sure",
+        "under": "Client reply · Day 1",
+        "status": "open",
+        "msg": "M4",
+        "lines": [
+         4
+        ]
+       },
+       {
+        "fid": "payroll.tool",
+        "label": "Payroll tool",
+        "value": "Gusto",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_name",
+        "label": "Runs payroll",
+        "value": "Noor",
+        "under": "Kickoff email · Day 0",
+        "status": "done",
+        "msg": "M1",
+        "lines": [
+         5
+        ]
+       },
+       {
+        "fid": "payroll.admin_email",
+        "label": "Payroll email",
+        "value": "noor@quillmont.example",
+        "under": "Team list · Day 0",
+        "status": "done",
+        "msg": "M3",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.schedule",
+        "label": "Pay schedule",
+        "value": "Every two weeks",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         3
+        ]
+       },
+       {
+        "fid": "payroll.work_states",
+        "label": "Work states",
+        "value": "CA, AZ, CO",
+        "under": "Client reply · Day 1",
+        "status": "done",
+        "msg": "M4",
+        "lines": [
+         6
+        ]
+       },
+       {
+        "fid": "payroll.connected",
+        "label": "Payroll setup",
+        "value": "Not in these messages",
+        "under": "",
+        "status": "pending",
+        "msg": null,
+        "lines": []
+       }
+      ]
+     }
+    ],
+    "rows": [
+     {
+      "kind": "fact",
+      "fid": "bor.signer_name",
+      "label": "Signer",
+      "value": "Nikhil Sato",
+      "was": null,
+      "status": "done",
+      "lines": [
+       2
+      ],
+      "chip": true
+     },
+     {
+      "kind": "fact",
+      "fid": "bor.signed_letter",
+      "label": "Signed letter",
+      "value": "Signed Nov 19 by Nikhil Sato",
+      "was": null,
+      "status": "done",
+      "lines": [
+       1,
+       2
+      ],
+      "chip": true
+     }
+    ]
+   },
+   "source": {
+    "head": "EMAIL · THU NOV 19, 11:20 AM",
+    "from": "Signing service",
+    "sub": "to you",
+    "subject": "COMPLETED: BROKER OF RECORD LETTER",
+    "lines": [
+     {
+      "text": "All parties have signed.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "Signed by Nikhil Sato on Nov 19, 2026.",
+      "tint": "fact",
+      "muted": false
+     },
+     {
+      "text": "The signed copy is attached.",
+      "tint": null,
+      "muted": false
+     }
+    ],
+    "attachments": [
+     "BOR-letter-signed.pdf"
+    ]
+   },
+   "panel": "Facts found",
+   "problem": [
+    "The signed letter is in."
+   ],
+   "feeds": [
+    2
+   ]
+  }
+ ],
+ "standin": false,
+ "words": {
+  "progress": "{n} / 4"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "fingerprint": "37e31f6f7064128b",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.tool",
+    "value": "Deel",
+    "line": 9,
+    "quote": "we're on Deel and I run it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 9,
+    "quote": "twice a month (15th and last day of the month)",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Isidore Pengelly",
+    "line": 9,
+    "quote": "we're on Deel and I run it",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "ops@brindlecove.example",
+    "line": 10,
+    "quote": "Send anything payroll related to ops@brindlecove.example, it comes straight to me.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 11,
+    "quote": "Section 125: yes, we've got the plan doc, copy attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 6,
+    "quote": "Agathe Moravec     Oakland    W-2    agathe@brindlecove.example",
+    "sure": false,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Agathe Moravec",
+    "type": "w2",
+    "email": "agathe@brindlecove.example"
+   },
+   {
+    "line": 7,
+    "name": "Isidore Pengelly",
+    "type": "w2",
+    "email": "isidore@brindlecove.example"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "fingerprint": "2b895a9b49b53e7f",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "18",
+    "line": 2,
+    "quote": "We're 18 W-2s now, I think.",
+    "sure": false,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 4,
+    "quote": "Can we drop vision if hardly anyone uses it?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

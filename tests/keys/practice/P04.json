@@ -1,0 +1,140 @@
+{
+  "client": "P04",
+  "messages": {
+    "M1": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 5, "text": "9 W-2 employees", "value": 9, "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 6, "text": "Bay Area", "value": "CA", "sure": true, "kind": "new"},
+        {"fact": "payroll.work_states", "line": 6, "text": "Utah", "value": "UT", "sure": true, "kind": "new"},
+        {"fact": "audit.carrier", "line": 7, "text": "Penwarren", "value": "Penwarren", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 7, "text": "4/1/27", "value": "2027-04-01", "sure": true, "kind": "new"},
+        {"fact": "payroll.tool", "line": 8, "text": "Deel", "value": "Deel", "sure": true, "kind": "new"},
+        {"fact": "payroll.schedule", "line": 8, "text": "every other Friday", "value": "every two weeks", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_name", "line": 8, "text": "Ludovic Rautio", "value": "Ludovic Rautio", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {"fact": "audit.renewal_notice", "line": 9, "text": "2027 renewal notice", "value": "received", "sure": true, "kind": "new", "date": "2026-10-01"},
+        {"fact": "bor.legal_name", "line": 16, "text": "Brackenlow Robotics, Inc.", "value": "Brackenlow Robotics, Inc.", "sure": true, "kind": "new"},
+        {"fact": "audit.carrier", "line": 17, "text": "Penwarren Health Plans", "value": "Penwarren Health Plans", "sure": true, "kind": "same"},
+        {"fact": "bor.group_numbers", "line": 18, "text": "Medical group number: PW4417093", "value": "medical:PW4417093", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 19, "text": "04/01/2027", "value": "2027-04-01", "sure": true, "kind": "same"},
+        {"fact": "setup.waiting_period", "line": 20, "text": "first of the month following 30 days of employment", "value": "first of month after 30 days", "sure": true, "kind": "new"},
+        {"fact": "bor.current_broker", "line": 28, "text": "Tullwood Benefits Group", "value": "Tullwood Benefits Group", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 4, "text": "8 W-2", "value": 8, "sure": true, "kind": "correction"},
+        {"fact": "bor.signer_name", "line": 16, "text": "Henrike Draycott", "value": "Henrike Draycott", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_title", "line": 16, "text": "CEO", "value": "CEO", "sure": true, "kind": "new"}
+      ],
+      "employees": [
+        {"line": 7, "name": "Henrike Draycott", "state": "CA", "type": "w2", "start_date": null, "email": "henrike@brackenlow.example"},
+        {"line": 8, "name": "Ludovic Rautio", "state": "CA", "type": "w2", "start_date": null, "email": "ludovic@brackenlow.example"},
+        {"line": 9, "name": "Zofia Ainsworth", "state": "CA", "type": "w2", "start_date": null, "email": "zofia@brackenlow.example"},
+        {"line": 10, "name": "Emrys Nakagawa", "state": "CA", "type": "w2", "start_date": null, "email": "emrys@brackenlow.example"},
+        {"line": 11, "name": "Anouk Ebbesen", "state": "CA", "type": "w2", "start_date": null, "email": "anouk@brackenlow.example"},
+        {"line": 12, "name": "Aurelio Mazur", "state": "CA", "type": "w2", "start_date": null, "email": "aurelio@brackenlow.example"},
+        {"line": 13, "name": "Isaura Delacourt", "state": "UT", "type": "w2", "start_date": null, "email": "isaura@brackenlow.example"},
+        {"line": 14, "name": "Ottavio Tremblay", "state": "UT", "type": "w2", "start_date": null, "email": null}
+      ],
+      "questions": [],
+      "answers": [
+        {"request": "R1", "ask": "employee_list", "status": "answered", "line": 3},
+        {"request": "R1", "ask": "signer", "status": "answered", "line": 16},
+        {"request": "R1", "ask": "census", "status": "promised", "line": 17}
+      ]
+    },
+    "M4": {
+      "facts": [
+        {"fact": "audit.census", "line": 3, "text": "census from Tullwood is attached", "value": "received", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_email", "line": 5, "text": "payroll@brackenlow.example", "value": "payroll@brackenlow.example", "sure": true, "kind": "new"},
+        {"fact": "payroll.schedule", "line": 8, "text": "twice a month", "value": "twice a month", "sure": true, "kind": "correction"}
+      ],
+      "employees": [
+        {"line": 4, "name": "Ottavio Tremblay", "email": "ottavio@brackenlow.example"}
+      ],
+      "questions": [],
+      "answers": [
+        {"request": "R2", "ask": "census", "status": "answered", "line": 3},
+        {"request": "R2", "ask": "work_emails", "status": "answered", "line": 4},
+        {"request": "R2", "ask": "admin_email", "status": "answered", "line": 5},
+        {"request": "R2", "ask": "section125", "status": "promised", "line": 10}
+      ]
+    },
+    "M5": {
+      "facts": [
+        {"fact": "audit.call_held", "line": 3, "text": "walked them both through the cost audit", "value": "held", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [
+        {"line": 5, "text": "once I sign, do you let Tullwood know or is that on us?", "kind": "setup"}
+      ],
+      "answers": []
+    },
+    "M6": {
+      "facts": [
+        {"fact": "bor.signed_letter", "line": 2, "text": "Signed by Henrike Draycott", "value": "received", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_name", "line": 2, "text": "Henrike Draycott", "value": "Henrike Draycott", "sure": true, "kind": "same"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M2",
+      "asks": [
+        {"group": "employee_list"},
+        {"group": "census"},
+        {"group": "signer"},
+        {"group": "admin_email"},
+        {"group": "section125"}
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M3",
+      "asks": [
+        {"group": "census"},
+        {"group": "work_emails", "names": ["Ottavio Tremblay"]},
+        {"group": "admin_email"},
+        {"group": "section125"}
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M4",
+      "asks": [
+        {"group": "section125"}
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {"case": "missing", "fact": "payroll.section125", "message": null},
+    {"case": "corrected", "fact": "payroll.schedule", "message": "M4"},
+    {"case": "corrected", "fact": "audit.w2_count", "message": "M3"},
+    {"case": "setup_question", "fact": null, "message": "M5"},
+    {"case": "fact_elsewhere", "fact": "bor.current_broker", "message": "M2"},
+    {"case": "decoy:notice_date", "fact": "audit.renewal_date", "message": "M2"}
+  ]
+}

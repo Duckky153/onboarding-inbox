@@ -1,0 +1,79 @@
+{
+ "fingerprint": "05171fddc1efa2f6",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 5,
+    "quote": "census from Velstrand is attached",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@tamberlo.example",
+    "line": 7,
+    "quote": "payroll@tamberlo.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan doc",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "census from Velstrand is attached"
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "census from Velstrand is attached"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "payroll@tamberlo.example"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "payroll@tamberlo.example"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan doc"
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan doc"
+   },
+   {
+    "request": "F2.3",
+    "status": "promised",
+    "line": 9,
+    "quote": "Briallen and Florizel get their work emails once they start, I'll send them over then"
+   }
+  ]
+ }
+}

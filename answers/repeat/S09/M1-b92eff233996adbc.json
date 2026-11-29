@@ -1,0 +1,95 @@
+{
+ "fingerprint": "b92eff233996adbc",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "3",
+    "line": 5,
+    "quote": "3 of us, all W-2",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Verrowell",
+    "line": 7,
+    "quote": "medical only, through Verrowell I think?",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 8,
+    "quote": "renews Feb 1",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Harrowgate Benefit Partners",
+    "line": 9,
+    "quote": "broker right now is Harrowgate Benefit Partners",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 10,
+    "quote": "payroll's on ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Ansgar Quenby",
+    "line": 10,
+    "quote": "Ansgar Quenby runs it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 5,
+    "quote": "office in Los Angeles",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "OR",
+    "line": 6,
+    "quote": "working from Portland since June",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Eulalie",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 5,
+    "name": "Odessa Wrenfield",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 6,
+    "name": "Ansgar",
+    "state": "OR",
+    "type": "w2"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

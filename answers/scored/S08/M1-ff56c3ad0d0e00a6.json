@@ -1,0 +1,90 @@
+{
+ "fingerprint": "ff56c3ad0d0e00a6",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "37",
+    "line": 19,
+    "quote": "37 W-2 on payroll today",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Talliford Health Plans",
+    "line": 22,
+    "quote": "medical only, with Talliford Health Plans",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 23,
+    "quote": "renews 4/1/27",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Dunmarsh Benefits Group",
+    "line": 24,
+    "quote": "current broker is Dunmarsh Benefits Group",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 25,
+    "quote": "payroll runs on Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Jolanta Kilgallen",
+    "line": 25,
+    "quote": "Jolanta Kilgallen handles it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 20,
+    "quote": "everyone works out of the Oakland office",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "MN",
+    "line": 20,
+    "quote": "two in Minneapolis,",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 21,
+    "quote": "one in Raleigh",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 8,
+    "quote": "will our three remote people be covered on this plan in their home states?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

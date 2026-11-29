@@ -1,0 +1,96 @@
+{
+ "fingerprint": "ca0dd703fd87223e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Ottoline Brannagh",
+    "line": 3,
+    "quote": "The signer is Ottoline Brannagh, CEO.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 3,
+    "quote": "The signer is Ottoline Brannagh, CEO.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 5,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 4,
+    "name": "Junia",
+    "email": "junia@velloway.example"
+   },
+   {
+    "line": 7,
+    "name": "Kasimir",
+    "state": "NV"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 4,
+    "quote": "Junia's work email is set up now: junia@velloway.example"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 8,
+    "quote": "there now, so he's Nevada, not Sacramento. His payroll profile was out of date, sorry."
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 10,
+    "quote": "Census and the broker's details are still with Ottoline. She's at a conference through"
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 10,
+    "quote": "Census and the broker's details are still with Ottoline. She's at a conference through"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 10,
+    "quote": "Census and the broker's details are still with Ottoline. She's at a conference through"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 10,
+    "quote": "Census and the broker's details are still with Ottoline. She's at a conference through"
+   }
+  ]
+ }
+}

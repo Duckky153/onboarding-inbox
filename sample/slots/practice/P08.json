@@ -1,0 +1,64 @@
+{
+ "band": "11 to 25",
+ "client": "P08",
+ "set": "practice",
+ "w2_current": 23,
+ "upcoming_hires": 0,
+ "contractors": 0,
+ "states": [
+  "CA"
+ ],
+ "payroll_tool": "ADP",
+ "lines": [
+  "medical"
+ ],
+ "day0": "2026-10-15",
+ "renewal_date": "2027-03-01",
+ "messages": [
+  "kickoff",
+  "team_list",
+  "question",
+  "reply",
+  "call_notes"
+ ],
+ "cases": [
+  {
+   "case": "forwarded_kickoff"
+  },
+  {
+   "case": "missing",
+   "fact": "payroll.admin_email"
+  },
+  {
+   "case": "unsure",
+   "fact": "audit.w2_count"
+  },
+  {
+   "case": "unsure",
+   "fact": "audit.carrier"
+  },
+  {
+   "case": "two_answers",
+   "fact": "payroll.admin_name"
+  },
+  {
+   "case": "advice"
+  },
+  {
+   "case": "setup_question"
+  },
+  {
+   "case": "partial_reply"
+  }
+ ],
+ "decoys": [],
+ "date_formats": [
+  "Mar 1",
+  "03/01/2027",
+  "3/1/27"
+ ],
+ "audit_call": "held",
+ "signed_letter": false,
+ "clean": false,
+ "writer": "claude"
+}

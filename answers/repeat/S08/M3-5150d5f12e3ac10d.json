@@ -1,0 +1,107 @@
+{
+ "fingerprint": "5150d5f12e3ac10d",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Orsolya Vandermeer",
+    "line": 5,
+    "quote": "Orsolya Vandermeer, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "Orsolya Vandermeer, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 7,
+    "quote": "Census attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 11,
+    "quote": "Since we renew Apr 1",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 12,
+    "quote": "Once I sign, how soon can you start working with the carrier on our behalf?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 7,
+    "quote": "Census attached."
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 7,
+    "quote": "Census attached."
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "I'm signing the broker letter: Orsolya Vandermeer, CEO."
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "I'm signing the broker letter: Orsolya Vandermeer, CEO."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F1.1",
+    "status": "promised",
+    "line": 8,
+    "quote": "Jolanta will send the team list early next week."
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 8,
+    "quote": "Jolanta will send the team list early next week."
+   }
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+  "client": "S16",
+  "set": "scored",
+  "note": "Sample data. Every company, person, number and message here is made up.",
+  "company": "Tamberlo Labs",
+  "domain": "tamberlo.example",
+  "day0": "2026-11-04",
+  "contact": "Thisbe Goldthwaite",
+  "specialist": "Lucy",
+  "messages": [
+    {
+      "id": "M1",
+      "kind": "kickoff",
+      "channel": "email",
+      "from_name": "Thisbe Goldthwaite",
+      "from_email": "thisbe@tamberlo.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Dagmara Tisdale"
+      ],
+      "date": "2026-11-04T08:40",
+      "subject": "switching brokers - Tamberlo",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Good to finally get this moving. Quick rundwon before Dagmara sends the paperwork:",
+        "",
+        "- 10 of us on W-2 today, two more people have signed offers, and 2 contractors",
+        "- most of us work out of Sacramento, plus two field techs based in Reno",
+        "- medical only, through Pellard Health, renews the 1st of March",
+        "- payroll is in Deel",
+        "- current broker is Velstrand Benefit Partners. no drama, we've just outgrown them",
+        "",
+        "Dagmara Tisdale (cc'd) does ops for us and has the renewal notice, she'll forward it.",
+        "",
+        "Also, can our Reno techs stay on this plan, or do they need a Nevada one of their own?",
+        "",
+        "Thanks,",
+        "Thisbe"
+      ]
+    },
+    {
+      "id": "M2",
+      "kind": "notice_forward",
+      "channel": "email",
+      "from_name": "Dagmara Tisdale",
+      "from_email": "dagmara@tamberlo.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Thisbe Goldthwaite"
+      ],
+      "date": "2026-11-04T15:12",
+      "subject": "Fwd: Renewal notice for your group plan",
+      "attachments": [
+        "Pellard-renewal-2027-Tamberlo.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Thisbe asked me to pass this along. The full PDF from Pellard is attached as well.",
+        "Since we'll be trading emails: I'm Dagmara Tisdale, I handle ops and payroll here.",
+        "",
+        "Dagmara",
+        "",
+        "---------- Forwarded message ---------",
+        "From: Pellard Health Group Services <groupservices@pellardhealth.example>",
+        "Date: Tue, Oct 27, 2026 at 6:45 AM",
+        "Subject: Renewal notice for your group plan",
+        "",
+        "Notice date: October 27, 2026",
+        "",
+        "Dear Plan Administrator,",
+        "",
+        "Your group's coverage is scheduled to renew. A summary is below.",
+        "",
+        "Employer: Tamberlo Labs, Inc.",
+        "Carrier: Pellard Health",
+        "Line of coverage: Medical (group PH40917726)",
+        "Renewal date: 2027-03-01",
+        "",
+        "Figures for the new plan year are in the attached renewal. Please tell us about any",
+        "changes to your group before the renewal date.",
+        "",
+        "Group Services: 555-0148, weekdays 8 to 5 Pacific",
+        "",
+        "Pellard Health",
+        "Group Services"
+      ]
+    },
+    {
+      "id": "M3",
+      "kind": "team_list",
+      "channel": "email",
+      "from_name": "Dagmara Tisdale",
+      "from_email": "dagmara@tamberlo.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Thisbe Goldthwaite"
+      ],
+      "date": "2026-11-06T10:20",
+      "subject": "team list",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Here's the team list, everyone as of today with both contractors incuded.",
+        "",
+        "name | location | type | work email | start | notes",
+        "Thisbe Goldthwaite | Sacramento | W-2 | thisbe@tamberlo.example |  | CEO, she'll sign the broker letter",
+        "Dagmara Tisdale | Sacramento | W-2 | dagmara@tamberlo.example |  | ops",
+        "Cordelio Rademacher | Sacramento | W-2 | cordelio@tamberlo.example |  |",
+        "Gwenllian Pryce | Davis | W-2 | gwenllian@tamberlo.example |  |",
+        "Quirin Ullmann | Sacramento | W-2 | quirin@tamberlo.example |  |",
+        "Fiametta Yountz | Roseville | W-2 | fiametta@tamberlo.example |  |",
+        "Koenraad Eckhardt | Reno NV | W-2 | koenraad@tamberlo.example |  | field tech",
+        "Zosia Nordahl | Reno NV | W-2 | zosia@tamberlo.example |  | field tech",
+        "Tancredi Pellegrini | Folsom | W-2 | tancredi@tamberlo.example |  |",
+        "Jovita Wainwright | Sacramento | W-2 | jovita@tamberlo.example |  |",
+        "Briallen Dabrowska | Sacramento | W-2 |  | 12/1 | offer signed",
+        "Florizel Trevisan | Carson City NV | W-2 |  | Jan 4 | offer signed",
+        "Valdis Corrigan | Sacramento | contractor | valdis.corrigan@tamberlo.example |  | design",
+        "Eira Blackwood | Las Vegas | 1099 |  |  | firmware",
+        "",
+        "Briallen and Florizel don't have inboxes yet, we set those up in their first week.",
+        "Census: I asked Velstrand for the file they used last renewal, should have it Monday.",
+        "",
+        "Dagmara"
+      ]
+    },
+    {
+      "id": "M4",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Thisbe Goldthwaite",
+      "from_email": "thisbe@tamberlo.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Dagmara Tisdale"
+      ],
+      "date": "2026-11-10T09:05",
+      "subject": "Re: Tamberlo onboarding",
+      "attachments": [
+        "Velstrand-census-spring2026.xlsx",
+        "Tamberlo-Section125-plan.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Dagmara's out today, so I'm picking up a few of these.",
+        "",
+        "- census from Velstrand is attached. Fair warning, its from last spring and a couple",
+        "  of people short (Dagmara's note from then is below)",
+        "- payroll email: payroll@tamberlo.example",
+        "- Section 125: yes, we have a plan doc, attached too",
+        "- Briallen and Florizel get their work emails once they start, I'll send them over then",
+        "",
+        "Thisbe",
+        "",
+        "> On Apr 14, 2026, at 3:51 PM, Dagmara Tisdale <dagmara@tamberlo.example> wrote:",
+        "> Census is filled in and back with Velstrand. They have us at 8 on W-2 for this round."
+      ]
+    },
+    {
+      "id": "M5",
+      "kind": "call_notes",
+      "channel": "call_notes",
+      "from_name": "Lucy",
+      "from_email": "lucy@broker.example",
+      "role": "specialist",
+      "to": "you",
+      "cc": [],
+      "date": "2026-11-12T15:40",
+      "subject": "Call notes - Tamberlo Labs",
+      "attachments": [],
+      "lines": [
+        "Call w/ Thisbe G. + Dagmara T., Thu 11/12, ~30 min",
+        "",
+        "- walked them through the cost audit, using the Pellard renewal + Velstrand census",
+        "- renewal Mar 1, matches the notice",
+        "- T. good to go, BOR letter out for e-signature to her right after the call",
+        "- D. still pulling together the new-hire wait + pay schedule, will email both",
+        "- new hires' work emails to come once they start"
+      ]
+    },
+    {
+      "id": "M6",
+      "kind": "signed_letter",
+      "channel": "esign",
+      "from_name": "Signing service",
+      "from_email": "no-reply@sign.example",
+      "role": "service",
+      "to": "you",
+      "cc": [],
+      "date": "2026-11-13T08:20",
+      "subject": "Completed: Broker of record letter",
+      "attachments": [
+        "BOR-letter-signed.pdf"
+      ],
+      "lines": [
+        "All parties have signed.",
+        "Signed by Thisbe Goldthwaite on Nov 13, 2026.",
+        "The signed copy is attached."
+      ]
+    }
+  ]
+}

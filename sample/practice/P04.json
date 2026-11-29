@@ -1,0 +1,208 @@
+{
+  "client": "P04",
+  "set": "practice",
+  "note": "Sample data. Every company, person, number and message here is made up.",
+  "company": "Brackenlow Robotics",
+  "domain": "brackenlow.example",
+  "day0": "2026-10-06",
+  "contact": "Henrike Draycott",
+  "specialist": "Lucy",
+  "messages": [
+    {
+      "id": "M1",
+      "kind": "kickoff",
+      "channel": "email",
+      "from_name": "Henrike Draycott",
+      "from_email": "henrike@brackenlow.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Ludovic Rautio"
+      ],
+      "date": "2026-10-06T09:22",
+      "subject": "Brackenlow - moving our benefits over",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Got your details from our investor's ops person. Short verison of where we are:",
+        "",
+        "- 9 W-2 employees, everyone full time, no contractors right now",
+        "- mostly Bay Area, plus two people who work remotely from Utah",
+        "- medical only, through Penwarren. renews 4/1/27",
+        "- payroll is Deel, every other Friday. Ludovic Rautio (cc'd) runs it, plus most of ops",
+        "",
+        "Our current broker has been slow to answer anything since spring, and I'd rather not go",
+        "into another renewal like that. Ideally you're fully set up well before the 1st.",
+        "",
+        "Ludovic has the renewal email from them and will forward it this afternoon.",
+        "",
+        "Thanks,",
+        "Henrike"
+      ]
+    },
+    {
+      "id": "M2",
+      "kind": "notice_forward",
+      "channel": "email",
+      "from_name": "Ludovic Rautio",
+      "from_email": "ludovic@brackenlow.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Henrike Draycott"
+      ],
+      "date": "2026-10-06T14:38",
+      "subject": "Fwd: Brackenlow Robotics - 2027 renewal notice",
+      "attachments": [
+        "Penwarren-renewal-2027-Brackenlow.pdf"
+      ],
+      "lines": [
+        "Hi Lucy, forwarding what our broker sent last week. Full renewal PDF is attached.",
+        "Happy to dig up anything else you need from our side.",
+        "",
+        "Ludovic",
+        "",
+        "---------- Forwarded message ---------",
+        "From: Wynona Brisco <wynona@tullwood.example>",
+        "Date: Thu, Oct 1, 2026 at 10:02 AM",
+        "Subject: Brackenlow Robotics - 2027 renewal notice",
+        "",
+        "Hi Ludovic,",
+        "",
+        "Your group's renewal summary is below, and the full renewal is attached.",
+        "",
+        "Notice date: 10/01/2026",
+        "Employer: Brackenlow Robotics, Inc.",
+        "Carrier: Penwarren Health Plans",
+        "Medical group number: PW4417093",
+        "Renewal effective: 04/01/2027",
+        "New employees eligible: first of the month following 30 days of employment",
+        "",
+        "New figures and any plan changes for 2027 are in the attached renewal. Please let me",
+        "know if anything about your group has changed.",
+        "",
+        "Thanks,",
+        "Wynona Brisco",
+        "Account Executive",
+        "Tullwood Benefits Group",
+        "555-0171"
+      ]
+    },
+    {
+      "id": "M3",
+      "kind": "team_list",
+      "channel": "email",
+      "from_name": "Ludovic Rautio",
+      "from_email": "ludovic@brackenlow.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Henrike Draycott"
+      ],
+      "date": "2026-10-08T11:05",
+      "subject": "Re: Brackenlow onboarding",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Team list below, exported from payroll this mornign. One fix: Henrike's email said 9,",
+        "but we're 8 W-2 now, not 9. Dagny Quennell left on 9/30 and isn't on here.",
+        "",
+        "name - email - type - where",
+        "Henrike Draycott - henrike@brackenlow.example - W2 - Oakland",
+        "Ludovic Rautio - ludovic@brackenlow.example - W2 - Oakland",
+        "Zofia Ainsworth - zofia@brackenlow.example - W2 - Berkeley",
+        "Emrys Nakagawa - emrys@brackenlow.example - W2 - SF",
+        "Anouk Ebbesen - anouk@brackenlow.example - W2 - Oakland",
+        "Aurelio Mazur - aurelio@brackenlow.example - W2 - San Jose",
+        "Isaura Delacourt - isaura@brackenlow.example - W2 - Salt Lake City",
+        "Ottavio Tremblay -  - W2 - Park City, UT",
+        "",
+        "BOR letter: the signer is Henrike Draycott, CEO.",
+        "Census, I've asked Wynona at Tullwood for the file they used for us. I'll pass it along",
+        "once she sends it.",
+        "",
+        "Ludovic"
+      ]
+    },
+    {
+      "id": "M4",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Ludovic Rautio",
+      "from_email": "ludovic@brackenlow.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Henrike Draycott"
+      ],
+      "date": "2026-10-13T10:47",
+      "subject": "Re: Brackenlow onboarding",
+      "attachments": [
+        "Brackenlow-census-Tullwood.xlsx"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Wynona came through, the census from Tullwood is attached.",
+        "Ottavio's work email is ottavio@brackenlow.example, IT hadn't finished setting him up.",
+        "For payroll, please use payroll@brackenlow.example. It goes to me and Henrike both.",
+        "",
+        "And a correction on pay schedule, since Henrike's note below is out of date: we stopped",
+        "doing every other Friday in July. It's twice a month now, the 15th and the last day.",
+        "",
+        "Section 125 doc: that's with our CPA, I've emailed her and will send you what she says",
+        "by Friday.",
+        "",
+        "Ludovic",
+        "",
+        "On Tue, Oct 6, 2026 at 9:22 AM Henrike Draycott wrote:",
+        "> - payroll is Deel, every other Friday. Ludovic Rautio (cc'd) runs it, plus most of ops"
+      ]
+    },
+    {
+      "id": "M5",
+      "kind": "call_notes",
+      "channel": "call_notes",
+      "from_name": "Lucy",
+      "from_email": "lucy@broker.example",
+      "role": "specialist",
+      "to": "you",
+      "cc": [],
+      "date": "2026-10-14T15:30",
+      "subject": "Call notes - Brackenlow Robotics",
+      "attachments": [],
+      "lines": [
+        "Call w/ Henrike D. + Ludovic R., Wed 10/14, ~35 min",
+        "",
+        "- walked them both through the cost audit, Tullwood's renewal PDF as the starting point",
+        "- H. good to go. BOR letter out for e-signature to Henrike right after we hung up",
+        "- Henrike asked: \"once I sign, do you let Tullwood know or is that on us?\"",
+        "- told her I'd confirm the handoff steps by email tmrw",
+        "- S125 doc still open, L. waiting to hear from their CPA",
+        "- nothing else outstanding from them rn"
+      ]
+    },
+    {
+      "id": "M6",
+      "kind": "signed_letter",
+      "channel": "esign",
+      "from_name": "Signing service",
+      "from_email": "no-reply@sign.example",
+      "role": "service",
+      "to": "you",
+      "cc": [],
+      "date": "2026-10-15T08:12",
+      "subject": "Completed: Broker of record letter",
+      "attachments": [
+        "BOR-letter-signed.pdf"
+      ],
+      "lines": [
+        "All parties have signed.",
+        "Signed by Henrike Draycott on Oct 15, 2026.",
+        "The signed copy is attached."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+ "fingerprint": "341ef3aa0258bfef",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.admin_name",
+    "value": "Radka Dobrava",
+    "line": 1,
+    "quote": "Radka Dobrava here - I run payroll and people ops at Pellowmark.",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@pellowmark.example",
+    "line": 35,
+    "quote": "payroll@pellowmark.example, I check it daily.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 34,
+    "quote": "We run payroll every other Friday.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "MN",
+    "line": 23,
+    "quote": "St Paul MN",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Ysolde Ferreday",
+    "type": "w2",
+    "email": "ysolde@pellowmark.example"
+   },
+   {
+    "line": 7,
+    "name": "Pascoe Lusk",
+    "type": "w2",
+    "email": "pascoe@pellowmark.example"
+   },
+   {
+    "line": 8,
+    "name": "Radka Dobrava",
+    "type": "w2",
+    "email": "radka@pellowmark.example"
+   },
+   {
+    "line": 9,
+    "name": "Priyanka Venn",
+    "type": "w2",
+    "email": "priyanka@pellowmark.example"
+   },
+   {
+    "line": 10,
+    "name": "Caius Nettlefold",
+    "type": "w2",
+    "email": "caius@pellowmark.example"
+   },
+   {
+    "line": 11,
+    "name": "Eluned Kimura",
+    "type": "w2",
+    "email": "eluned@pellowmark.example"
+   },
+   {
+    "line": 12,
+    "name": "Ozias Bramwell",
+    "type": "w2",
+    "email": "ozias@pellowmark.example"
+   },
+   {
+    "line": 13,
+    "name": "Lavinia Ormsby",
+    "type": "w2",
+    "email": "lavinia@pellowmark.example"
+   },
+   {
+    "line": 14,
+    "name": "Benedek Horvath",
+    "type": "w2",
+    "email": "benedek@pellowmark.example"
+   },
+   {
+    "line": 15,
+    "name": "Yusra Nasser",
+    "type": "w2",
+    "email": "yusra@pellowmark.example"
+   },
+   {
+    "line": 16,
+    "name": "Torvald Sundqvist",
+    "type": "w2",
+    "email": "torvald@pellowmark.example"
+   },
+   {
+    "line": 17,
+    "name": "Florentin Gauthier",
+    "type": "w2",
+    "email": "florentin@pellowmark.example"
+   },
+   {
+    "line": 18,
+    "name": "Esmeralda Ibarra",
+    "type": "w2",
+    "email": "esmeralda@pellowmark.example"
+   },
+   {
+    "line": 19,
+    "name": "Magnhild Tuominen",
+    "type": "w2",
+    "email": "magnhild@pellowmark.example"
+   },
+   {
+    "line": 20,
+    "name": "Kolya Lefebvre",
+    "type": "w2",
+    "email": "kolya@pellowmark.example"
+   },
+   {
+    "line": 21,
+    "name": "Jolanda Pilbeam",
+    "type": "w2",
+    "email": "jolanda@pellowmark.example"
+   },
+   {
+    "line": 22,
+    "name": "Idris Thakkar",
+    "type": "w2",
+    "email": "idris@pellowmark.example"
+   },
+   {
+    "line": 23,
+    "name": "Kristof Wojcik",
+    "state": "MN",
+    "type": "w2",
+    "email": "kristof@pellowmark.example"
+   },
+   {
+    "line": 24,
+    "name": "Saskia Rattray",
+    "type": "w2",
+    "email": "saskia@pellowmark.example"
+   },
+   {
+    "line": 25,
+    "name": "Cosimo Desrosiers",
+    "type": "w2",
+    "email": "cosimo@pellowmark.example"
+   },
+   {
+    "line": 26,
+    "name": "Mireya Boateng",
+    "type": "w2",
+    "email": "mireya@pellowmark.example"
+   },
+   {
+    "line": 27,
+    "name": "Romilly Asante",
+    "type": "w2",
+    "email": "romilly@pellowmark.example"
+   },
+   {
+    "line": 28,
+    "name": "Nils Halvorsrud",
+    "state": "MN",
+    "type": "w2",
+    "email": "nils@pellowmark.example"
+   },
+   {
+    "line": 29,
+    "name": "Sigrid Venables",
+    "type": "w2"
+   },
+   {
+    "line": 30,
+    "name": "Umberto Cardew",
+    "type": "w2",
+    "email": "umberto@pellowmark.example"
+   },
+   {
+    "line": 31,
+    "name": "Imke Mabry",
+    "type": "contractor",
+    "email": "imke.mabry@pellowmark.example"
+   },
+   {
+    "line": 32,
+    "name": "Joris Kittredge",
+    "state": "MN",
+    "type": "contractor"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 2,
+    "quote": "Pascoe asked me to send the team list."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 2,
+    "quote": "Pascoe asked me to send the team list."
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 35,
+    "quote": "payroll@pellowmark.example, I check it daily."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 35,
+    "quote": "payroll@pellowmark.example, I check it daily."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 34,
+    "quote": "We run payroll every other Friday."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 34,
+    "quote": "We run payroll every other Friday."
+   }
+  ]
+ }
+}

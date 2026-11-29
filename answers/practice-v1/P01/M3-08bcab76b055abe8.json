@@ -1,0 +1,69 @@
+{
+ "fingerprint": "08bcab76b055abe8",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Mireille Quarshie",
+    "line": 4,
+    "quote": "Mireille Quarshie is signing the BOR letter",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 4,
+    "quote": "she's our CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 3,
+    "quote": "Census is attached",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 6,
+    "quote": "Section 125 doc: not sure, honestly.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 3,
+    "quote": "Census is attached"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 4,
+    "quote": "Mireille Quarshie is signing the BOR letter"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 6,
+    "quote": "Section 125 doc: not sure, honestly."
+   },
+   {
+    "request": "F1.5",
+    "status": "promised",
+    "line": 9,
+    "quote": "I'll export the roster with work emails on Monday and send it over then."
+   }
+  ]
+ }
+}

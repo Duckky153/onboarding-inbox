@@ -1,0 +1,55 @@
+{
+ "fingerprint": "0b5544461cde7053",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "2",
+    "line": 5,
+    "quote": "2 W-2 employees total, Isidore and me",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Agathe Moravec",
+    "line": 9,
+    "quote": "signer is me, Agathe Moravec, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 9,
+    "quote": "signer is me, Agathe Moravec, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Isidore Pengelly",
+    "line": 6,
+    "quote": "Isidore Pengelly (cc'd) runs payroll",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Isidore",
+    "type": "w2"
+   },
+   {
+    "line": 5,
+    "name": "Agathe",
+    "type": "w2"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

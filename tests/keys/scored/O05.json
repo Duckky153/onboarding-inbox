@@ -1,0 +1,553 @@
+{
+ "client": "O05",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "payroll.work_states",
+     "line": 2,
+     "text": "Oakland",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.w2_count",
+     "line": 2,
+     "text": "18 W-2s",
+     "value": 18,
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 3,
+     "text": "Wendlecroft Health",
+     "value": "Wendlecroft Health",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 3,
+     "text": "Brindle Benefits",
+     "value": "Brindle Benefits",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 4,
+     "text": "Can we move the plans before renewal?",
+     "kind": "setup"
+    },
+    {
+     "line": 5,
+     "text": "switch to a plan with a smaller deductible?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_notice",
+     "line": 4,
+     "text": "renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-09-15"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 6,
+     "text": "Cinderwake Labs, Inc.",
+     "value": "Cinderwake Labs, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 6,
+     "text": "Wendlecroft Health",
+     "value": "Wendlecroft Health",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 6,
+     "line_end": 7,
+     "text": "medical, group number CWKMED7821",
+     "value": "medical:CWKMED7821",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 7,
+     "line_end": 8,
+     "text": "dental, group number CWKDENT4918",
+     "value": "dental:CWKDENT4918",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 8,
+     "text": "December 1, 2026",
+     "value": "2026-12-01",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 9,
+     "text": "the first of the month after hire",
+     "value": "first of month after hire",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "audit.census",
+     "line": 1,
+     "text": "census file",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 3,
+     "name": "Liesl Solano",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "liesl@cinderwake.example"
+    },
+    {
+     "line": 4,
+     "name": "Niko Tamm",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "niko@cinderwake.example"
+    },
+    {
+     "line": 5,
+     "name": "Idun Venn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "idun@cinderwake.example"
+    },
+    {
+     "line": 6,
+     "name": "Oren Pike",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "oren@cinderwake.example"
+    },
+    {
+     "line": 7,
+     "name": "Paz Rill",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "paz@cinderwake.example"
+    },
+    {
+     "line": 8,
+     "name": "Ivo Marr",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ivo@cinderwake.example"
+    },
+    {
+     "line": 9,
+     "name": "Sela Quill",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "sela@cinderwake.example"
+    },
+    {
+     "line": 10,
+     "name": "Bodil Oakes",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "bodil@cinderwake.example"
+    },
+    {
+     "line": 11,
+     "name": "Uma Vale",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "uma@cinderwake.example"
+    },
+    {
+     "line": 12,
+     "name": "Jori Flint",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "jori@cinderwake.example"
+    },
+    {
+     "line": 13,
+     "name": "Lena Paju",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "lena@cinderwake.example"
+    },
+    {
+     "line": 14,
+     "name": "Cato Wynn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "cato@cinderwake.example"
+    },
+    {
+     "line": 15,
+     "name": "Eris Lehto",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "eris@cinderwake.example"
+    },
+    {
+     "line": 16,
+     "name": "Fenn Orlo",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "fenn@cinderwake.example"
+    },
+    {
+     "line": 17,
+     "name": "Henni Jarvi",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "henni@cinderwake.example"
+    },
+    {
+     "line": 18,
+     "name": "Dax Noll",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "dax@cinderwake.example"
+    },
+    {
+     "line": 19,
+     "name": "Lotta Arlow",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "lotta@cinderwake.example"
+    },
+    {
+     "line": 20,
+     "name": "Jonna Rask",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "jonna@cinderwake.example"
+    }
+   ],
+   "questions": [],
+   "answers": []
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "audit.call_held",
+     "line": 1,
+     "text": "Walked Liesl through the cost audit",
+     "value": "held",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 2,
+     "text": "can we keep the current carrier?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "bor.signer_name",
+     "line": 1,
+     "text": "Niko Tamm",
+     "value": "Niko Tamm",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 1,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 2,
+     "text": "Gusto",
+     "value": "Gusto",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 2,
+     "text": "Paz Rill",
+     "value": "Paz Rill",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 3,
+     "text": "paz@cinderwake.example",
+     "value": "paz@cinderwake.example",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 3,
+     "text": "Every two weeks",
+     "value": "every two weeks",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 4,
+     "text": "Not sure",
+     "value": "not sure",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R3",
+     "ask": "signer",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R3",
+     "ask": "payroll_tool",
+     "status": "answered",
+     "line": 2
+    },
+    {
+     "request": "R3",
+     "ask": "admin_name",
+     "status": "answered",
+     "line": 2
+    },
+    {
+     "request": "R3",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R3",
+     "ask": "section125",
+     "status": "answered",
+     "line": 4
+    }
+   ]
+  },
+  "M6": {
+   "facts": [
+    {
+     "fact": "bor.signed_letter",
+     "line": 2,
+     "text": "Signed by Niko Tamm",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 2,
+     "text": "Niko Tamm",
+     "value": "Niko Tamm",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "renewal_date"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": true
+  },
+  {
+   "id": "R2",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "signer"
+    },
+    {
+     "group": "payroll_tool"
+    },
+    {
+     "group": "admin_name"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "s125_not_sure",
+   "fact": "payroll.section125",
+   "message": "M5"
+  },
+  {
+   "case": "decoy:notice_date",
+   "fact": "audit.renewal_date",
+   "message": "M2"
+  },
+  {
+   "case": "decoy:odd_number",
+   "fact": "bor.group_numbers",
+   "message": "M2"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+  "client": "S02",
+  "set": "scored",
+  "note": "Sample data. Every company, person, number and message here is made up.",
+  "company": "Ombrevale Labs",
+  "domain": "ombrevale.example",
+  "day0": "2026-10-01",
+  "contact": "Casimira Tregenza",
+  "specialist": "Lucy",
+  "messages": [
+    {
+      "id": "M1",
+      "kind": "kickoff",
+      "channel": "email",
+      "from_name": "Casimira Tregenza",
+      "from_email": "casimira@ombrevale.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Ninian Strzelecki"
+      ],
+      "date": "2026-10-01T08:34",
+      "subject": "benefits switch - Ombrevale",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Thanks for the intro chat last week. Dumping what I know so you can get rolling, Ninian",
+        "(cc'd) can fill in the gaps:",
+        "",
+        "- 38 W-2 on payroll today, plus one engineer who starts in November",
+        "- most of us are at the Pasadena office, 7 people in our Durham, NC lab",
+        "- medical is with Keswold Health, renews 2/1/27",
+        "- our broker right now is Quarrington Benefits Group",
+        "- payroll is ADP, Ninian Strzelecki runs it (he's head of ops)",
+        "",
+        "Quarrington called last week to say the renewal came in higher than last year.",
+        "Is that normal for a company our size, or should we push back?",
+        "",
+        "If the Series B closes in the spring we'll probaly be closer to 55 people by summer, so",
+        "I'd rather set this up properly now than redo it in six months.",
+        "",
+        "Casimira"
+      ]
+    },
+    {
+      "id": "M2",
+      "kind": "notice_forward",
+      "channel": "email",
+      "from_name": "Ninian Strzelecki",
+      "from_email": "ninian@ombrevale.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Casimira Tregenza"
+      ],
+      "date": "2026-10-05T10:12",
+      "subject": "Fwd: Group renewal notice - 2027 plan year",
+      "attachments": [
+        "Lindenholm-renewal-2027.pdf"
+      ],
+      "lines": [
+        "Lucy,",
+        "",
+        "Renewal notice below, it was sitting in our shared benefits inbox. Full PDF attached.",
+        "",
+        "Ninian",
+        "",
+        "---------- Forwarded message ---------",
+        "From: Lindenholm Health Plans <grouprenewals@lindenholm.example>",
+        "Date: Mon, Sep 21, 2026 at 7:02 AM",
+        "Subject: Group renewal notice - 2027 plan year",
+        "",
+        "Mailing ref: LHP-0921-77406",
+        "",
+        "Ombrevale Labs, Inc.",
+        "Attn: Benefits Administrator",
+        "",
+        "Your group coverage with Lindenholm Health Plans renews on 1 Feb 2027. The lines of",
+        "coverage below continue into the new plan year:",
+        "",
+        "  Medical    group no. LH58830214",
+        "  Vision     group no. LV58830219",
+        "",
+        "The figures for the new plan year are in the attached renewal. Please tell us about any",
+        "changes to your group before the renewal date.",
+        "",
+        "Group Renewals: 555-0142, Monday to Friday, 8 to 5 Pacific",
+        "",
+        "Lindenholm Health Plans",
+        "Group Renewals"
+      ]
+    },
+    {
+      "id": "M3",
+      "kind": "question",
+      "channel": "chat",
+      "from_name": "Leocadio Gallardo",
+      "from_email": "leocadio@ombrevale.example",
+      "role": "client",
+      "to": "you",
+      "cc": [],
+      "date": "2026-10-06T13:47",
+      "subject": "",
+      "attachments": [],
+      "lines": [
+        "hi Lucy, Leocadio Gallardo here, Casimira said to ping you directly. quick one:",
+        "can our folks out east stay on the same medical plan as HQ, or do they need their own?"
+      ]
+    },
+    {
+      "id": "M4",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Ninian Strzelecki",
+      "from_email": "ninian@ombrevale.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Casimira Tregenza"
+      ],
+      "date": "2026-10-08T16:22",
+      "subject": "Re: benefits switch - Ombrevale",
+      "attachments": [],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Some of your list now, the rest to follow:",
+        "",
+        "- BOR letter: Casimira Tregenza signs, she's our CEO.",
+        "- Anything payroll can come to me at ninian@ombrevale.example.",
+        "- New hires: I think coverage starts the first of the month after 60 days, but that's",
+        "  from memory. I'll dig up the plan booklet and confirm.",
+        "- Census: Quarrington still has it. Asked again yesterday, will forward when it lands.",
+        "- Full employee list: the ADP export is a mess, I'll clean it up and send it next week.",
+        "",
+        "Ninian"
+      ]
+    },
+    {
+      "id": "M5",
+      "kind": "reply",
+      "channel": "email",
+      "from_name": "Casimira Tregenza",
+      "from_email": "casimira@ombrevale.example",
+      "role": "client",
+      "to": "you",
+      "cc": [
+        "Ninian Strzelecki"
+      ],
+      "date": "2026-10-13T09:05",
+      "subject": "Re: benefits switch - Ombrevale",
+      "attachments": [
+        "ombrevale-census-2026.xlsx",
+        "Ombrevale-Section125-plan.pdf"
+      ],
+      "lines": [
+        "Hi Lucy,",
+        "",
+        "Catching up on a few of your items while Ninian is traveling this week.",
+        "",
+        "Carrier: it's Lindenholm Health Plans, not Keswold. Keswold was our carrier until 2024",
+        "and I still mix them up. The notice Ninian sent is the right one.",
+        "",
+        "The census from Quarrington is attached, they finaly sent it.",
+        "Section 125: yes, we have one. Our accountant set it up, the plan document is attached.",
+        "",
+        "Ninian still owes you the employee list, he says Friday.",
+        "",
+        "One question from me:",
+        "Do you need the signed BOR letter before the audit walkthrough, or can it come after?",
+        "",
+        "Casimira"
+      ]
+    },
+    {
+      "id": "M6",
+      "kind": "call_notes",
+      "channel": "call_notes",
+      "from_name": "Lucy",
+      "from_email": "lucy@broker.example",
+      "role": "specialist",
+      "to": "you",
+      "cc": [],
+      "date": "2026-10-15T14:40",
+      "subject": "Call notes - Ombrevale Labs",
+      "attachments": [],
+      "lines": [
+        "Call w/ Casimira T. + Ninian S., Thu 10/15, ~35 min",
+        "",
+        "- walked C + N through the cost audit, used the renewal PDF + census as the base",
+        "- C confirmed plan year starts February 1st, matches the notice",
+        "- new-hire wait still open, N hasn't found the plan booklet yet",
+        "- BOR letter: C wants to read it first, goes out for e-sig Mon",
+        "- employee list: N says ADP export Fri",
+        "- didn't get to payroll details, pick up w/ N next week"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+ "client": "O06",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Juniper Current Labs",
+ "domain": "junipercurrent.example",
+ "day0": "2026-09-15",
+ "contact": "Femke Venn",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Femke Venn",
+   "from_email": "femke@junipercurrent.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-15T09:12",
+   "subject": "Benefits handoff",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "We’re a small California startup, 14 W-2 folks I think.",
+    "Currently on group plans with Alderwick Benefits. Moving to you.",
+    "Medical is with Brindle Health, renewal Jan 1, 2027.",
+    "Could you send the BOR letter? I can sign it.",
+    "Also, should we switch to a different medical plan?"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Femke Venn",
+   "from_email": "femke@junipercurrent.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-17T10:05",
+   "subject": "Fwd: Juniper Current Labs renewal",
+   "attachments": [
+    "renewal-oakline.pdf"
+   ],
+   "lines": [
+    "Hi Lucy,",
+    "---------- Forwarded message ---------",
+    "From: Iona Pell <iona@alderwick.example>",
+    "Date: August 20, 2026",
+    "Subject: Juniper Current Labs renewal",
+    "",
+    "Juniper Current Labs, Inc.",
+    "Medical coverage, Brindle Health, group 7KQ4M81",
+    "Dental coverage, group DENT8841",
+    "Vision coverage, group VSN2048",
+    "Your renewal date is January 1, 2027.",
+    "New hires are eligible the first of the month after hire.",
+    "Mailing reference 771204. Service phone 555-0146.",
+    "Regards, Iona Pell, Alderwick Benefits"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "email",
+   "from_name": "Ragna Iri",
+   "from_email": "ragna@junipercurrent.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Femke Venn"
+   ],
+   "date": "2026-09-18T14:20",
+   "subject": "Roster pasted below",
+   "attachments": [
+    "census-sept.xlsx"
+   ],
+   "lines": [
+    "Here’s our list, plus the census file the old broker used:",
+    "Name | state | status | work email",
+    "Femke Venn | Oakland | W-2 | femke@junipercurrent.example",
+    "Ragna Iri | CA | W-2 | ragna@junipercurrent.example",
+    "Nella Sletten | CA | FT | nella@junipercurrent.example",
+    "Pax Orlin | CA | employee | pax@junipercurrent.example",
+    "Tavi Ren | CA | W-2 | tavi@junipercurrent.example",
+    "Uma Fenn | CA | W-2 | uma@junipercurrent.example",
+    "Signe Lunde | CA | W-2 | signe@junipercurrent.example",
+    "Xavi Lorn | CA | W-2 | xavi@junipercurrent.example",
+    "Mette Hakala | CA | W-2 | mette@junipercurrent.example",
+    "Asta Ulvik | CA | W-2 | asta@junipercurrent.example",
+    "Elin Nori | CA | W-2 | elin@junipercurrent.example",
+    "Cato Venn | CA | W-2 | cato@junipercurrent.example",
+    "Dara Quill | CA | W-2 | dara@junipercurrent.example",
+    "Ilka Sorn | CA | W-2 | ilka@junipercurrent.example",
+    "Fia Tveit | CA | W-2 | fia@junipercurrent.example",
+    "Oda Hakala | CA | W-2 | oda@junipercurrent.example",
+    "Ebba Orin | OR | contractor | ebba@junipercurrent.example",
+    "Ivo Marn | CA | 1099 | ivo@junipercurrent.example",
+    "Jori Hakala | CA | W-2 | starts 10/5/26 | jori@junipercurrent.example"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@newharbor.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-21T11:30",
+   "subject": "Call notes",
+   "attachments": [],
+   "lines": [
+    "- Walked Femke and Ragna through the cost audit on the call.",
+    "- Femke asked, “Does the medical plan cover a therapist?”",
+    "- BOR letter sent for e-signature."
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Femke Venn",
+   "from_email": "femke@junipercurrent.example",
+   "role": "client",
+   "to": "you",
+   "cc": [
+    "Ragna Iri"
+   ],
+   "date": "2026-09-22T08:45",
+   "subject": "Re: setup details",
+   "attachments": [],
+   "lines": [
+    "Thanks, the company legal name is Juniper Current Labs, Inc.",
+    "Rell Sato, our founder, will sign; title is Chief Executive Officer.",
+    "I’ll find the Section 125 document and send it later.",
+    "For the wait, not sure yet.",
+    "Ragna runs payroll."
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "question",
+   "channel": "chat",
+   "from_name": "Ragna Iri",
+   "from_email": "ragna@junipercurrent.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-23T15:10",
+   "subject": "Quick one",
+   "attachments": [],
+   "lines": [
+    "We use Gusto; I run payroll. Pay is every other Friday.",
+    "Can contractors join the medical plan?"
+   ]
+  }
+ ]
+}

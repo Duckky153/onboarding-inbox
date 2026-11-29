@@ -1,0 +1,131 @@
+{
+ "fingerprint": "2fe83a2654b74a0b",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "payroll.tool",
+    "value": "Rippling",
+    "line": 1,
+    "quote": "Payroll is Rippling.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Arvid Rill",
+    "line": 1,
+    "quote": "I run it, Arvid Rill,",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "arvid@juniperkite.example",
+    "line": 2,
+    "quote": "arvid@juniperkite.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 2,
+    "quote": "We pay every other Friday.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 3,
+    "quote": "Section 125 doc? not sure.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 3,
+    "quote": "Would a new hire be covered",
+    "kind": "advice"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 1,
+    "quote": "Payroll is Rippling."
+   },
+   {
+    "request": "F1.12",
+    "status": "answered",
+    "line": 1,
+    "quote": "I run it, Arvid Rill,"
+   },
+   {
+    "request": "F1.13",
+    "status": "answered",
+    "line": 2,
+    "quote": "We pay every other Friday."
+   },
+   {
+    "request": "F1.14",
+    "status": "answered",
+    "line": 3,
+    "quote": "Section 125 doc? not sure."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 1,
+    "quote": "Payroll is Rippling."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 1,
+    "quote": "I run it, Arvid Rill,"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 2,
+    "quote": "We pay every other Friday."
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 3,
+    "quote": "Section 125 doc? not sure."
+   },
+   {
+    "request": "F3.3",
+    "status": "answered",
+    "line": 1,
+    "quote": "Payroll is Rippling."
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 1,
+    "quote": "I run it, Arvid Rill,"
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 2,
+    "quote": "We pay every other Friday."
+   },
+   {
+    "request": "F3.6",
+    "status": "answered",
+    "line": 3,
+    "quote": "Section 125 doc? not sure."
+   }
+  ]
+ }
+}

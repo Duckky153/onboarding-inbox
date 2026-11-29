@@ -1,0 +1,115 @@
+{
+ "fingerprint": "4ebf0a985c336ae2",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Lindenholm Health Plans",
+    "line": 5,
+    "quote": "Carrier: it's Lindenholm Health Plans, not Keswold.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 8,
+    "quote": "The census from Quarrington is attached, they finaly sent it.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 9,
+    "quote": "Section 125: yes, we have one.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 14,
+    "quote": "Do you need the signed BOR letter before the audit walkthrough, or can it come after?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 8,
+    "quote": "The census from Quarrington is attached, they finaly sent it."
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 8,
+    "quote": "The census from Quarrington is attached, they finaly sent it."
+   },
+   {
+    "request": "F3.2",
+    "status": "answered",
+    "line": 8,
+    "quote": "The census from Quarrington is attached, they finaly sent it."
+   },
+   {
+    "request": "F4.2",
+    "status": "answered",
+    "line": 8,
+    "quote": "The census from Quarrington is attached, they finaly sent it."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125: yes, we have one. Our accountant set it up, the plan document is attached."
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125: yes, we have one. Our accountant set it up, the plan document is attached."
+   },
+   {
+    "request": "F3.8",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125: yes, we have one. Our accountant set it up, the plan document is attached."
+   },
+   {
+    "request": "F4.6",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125: yes, we have one. Our accountant set it up, the plan document is attached."
+   },
+   {
+    "request": "F1.1",
+    "status": "promised",
+    "line": 11,
+    "quote": "Ninian still owes you the employee list, he says Friday."
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 11,
+    "quote": "Ninian still owes you the employee list, he says Friday."
+   },
+   {
+    "request": "F3.1",
+    "status": "promised",
+    "line": 11,
+    "quote": "Ninian still owes you the employee list, he says Friday."
+   },
+   {
+    "request": "F4.1",
+    "status": "promised",
+    "line": 11,
+    "quote": "Ninian still owes you the employee list, he says Friday."
+   }
+  ]
+ }
+}

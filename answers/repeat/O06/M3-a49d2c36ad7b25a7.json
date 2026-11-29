@@ -1,0 +1,194 @@
+{
+ "fingerprint": "a49d2c36ad7b25a7",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 1,
+    "quote": "plus the census file the old broker used",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 4,
+    "quote": "Ragna Iri | CA | W-2",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "OR",
+    "line": 19,
+    "quote": "Ebba Orin | OR | contractor",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 3,
+    "name": "Femke Venn",
+    "state": "CA",
+    "type": "w2",
+    "email": "femke@junipercurrent.example"
+   },
+   {
+    "line": 4,
+    "name": "Ragna Iri",
+    "state": "CA",
+    "type": "w2",
+    "email": "ragna@junipercurrent.example"
+   },
+   {
+    "line": 5,
+    "name": "Nella Sletten",
+    "state": "CA",
+    "email": "nella@junipercurrent.example"
+   },
+   {
+    "line": 6,
+    "name": "Pax Orlin",
+    "state": "CA",
+    "email": "pax@junipercurrent.example"
+   },
+   {
+    "line": 7,
+    "name": "Tavi Ren",
+    "state": "CA",
+    "type": "w2",
+    "email": "tavi@junipercurrent.example"
+   },
+   {
+    "line": 8,
+    "name": "Uma Fenn",
+    "state": "CA",
+    "type": "w2",
+    "email": "uma@junipercurrent.example"
+   },
+   {
+    "line": 9,
+    "name": "Signe Lunde",
+    "state": "CA",
+    "type": "w2",
+    "email": "signe@junipercurrent.example"
+   },
+   {
+    "line": 10,
+    "name": "Xavi Lorn",
+    "state": "CA",
+    "type": "w2",
+    "email": "xavi@junipercurrent.example"
+   },
+   {
+    "line": 11,
+    "name": "Mette Hakala",
+    "state": "CA",
+    "type": "w2",
+    "email": "mette@junipercurrent.example"
+   },
+   {
+    "line": 12,
+    "name": "Asta Ulvik",
+    "state": "CA",
+    "type": "w2",
+    "email": "asta@junipercurrent.example"
+   },
+   {
+    "line": 13,
+    "name": "Elin Nori",
+    "state": "CA",
+    "type": "w2",
+    "email": "elin@junipercurrent.example"
+   },
+   {
+    "line": 14,
+    "name": "Cato Venn",
+    "state": "CA",
+    "type": "w2",
+    "email": "cato@junipercurrent.example"
+   },
+   {
+    "line": 15,
+    "name": "Dara Quill",
+    "state": "CA",
+    "type": "w2",
+    "email": "dara@junipercurrent.example"
+   },
+   {
+    "line": 16,
+    "name": "Ilka Sorn",
+    "state": "CA",
+    "type": "w2",
+    "email": "ilka@junipercurrent.example"
+   },
+   {
+    "line": 17,
+    "name": "Fia Tveit",
+    "state": "CA",
+    "type": "w2",
+    "email": "fia@junipercurrent.example"
+   },
+   {
+    "line": 18,
+    "name": "Oda Hakala",
+    "state": "CA",
+    "type": "w2",
+    "email": "oda@junipercurrent.example"
+   },
+   {
+    "line": 19,
+    "name": "Ebba Orin",
+    "state": "OR",
+    "type": "contractor",
+    "email": "ebba@junipercurrent.example"
+   },
+   {
+    "line": 20,
+    "name": "Ivo Marn",
+    "state": "CA",
+    "type": "contractor",
+    "email": "ivo@junipercurrent.example"
+   },
+   {
+    "line": 21,
+    "name": "Jori Hakala",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-10-05",
+    "email": "jori@junipercurrent.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here\u2019s our list"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here\u2019s our list"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 1,
+    "quote": "plus the census file the old broker used"
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 1,
+    "quote": "plus the census file the old broker used"
+   }
+  ]
+ }
+}

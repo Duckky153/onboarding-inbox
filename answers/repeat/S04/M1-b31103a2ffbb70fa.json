@@ -1,0 +1,74 @@
+{
+ "fingerprint": "b31103a2ffbb70fa",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "5",
+    "line": 6,
+    "quote": "I think we're at 5 W-2 right now",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Marrowfield",
+    "line": 8,
+    "quote": "health plan is through Marrowfield",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 8,
+    "quote": "renews 1 Jan 2027",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 9,
+    "quote": "payroll is Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Tancred Oyelowo",
+    "line": 9,
+    "quote": "Tancred Oyelowo (cc'd) runs it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 7,
+    "quote": "everyone's around Los Angeles",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 7,
+    "quote": "he's in Virginia",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Bellamy",
+    "state": "VA"
+   }
+  ],
+  "questions": [],
+  "requests": []
+ }
+}

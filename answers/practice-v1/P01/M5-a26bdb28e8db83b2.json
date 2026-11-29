@@ -1,0 +1,57 @@
+{
+ "fingerprint": "a26bdb28e8db83b2",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked Mireille through the cost audit, used their renewal packet as the baseline",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 5,
+    "quote": "old agency name still unknown, M. going thru the signed contracts folder"
+   },
+   {
+    "request": "F1.5",
+    "status": "promised",
+    "line": 6,
+    "quote": "roster w/ work emails: Tobiah back tmrw, will send"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 5,
+    "quote": "old agency name still unknown, M. going thru the signed contracts folder"
+   },
+   {
+    "request": "F2.3",
+    "status": "promised",
+    "line": 6,
+    "quote": "roster w/ work emails: Tobiah back tmrw, will send"
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 5,
+    "quote": "old agency name still unknown, M. going thru the signed contracts folder"
+   },
+   {
+    "request": "F3.3",
+    "status": "promised",
+    "line": 6,
+    "quote": "roster w/ work emails: Tobiah back tmrw, will send"
+   }
+  ]
+ }
+}

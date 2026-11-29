@@ -1,0 +1,17 @@
+{
+ "fingerprint": "2d13fdc5ed332900",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M8",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 1,
+    "quote": "Do I need to enroll before my first day?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

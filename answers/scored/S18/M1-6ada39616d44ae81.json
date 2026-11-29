@@ -1,0 +1,52 @@
+{
+ "fingerprint": "6ada39616d44ae81",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "6",
+    "line": 6,
+    "quote": "6 W-2 employees as of today",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Rippling",
+    "line": 8,
+    "quote": "payroll runs through Rippling",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Folke Szabados",
+    "line": 8,
+    "quote": "Folke Szabados (cc'd) handles it end to end",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Tovah Esterhuizen",
+    "line": 10,
+    "quote": "Tovah Esterhuizen, Co-founder & CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "Co-founder & CEO",
+    "line": 10,
+    "quote": "Tovah Esterhuizen, Co-founder & CEO",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

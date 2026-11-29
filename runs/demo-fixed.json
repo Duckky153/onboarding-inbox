@@ -1,0 +1,1616 @@
+{
+ "tag": "fixed",
+ "set": "demo",
+ "model": "claude-sonnet-5-5",
+ "clients": {
+  "D01": {
+   "client": "D01",
+   "messages": {
+    "M1": {
+     "checked": {
+      "facts": [
+       {
+        "fact": "audit.carrier",
+        "value": "Sablecrest",
+        "line": 4,
+        "quote": "We're on Sablecrest for medical.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "audit.renewal_date",
+        "value": "2027-01-01",
+        "line": 4,
+        "quote": "Renews in Jan, I think.",
+        "sure": false,
+        "kind": "new",
+        "bare_month": true
+       },
+       {
+        "fact": "payroll.tool",
+        "value": "Gusto",
+        "line": 5,
+        "quote": "Payroll is on Gusto",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.admin_name",
+        "value": "Noor",
+        "line": 5,
+        "quote": "Noor runs it.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.work_states",
+        "value": "CA",
+        "line": 2,
+        "quote": "most in the Bay Area",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.work_states",
+        "value": "AZ",
+        "line": 2,
+        "quote": "Anika in Phoenix",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.work_states",
+        "value": "WA",
+        "line": 3,
+        "quote": "Rhys is remote in Seattle.",
+        "sure": true,
+        "kind": "new"
+       }
+      ],
+      "employees": [
+       {
+        "line": 2,
+        "name": "Anika",
+        "state": "AZ"
+       },
+       {
+        "line": 3,
+        "name": "Rhys",
+        "state": "WA"
+       }
+      ],
+      "questions": [
+       {
+        "line": 6,
+        "quote": "Honestly, are we better off on an HSA plan?",
+        "kind": "advice",
+        "route": "Honestly, are we better off on an HSA plan?"
+       }
+      ],
+      "requests": [],
+      "refused": []
+     },
+     "step": 1
+    },
+    "M2": {
+     "checked": {
+      "facts": [
+       {
+        "fact": "audit.renewal_date",
+        "value": "2027-02-01",
+        "line": 8,
+        "quote": "Renewal date 02/01/2027.",
+        "sure": true,
+        "kind": "correction",
+        "bare_month": false
+       },
+       {
+        "fact": "audit.renewal_notice",
+        "value": "received",
+        "line": 8,
+        "quote": "Notice date 11/02/2026.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "audit.carrier",
+        "value": "Sablecrest",
+        "line": 7,
+        "quote": "Sablecrest Health Plan renewal for QUILLMONT LABS INC",
+        "sure": true,
+        "kind": "same"
+       },
+       {
+        "fact": "bor.legal_name",
+        "value": "QUILLMONT LABS INC",
+        "line": 7,
+        "quote": "QUILLMONT LABS INC",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.group_numbers",
+        "value": "medical:SHM402276",
+        "line": 9,
+        "quote": "Medical: group no. SHM402276",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.group_numbers",
+        "value": "dental:SHD918830",
+        "line": 10,
+        "quote": "Dental: group no. SHD918830",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.current_broker",
+        "value": "Fernhollow Benefits",
+        "line": 13,
+        "quote": "Fernhollow Benefits",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "setup.waiting_period",
+        "value": "first of month after 30 days",
+        "line": 11,
+        "quote": "New-hire wait: 1st of the month after 30 days.",
+        "sure": true,
+        "kind": "new"
+       }
+      ],
+      "employees": [],
+      "questions": [],
+      "requests": [],
+      "refused": []
+     },
+     "step": 2
+    },
+    "M3": {
+     "checked": {
+      "facts": [
+       {
+        "fact": "audit.census",
+        "value": "received",
+        "line": 2,
+        "quote": "Census file attached: quillmont-census.xlsx",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.admin_email",
+        "value": "noor@quillmont.example",
+        "line": 3,
+        "quote": "noor@quillmont.example",
+        "sure": true,
+        "kind": "new"
+       }
+      ],
+      "employees": [
+       {
+        "line": 5,
+        "name": "Nikhil Sato",
+        "state": "CA",
+        "type": "w2",
+        "email": "nikhil@quillmont.example"
+       },
+       {
+        "line": 6,
+        "name": "Noor Sadeghpour",
+        "state": "CA",
+        "type": "w2",
+        "email": "noor@quillmont.example"
+       },
+       {
+        "line": 7,
+        "name": "Ilse Varga",
+        "state": "CA",
+        "type": "w2",
+        "email": "ilse@quillmont.example"
+       },
+       {
+        "line": 8,
+        "name": "Corwin Abeyta",
+        "state": "CA",
+        "type": "w2",
+        "email": "corwin@quillmont.example"
+       },
+       {
+        "line": 9,
+        "name": "Saoirse Nakashima",
+        "state": "CA",
+        "type": "w2",
+        "email": "saoirse@quillmont.example"
+       },
+       {
+        "line": 10,
+        "name": "Anika Pellerin",
+        "state": "AZ",
+        "type": "w2",
+        "email": "anika@quillmont.example"
+       },
+       {
+        "line": 11,
+        "name": "Benedikt Mbatha",
+        "state": "CA",
+        "type": "w2",
+        "email": "benedikt@quillmont.example"
+       },
+       {
+        "line": 12,
+        "name": "Thandi Rasmussen",
+        "state": "CA",
+        "type": "w2",
+        "email": "thandi@quillmont.example"
+       },
+       {
+        "line": 13,
+        "name": "Pilar Iwasaki",
+        "state": "CA",
+        "type": "w2",
+        "email": "pilar@quillmont.example"
+       },
+       {
+        "line": 14,
+        "name": "Rhys Wendt",
+        "state": "WA",
+        "type": "w2",
+        "email": "rhys@quillmont.example"
+       },
+       {
+        "line": 15,
+        "name": "Idris Zeller",
+        "state": "CA",
+        "type": "w2",
+        "email": "idris@quillmont.example"
+       },
+       {
+        "line": 16,
+        "name": "Beatrix Nwosu",
+        "state": "CA",
+        "type": "w2",
+        "email": "beatrix@quillmont.example"
+       },
+       {
+        "line": 17,
+        "name": "Kaveh Brannigan",
+        "state": "CA",
+        "type": "w2",
+        "email": "kaveh@quillmont.example"
+       },
+       {
+        "line": 18,
+        "name": "Linnea Cordero",
+        "state": "CA",
+        "type": "w2",
+        "email": "linnea@quillmont.example"
+       },
+       {
+        "line": 19,
+        "name": "Hana Diaz",
+        "state": "CA",
+        "type": "w2",
+        "start_date": "2026-12-01"
+       },
+       {
+        "line": 20,
+        "name": "Mattias Ybarra",
+        "state": "CA",
+        "type": "w2",
+        "start_date": "2026-12-01",
+        "email": "mattias@quillmont.example"
+       },
+       {
+        "line": 21,
+        "name": "Xenia Koval",
+        "type": "contractor",
+        "email": "xenia@quillmont.example"
+       }
+      ],
+      "questions": [],
+      "requests": [],
+      "refused": []
+     },
+     "step": 3
+    },
+    "M4": {
+     "checked": {
+      "facts": [
+       {
+        "fact": "bor.signer_name",
+        "value": "Nikhil",
+        "line": 2,
+        "quote": "Nikhil is the signer on our side.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.schedule",
+        "value": "every two weeks",
+        "line": 3,
+        "quote": "Payroll runs every other Friday.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.section125",
+        "value": "not sure",
+        "line": 4,
+        "quote": "not sure we have one, tbh.",
+        "sure": false,
+        "kind": "new"
+       },
+       {
+        "fact": "payroll.work_states",
+        "value": "CO",
+        "line": 6,
+        "quote": "Rhys moved to Denver, CO last month",
+        "sure": true,
+        "kind": "new"
+       }
+      ],
+      "employees": [
+       {
+        "line": 6,
+        "name": "Rhys",
+        "state": "CO"
+       }
+      ],
+      "questions": [
+       {
+        "line": 7,
+        "quote": "Can our part-time designer join, and which plan fits her?",
+        "kind": "advice",
+        "route": "Can our part-time designer join, and which plan fits her?"
+       }
+      ],
+      "requests": [
+       {
+        "request": "F1.1",
+        "status": "answered",
+        "line": 2
+       },
+       {
+        "request": "F1.2",
+        "status": "promised",
+        "line": 5
+       },
+       {
+        "request": "F1.3",
+        "status": "answered",
+        "line": 3
+       },
+       {
+        "request": "F1.4",
+        "status": "answered",
+        "line": 4
+       }
+      ],
+      "refused": []
+     },
+     "step": 5
+    },
+    "M5": {
+     "checked": {
+      "facts": [
+       {
+        "fact": "audit.call_held",
+        "value": "held",
+        "line": 2,
+        "quote": "Walked Nikhil and Noor through the cost audit.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.signer_title",
+        "value": "CEO",
+        "line": 3,
+        "quote": "Title: CEO.",
+        "sure": true,
+        "kind": "new"
+       }
+      ],
+      "employees": [],
+      "questions": [
+       {
+        "line": 4,
+        "quote": "When do people get new ID cards?",
+        "kind": "setup"
+       }
+      ],
+      "requests": [
+       {
+        "request": "F1.2",
+        "status": "promised",
+        "line": 6
+       }
+      ],
+      "refused": []
+     },
+     "step": 6
+    },
+    "M6": {
+     "checked": {
+      "facts": [
+       {
+        "fact": "bor.signed_letter",
+        "value": "received",
+        "line": 1,
+        "quote": "All parties have signed.",
+        "sure": true,
+        "kind": "new"
+       },
+       {
+        "fact": "bor.signer_name",
+        "value": "Nikhil Sato",
+        "line": 2,
+        "quote": "Signed by Nikhil Sato on Nov 19, 2026.",
+        "sure": true,
+        "kind": "same"
+       }
+      ],
+      "employees": [],
+      "questions": [],
+      "requests": [],
+      "refused": []
+     },
+     "step": 8
+    }
+   },
+   "followups": [
+    {
+     "id": "F1",
+     "date": "2026-11-16T19:15",
+     "step": 4,
+     "asks": [
+      {
+       "group": "signer",
+       "kind": "ask",
+       "facts": [
+        "bor.signer_name",
+        "bor.signer_title"
+       ],
+       "have_name": false,
+       "id": "F1.1",
+       "closed": true
+      },
+      {
+       "group": "work_emails",
+       "kind": "ask",
+       "facts": [
+        "setup.work_emails"
+       ],
+       "names": [
+        "Hana Diaz"
+       ],
+       "id": "F1.2",
+       "closed": false
+      },
+      {
+       "group": "schedule",
+       "kind": "ask",
+       "facts": [
+        "payroll.schedule"
+       ],
+       "id": "F1.3",
+       "closed": true
+      },
+      {
+       "group": "section125",
+       "kind": "ask",
+       "facts": [
+        "payroll.section125"
+       ],
+       "id": "F1.4",
+       "closed": true
+      }
+     ],
+     "broker_line": 1,
+     "text": [
+      "Hi Nikhil and Noor,",
+      "",
+      "Thanks for the renewal notice, the team list and the census file.",
+      "Here's what I still need:",
+      "1. Who will sign the broker of record letter, and what is their title?",
+      "2. Could you send Hana Diaz's work email once it's set up? It's blank on the list.",
+      "3. How often do you run payroll?",
+      "4. Do you have a Section 125 plan document? If so, could you send it?",
+      "Nikhil, I've passed your plan question to the licensed broker on your account, who will answer you directly.",
+      "",
+      "Best,",
+      "Lucy"
+     ]
+    },
+    {
+     "id": "F2",
+     "date": "2026-11-17T17:30",
+     "step": 7,
+     "asks": [
+      {
+       "group": "work_emails",
+       "kind": "ask",
+       "facts": [
+        "setup.work_emails"
+       ],
+       "names": [
+        "Hana Diaz"
+       ],
+       "id": "F2.1",
+       "closed": false
+      }
+     ],
+     "broker_line": 1,
+     "text": [
+      "Hi Nikhil and Noor,",
+      "",
+      "Thanks for the reply and the call.",
+      "I'll watch for Hana Diaz's work email once it's set up.",
+      "Noor, I've passed your plan question to the licensed broker on your account, who will answer you directly.",
+      "I'll get back to you separately on your other question.",
+      "",
+      "Best,",
+      "Lucy"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "line": 6,
+     "quote": "Honestly, are we better off on an HSA plan?",
+     "kind": "advice",
+     "route": "Honestly, are we better off on an HSA plan?",
+     "msg": "M1",
+     "step": 1,
+     "to": "broker"
+    },
+    {
+     "line": 7,
+     "quote": "Can our part-time designer join, and which plan fits her?",
+     "kind": "advice",
+     "route": "Can our part-time designer join, and which plan fits her?",
+     "msg": "M4",
+     "step": 5,
+     "to": "broker"
+    },
+    {
+     "line": 4,
+     "quote": "When do people get new ID cards?",
+     "kind": "setup",
+     "msg": "M5",
+     "step": 6,
+     "to": "specialist"
+    }
+   ],
+   "answers": [
+    {
+     "request": "F1.1",
+     "status": "answered",
+     "line": 2,
+     "msg": "M4",
+     "step": 5,
+     "group": "signer"
+    },
+    {
+     "request": "F1.2",
+     "status": "promised",
+     "line": 5,
+     "msg": "M4",
+     "step": 5,
+     "group": "work_emails"
+    },
+    {
+     "request": "F1.3",
+     "status": "answered",
+     "line": 3,
+     "msg": "M4",
+     "step": 5,
+     "group": "schedule"
+    },
+    {
+     "request": "F1.4",
+     "status": "answered",
+     "line": 4,
+     "msg": "M4",
+     "step": 5,
+     "group": "section125"
+    },
+    {
+     "request": "F1.2",
+     "status": "promised",
+     "line": 6,
+     "msg": "M5",
+     "step": 6,
+     "group": "work_emails"
+    }
+   ],
+   "notread": [],
+   "refused": [],
+   "facts": {
+    "audit.carrier": {
+     "key": "audit.carrier",
+     "fid": "audit.carrier",
+     "value": "Sablecrest",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 4,
+       "line_end": null,
+       "quote": "We're on Sablecrest for medical.",
+       "value": "Sablecrest",
+       "step": 1,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      },
+      {
+       "msg": "M2",
+       "line": 7,
+       "line_end": null,
+       "quote": "Sablecrest Health Plan renewal for QUILLMONT LABS INC",
+       "value": "Sablecrest",
+       "step": 2,
+       "bare": false,
+       "hedged": false,
+       "kind": "same"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 1
+    },
+    "audit.renewal_date": {
+     "key": "audit.renewal_date",
+     "fid": "audit.renewal_date",
+     "value": "2027-02-01",
+     "state": "in",
+     "alt": null,
+     "was": "2027-01-01",
+     "src": [
+      {
+       "msg": "M1",
+       "line": 4,
+       "line_end": null,
+       "quote": "Renews in Jan, I think.",
+       "value": "2027-01-01",
+       "step": 1,
+       "bare": true,
+       "hedged": false,
+       "kind": "new"
+      },
+      {
+       "msg": "M2",
+       "line": 8,
+       "line_end": null,
+       "quote": "Renewal date 02/01/2027.",
+       "value": "2027-02-01",
+       "step": 2,
+       "bare": false,
+       "hedged": false,
+       "kind": "correction"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 2
+    },
+    "payroll.tool": {
+     "key": "payroll.tool",
+     "fid": "payroll.tool",
+     "value": "Gusto",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 5,
+       "line_end": null,
+       "quote": "Payroll is on Gusto",
+       "value": "Gusto",
+       "step": 1,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 1
+    },
+    "payroll.admin_name": {
+     "key": "payroll.admin_name",
+     "fid": "payroll.admin_name",
+     "value": "Noor",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 5,
+       "line_end": null,
+       "quote": "Noor runs it.",
+       "value": "Noor",
+       "step": 1,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 1
+    },
+    "payroll.work_states:CA": {
+     "key": "payroll.work_states:CA",
+     "fid": "payroll.work_states",
+     "value": "CA",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 2,
+       "line_end": null,
+       "quote": "most in the Bay Area",
+       "value": "CA",
+       "step": 1,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 1
+    },
+    "payroll.work_states:AZ": {
+     "key": "payroll.work_states:AZ",
+     "fid": "payroll.work_states",
+     "value": "AZ",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 2,
+       "line_end": null,
+       "quote": "Anika in Phoenix",
+       "value": "AZ",
+       "step": 1,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 1
+    },
+    "payroll.work_states:WA": {
+     "key": "payroll.work_states:WA",
+     "fid": "payroll.work_states",
+     "value": "WA",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M1",
+       "line": 3,
+       "line_end": null,
+       "quote": "Rhys is remote in Seattle.",
+       "value": "WA",
+       "step": 1,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 1
+    },
+    "audit.renewal_notice": {
+     "key": "audit.renewal_notice",
+     "fid": "audit.renewal_notice",
+     "value": "received",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 8,
+       "line_end": null,
+       "quote": "Notice date 11/02/2026.",
+       "value": "received",
+       "step": 2,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 2
+    },
+    "bor.legal_name": {
+     "key": "bor.legal_name",
+     "fid": "bor.legal_name",
+     "value": "QUILLMONT LABS INC",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 7,
+       "line_end": null,
+       "quote": "QUILLMONT LABS INC",
+       "value": "QUILLMONT LABS INC",
+       "step": 2,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 2
+    },
+    "bor.group_numbers:medical": {
+     "key": "bor.group_numbers:medical",
+     "fid": "bor.group_numbers",
+     "value": "medical:SHM402276",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 9,
+       "line_end": null,
+       "quote": "Medical: group no. SHM402276",
+       "value": "medical:SHM402276",
+       "step": 2,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 2
+    },
+    "bor.group_numbers:dental": {
+     "key": "bor.group_numbers:dental",
+     "fid": "bor.group_numbers",
+     "value": "dental:SHD918830",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 10,
+       "line_end": null,
+       "quote": "Dental: group no. SHD918830",
+       "value": "dental:SHD918830",
+       "step": 2,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 2
+    },
+    "bor.current_broker": {
+     "key": "bor.current_broker",
+     "fid": "bor.current_broker",
+     "value": "Fernhollow Benefits",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 13,
+       "line_end": null,
+       "quote": "Fernhollow Benefits",
+       "value": "Fernhollow Benefits",
+       "step": 2,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 2
+    },
+    "setup.waiting_period": {
+     "key": "setup.waiting_period",
+     "fid": "setup.waiting_period",
+     "value": "first of month after 30 days",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M2",
+       "line": 11,
+       "line_end": null,
+       "quote": "New-hire wait: 1st of the month after 30 days.",
+       "value": "first of month after 30 days",
+       "step": 2,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Nikhil Sato",
+     "step": 2
+    },
+    "audit.census": {
+     "key": "audit.census",
+     "fid": "audit.census",
+     "value": "received",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 2,
+       "line_end": null,
+       "quote": "Census file attached: quillmont-census.xlsx",
+       "value": "received",
+       "step": 3,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Noor Sadeghpour",
+     "step": 3
+    },
+    "payroll.admin_email": {
+     "key": "payroll.admin_email",
+     "fid": "payroll.admin_email",
+     "value": "noor@quillmont.example",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 3,
+       "line_end": null,
+       "quote": "noor@quillmont.example",
+       "value": "noor@quillmont.example",
+       "step": 3,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Noor Sadeghpour",
+     "step": 3
+    },
+    "bor.signer_name": {
+     "key": "bor.signer_name",
+     "fid": "bor.signer_name",
+     "value": "Nikhil Sato",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M4",
+       "line": 2,
+       "line_end": null,
+       "quote": "Nikhil is the signer on our side.",
+       "value": "Nikhil",
+       "step": 5,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      },
+      {
+       "msg": "M6",
+       "line": 2,
+       "line_end": null,
+       "quote": "Signed by Nikhil Sato on Nov 19, 2026.",
+       "value": "Nikhil Sato",
+       "step": 8,
+       "bare": false,
+       "hedged": false,
+       "kind": "same"
+      }
+     ],
+     "by": "Noor Sadeghpour",
+     "step": 8
+    },
+    "payroll.schedule": {
+     "key": "payroll.schedule",
+     "fid": "payroll.schedule",
+     "value": "every two weeks",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M4",
+       "line": 3,
+       "line_end": null,
+       "quote": "Payroll runs every other Friday.",
+       "value": "every two weeks",
+       "step": 5,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Noor Sadeghpour",
+     "step": 5
+    },
+    "payroll.section125": {
+     "key": "payroll.section125",
+     "fid": "payroll.section125",
+     "value": "not sure",
+     "state": "held",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M4",
+       "line": 4,
+       "line_end": null,
+       "quote": "not sure we have one, tbh.",
+       "value": "not sure",
+       "step": 5,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Noor Sadeghpour",
+     "step": 5
+    },
+    "payroll.work_states:CO": {
+     "key": "payroll.work_states:CO",
+     "fid": "payroll.work_states",
+     "value": "CO",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M4",
+       "line": 6,
+       "line_end": null,
+       "quote": "Rhys moved to Denver, CO last month",
+       "value": "CO",
+       "step": 5,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Noor Sadeghpour",
+     "step": 5
+    },
+    "audit.call_held": {
+     "key": "audit.call_held",
+     "fid": "audit.call_held",
+     "value": "held",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M5",
+       "line": 2,
+       "line_end": null,
+       "quote": "Walked Nikhil and Noor through the cost audit.",
+       "value": "held",
+       "step": 6,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Lucy",
+     "step": 6
+    },
+    "bor.signer_title": {
+     "key": "bor.signer_title",
+     "fid": "bor.signer_title",
+     "value": "CEO",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M5",
+       "line": 3,
+       "line_end": null,
+       "quote": "Title: CEO.",
+       "value": "CEO",
+       "step": 6,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Lucy",
+     "step": 6
+    },
+    "bor.signed_letter": {
+     "key": "bor.signed_letter",
+     "fid": "bor.signed_letter",
+     "value": "received",
+     "state": "in",
+     "alt": null,
+     "was": null,
+     "src": [
+      {
+       "msg": "M6",
+       "line": 1,
+       "line_end": null,
+       "quote": "All parties have signed.",
+       "value": "received",
+       "step": 8,
+       "bare": false,
+       "hedged": false,
+       "kind": "new"
+      }
+     ],
+     "by": "Signing service",
+     "step": 8
+    }
+   },
+   "rows": {
+    "Nikhil Sato": {
+     "name": "Nikhil Sato",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "nikhil@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 5,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Noor Sadeghpour": {
+     "name": "Noor Sadeghpour",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "noor@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 6,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Ilse Varga": {
+     "name": "Ilse Varga",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ilse@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 7,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Corwin Abeyta": {
+     "name": "Corwin Abeyta",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "corwin@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 8,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Saoirse Nakashima": {
+     "name": "Saoirse Nakashima",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "saoirse@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 9,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Anika Pellerin": {
+     "name": "Anika Pellerin",
+     "state": "AZ",
+     "type": "w2",
+     "start_date": null,
+     "email": "anika@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 10,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Benedikt Mbatha": {
+     "name": "Benedikt Mbatha",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "benedikt@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 11,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Thandi Rasmussen": {
+     "name": "Thandi Rasmussen",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "thandi@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 12,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Pilar Iwasaki": {
+     "name": "Pilar Iwasaki",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "pilar@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 13,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Rhys Wendt": {
+     "name": "Rhys Wendt",
+     "state": "CO",
+     "type": "w2",
+     "start_date": null,
+     "email": "rhys@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 14,
+       "step": 3
+      },
+      {
+       "msg": "M4",
+       "line": 6,
+       "step": 5
+      }
+     ],
+     "was": {
+      "state": "WA"
+     },
+     "two": {},
+     "step": 5
+    },
+    "Idris Zeller": {
+     "name": "Idris Zeller",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "idris@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 15,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Beatrix Nwosu": {
+     "name": "Beatrix Nwosu",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "beatrix@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 16,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Kaveh Brannigan": {
+     "name": "Kaveh Brannigan",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "kaveh@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 17,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Linnea Cordero": {
+     "name": "Linnea Cordero",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "linnea@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 18,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Hana Diaz": {
+     "name": "Hana Diaz",
+     "state": "CA",
+     "type": "w2",
+     "start_date": "2026-12-01",
+     "email": null,
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 19,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Mattias Ybarra": {
+     "name": "Mattias Ybarra",
+     "state": "CA",
+     "type": "w2",
+     "start_date": "2026-12-01",
+     "email": "mattias@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 20,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    },
+    "Xenia Koval": {
+     "name": "Xenia Koval",
+     "state": null,
+     "type": "contractor",
+     "start_date": null,
+     "email": "xenia@quillmont.example",
+     "upcoming_no_date": false,
+     "src": [
+      {
+       "msg": "M3",
+       "line": 21,
+       "step": 3
+      }
+     ],
+     "was": {},
+     "two": {},
+     "step": 3
+    }
+   },
+   "final": {
+    "audit.w2_count": {
+     "status": "in",
+     "value": 14
+    },
+    "audit.employee_list": {
+     "status": "in",
+     "value": 17
+    },
+    "audit.carrier": {
+     "status": "in",
+     "value": "Sablecrest"
+    },
+    "audit.renewal_date": {
+     "status": "in",
+     "value": "2027-02-01"
+    },
+    "audit.renewal_notice": {
+     "status": "in",
+     "value": "received"
+    },
+    "audit.census": {
+     "status": "in",
+     "value": "received"
+    },
+    "audit.call_held": {
+     "status": "in",
+     "value": "held"
+    },
+    "bor.legal_name": {
+     "status": "in",
+     "value": "QUILLMONT LABS INC"
+    },
+    "bor.current_broker": {
+     "status": "in",
+     "value": "Fernhollow Benefits"
+    },
+    "bor.signer_name": {
+     "status": "in",
+     "value": "Nikhil Sato"
+    },
+    "bor.signer_title": {
+     "status": "in",
+     "value": "CEO"
+    },
+    "bor.signed_letter": {
+     "status": "in",
+     "value": "received"
+    },
+    "setup.waiting_period": {
+     "status": "in",
+     "value": "first of month after 30 days"
+    },
+    "payroll.tool": {
+     "status": "in",
+     "value": "Gusto"
+    },
+    "payroll.admin_name": {
+     "status": "in",
+     "value": "Noor"
+    },
+    "payroll.admin_email": {
+     "status": "in",
+     "value": "noor@quillmont.example"
+    },
+    "payroll.schedule": {
+     "status": "in",
+     "value": "every two weeks"
+    },
+    "payroll.section125": {
+     "status": "held",
+     "value": "not sure"
+    },
+    "bor.group_numbers": {
+     "status": "in",
+     "value": {
+      "medical": "SHM402276",
+      "dental": "SHD918830"
+     }
+    },
+    "setup.work_emails": {
+     "status": "blank",
+     "value": [
+      15,
+      16
+     ]
+    },
+    "setup.start_dates": {
+     "status": "in",
+     "value": [
+      "2026-12-01"
+     ]
+    },
+    "payroll.work_states": {
+     "status": "in",
+     "value": [
+      "CA",
+      "AZ",
+      "CO"
+     ]
+    },
+    "setup.carriers_confirm": {
+     "status": "missing",
+     "value": null
+    },
+    "payroll.connected": {
+     "status": "missing",
+     "value": null
+    }
+   },
+   "stages": [
+    {
+     "n": 1,
+     "status": "done"
+    },
+    {
+     "n": 2,
+     "status": "done"
+    },
+    {
+     "n": 3,
+     "status": "open"
+    },
+    {
+     "n": 4,
+     "status": "open"
+    }
+   ]
+  }
+ }
+}

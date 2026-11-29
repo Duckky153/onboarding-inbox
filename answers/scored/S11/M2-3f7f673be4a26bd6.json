@@ -1,0 +1,146 @@
+{
+ "fingerprint": "3f7f673be4a26bd6",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "10",
+    "line": 4,
+    "quote": "10 on W-2",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NC",
+    "line": 15,
+    "quote": "Durham, NC",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "morwenna@copperwren.example",
+    "line": 22,
+    "quote": "morwenna@copperwren.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Copperwren Systems, Inc.",
+    "line": 23,
+    "quote": "our legal name is Copperwren Systems, Inc.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Ludovica Rennick",
+    "state": "CA",
+    "type": "w2",
+    "email": "ludovica@copperwren.example"
+   },
+   {
+    "line": 8,
+    "name": "Zebedee Kirkwood",
+    "state": "CA",
+    "type": "w2",
+    "email": "zeb@copperwren.example"
+   },
+   {
+    "line": 9,
+    "name": "Morwenna Tulloch",
+    "state": "CA",
+    "type": "w2",
+    "email": "morwenna@copperwren.example"
+   },
+   {
+    "line": 10,
+    "name": "Percival Ikeda",
+    "state": "CA",
+    "type": "w2",
+    "email": "percival@copperwren.example"
+   },
+   {
+    "line": 11,
+    "name": "Tabitha Brennick",
+    "state": "CA",
+    "type": "w2",
+    "email": "tabitha@copperwren.example"
+   },
+   {
+    "line": 12,
+    "name": "Galen Fairlie",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 13,
+    "name": "Fiammetta Rusk",
+    "state": "CA",
+    "type": "w2",
+    "email": "fiammetta@copperwren.example"
+   },
+   {
+    "line": 14,
+    "name": "Jago Treherne",
+    "state": "CA",
+    "type": "w2",
+    "email": "jago@copperwren.example"
+   },
+   {
+    "line": 15,
+    "name": "Ifeoma Larkworthy",
+    "state": "NC",
+    "type": "w2",
+    "email": "ifeoma@copperwren.example"
+   },
+   {
+    "line": 16,
+    "name": "Ulrich Hasegawa",
+    "state": "NC",
+    "type": "w2",
+    "email": "ulrich@copperwren.example"
+   },
+   {
+    "line": 17,
+    "name": "Rupert Sallis",
+    "state": "CA",
+    "type": "contractor",
+    "email": "rupert.sallis@copperwren.example"
+   },
+   {
+    "line": 18,
+    "name": "Oriana Nkemelu",
+    "state": "NC",
+    "type": "contractor"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Here's everyone, pulled out of payroll this morning."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 23,
+    "quote": "our legal name is Copperwren Systems, Inc."
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 22,
+    "quote": "Payroll questions can come straight to me at morwenna@copperwren.example."
+   }
+  ]
+ }
+}

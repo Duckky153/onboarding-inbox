@@ -1,0 +1,222 @@
+{
+ "fingerprint": "45e85ed35b15c987",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "23",
+    "line": 2,
+    "quote": "All 23 of us are W-2, no contractors.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 30,
+    "quote": "Pay schedule is twice a month, the 15th and the last business day.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 5,
+    "quote": "Emeryville",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Cressida Wickersham",
+    "state": "CA",
+    "type": "w2",
+    "email": "cressida@kestrelwain.example"
+   },
+   {
+    "line": 6,
+    "name": "Alaric Kovalenko",
+    "state": "CA",
+    "type": "w2",
+    "email": "alaric@kestrelwain.example"
+   },
+   {
+    "line": 7,
+    "name": "Jessamine Quarmby",
+    "state": "CA",
+    "type": "w2",
+    "email": "jessamine@kestrelwain.example"
+   },
+   {
+    "line": 8,
+    "name": "Gisela Haugland",
+    "state": "CA",
+    "type": "w2",
+    "email": "gisela.h@kestrelwain.example"
+   },
+   {
+    "line": 9,
+    "name": "Cornelius Fairclough",
+    "state": "CA",
+    "type": "w2",
+    "email": "cornelius@kestrelwain.example"
+   },
+   {
+    "line": 10,
+    "name": "Niamh Akintola",
+    "state": "CA",
+    "type": "w2",
+    "email": "n.akintola@kestrelwain.example"
+   },
+   {
+    "line": 11,
+    "name": "Hamish Rountree",
+    "state": "CA",
+    "type": "w2",
+    "email": "hamish@kestrelwain.example"
+   },
+   {
+    "line": 12,
+    "name": "Mirabel Dziedzic",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 13,
+    "name": "Oskar Hjelm",
+    "state": "CA",
+    "type": "w2",
+    "email": "oskar@kestrelwain.example"
+   },
+   {
+    "line": 14,
+    "name": "Marguerite Jablonski",
+    "state": "CA",
+    "type": "w2",
+    "email": "marguerite@kestrelwain.example"
+   },
+   {
+    "line": 15,
+    "name": "Peregrine Mullally",
+    "state": "CA",
+    "type": "w2",
+    "email": "peregrine@kestrelwain.example"
+   },
+   {
+    "line": 16,
+    "name": "Keziah Yeboah",
+    "state": "CA",
+    "type": "w2",
+    "email": "keziah@kestrelwain.example"
+   },
+   {
+    "line": 17,
+    "name": "Emmerich Lachance",
+    "state": "CA",
+    "type": "w2",
+    "email": "emmerich@kestrelwain.example"
+   },
+   {
+    "line": 18,
+    "name": "Winifred Arceneaux",
+    "state": "CA",
+    "type": "w2",
+    "email": "winifred@kestrelwain.example"
+   },
+   {
+    "line": 19,
+    "name": "Fergus Ndiaye",
+    "state": "CA",
+    "type": "w2",
+    "email": "fergus@kestrelwain.example"
+   },
+   {
+    "line": 20,
+    "name": "Thomasina Grzelak",
+    "state": "CA",
+    "type": "w2",
+    "email": "thomasina@kestrelwain.example"
+   },
+   {
+    "line": 21,
+    "name": "Lysander Pakula",
+    "state": "CA",
+    "type": "w2",
+    "email": "lysander@kestrelwain.example"
+   },
+   {
+    "line": 22,
+    "name": "Constance Ferrier",
+    "state": "CA",
+    "type": "w2",
+    "email": "constance@kestrelwain.example"
+   },
+   {
+    "line": 23,
+    "name": "Jethro Nethercott",
+    "state": "CA",
+    "type": "w2",
+    "email": "jethro@kestrelwain.example"
+   },
+   {
+    "line": 24,
+    "name": "Araminta Valderrama",
+    "state": "CA",
+    "type": "w2",
+    "email": "araminta@kestrelwain.example"
+   },
+   {
+    "line": 25,
+    "name": "Bartley Ngata",
+    "state": "CA",
+    "type": "w2",
+    "email": "bartley@kestrelwain.example"
+   },
+   {
+    "line": 26,
+    "name": "Ysabel Corriveau",
+    "state": "CA",
+    "type": "w2",
+    "email": "ysabel@kestrelwain.example"
+   },
+   {
+    "line": 27,
+    "name": "Ximena Larrabee",
+    "state": "CA",
+    "type": "w2",
+    "email": "ximena@kestrelwain.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 4,
+    "quote": "email | name | location | type"
+   },
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 2,
+    "quote": "All 23 of us are W-2, no contractors."
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 30,
+    "quote": "Pay schedule is twice a month, the 15th and the last business day."
+   },
+   {
+    "request": "F1.10",
+    "status": "promised",
+    "line": 31,
+    "quote": "I'll send you that address once IT sets it up."
+   }
+  ]
+ }
+}

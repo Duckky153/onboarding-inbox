@@ -1,0 +1,138 @@
+{
+ "fingerprint": "bcdd9b780c5b0cbf",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Celestine Ravenscroft",
+    "line": 5,
+    "quote": "It'll be me, Celestine Ravenscroft, CEO",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "It'll be me, Celestine Ravenscroft, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 7,
+    "quote": "census attached",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@fallowreach.example",
+    "line": 10,
+    "quote": "payroll email is payroll@fallowreach.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 11,
+    "quote": "Section 125: yes",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 14,
+    "quote": "we renew on 03/01/2027",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 8,
+    "name": "Wilmer Thorsby",
+    "email": "wilmer@fallowreach.example"
+   },
+   {
+    "line": 9,
+    "name": "Venetia Oakenshaw",
+    "email": "venetia@fallowreach.example"
+   }
+  ],
+  "questions": [
+   {
+    "line": 16,
+    "quote": "how soon can you start dealing with Thornwyck for us?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 7,
+    "quote": "census attached"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 7,
+    "quote": "census attached"
+   },
+   {
+    "request": "F2.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "It'll be me, Celestine Ravenscroft, CEO"
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 8,
+    "quote": "wilmer@fallowreach.example"
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 10,
+    "quote": "payroll email is payroll@fallowreach.example"
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 10,
+    "quote": "payroll email is payroll@fallowreach.example"
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 11,
+    "quote": "Section 125: yes"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 11,
+    "quote": "Section 125: yes"
+   },
+   {
+    "request": "F1.6",
+    "status": "promised",
+    "line": 12,
+    "quote": "she'll confirm it this week"
+   },
+   {
+    "request": "F2.5",
+    "status": "promised",
+    "line": 12,
+    "quote": "she'll confirm it this week"
+   }
+  ]
+ }
+}

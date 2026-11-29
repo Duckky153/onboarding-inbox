@@ -1,0 +1,71 @@
+{
+  "client": "S19",
+  "messages": {
+    "M1": {
+      "facts": [
+        {"fact": "audit.w2_count", "line": 5, "text": "3 W-2 employees", "value": 3, "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 6, "text": "first of December", "value": "2026-12-01", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_name", "line": 7, "text": "Owain Etheridge", "value": "Owain Etheridge", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_name", "line": 10, "text": "Ianthe Marchbank", "value": "Ianthe Marchbank", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_title", "line": 10, "text": "CEO", "value": "CEO", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {"fact": "audit.census", "line": 4, "text": "attached the census", "value": "received", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_notice", "line": 12, "text": "renewal notice", "value": "received", "sure": true, "kind": "new", "date": "2026-09-14"},
+        {"fact": "bor.legal_name", "line": 18, "text": "Thornquill Software, Inc.", "value": "Thornquill Software, Inc.", "sure": true, "kind": "new"},
+        {"fact": "audit.carrier", "line": 19, "text": "Vellumcrest Health", "value": "Vellumcrest Health", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 20, "text": "Medical - group #VCM448207", "value": "medical:VCM448207", "sure": true, "kind": "new"},
+        {"fact": "bor.group_numbers", "line": 21, "text": "Dental - group #VCD913566", "value": "dental:VCD913566", "sure": true, "kind": "new"},
+        {"fact": "audit.renewal_date", "line": 22, "text": "12/01/2026", "value": "2026-12-01", "sure": true, "kind": "same"},
+        {"fact": "setup.waiting_period", "line": 23, "text": "first of the month after 30 days of employment", "value": "first of month after 30 days", "sure": true, "kind": "new"},
+        {"fact": "bor.current_broker", "line": 31, "text": "Ashenhurst Benefit Advisors", "value": "Ashenhurst Benefit Advisors", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {"fact": "payroll.tool", "line": 12, "text": "Rippling", "value": "Rippling", "sure": true, "kind": "new"},
+        {"fact": "payroll.schedule", "line": 12, "text": "every other Friday", "value": "every two weeks", "sure": true, "kind": "new"},
+        {"fact": "payroll.admin_email", "line": 13, "text": "payroll@thornquill.example", "value": "payroll@thornquill.example", "sure": true, "kind": "new"},
+        {"fact": "payroll.section125", "line": 14, "text": "Section 125: no", "value": "no", "sure": true, "kind": "new"}
+      ],
+      "employees": [
+        {"line": 6, "name": "Ianthe Marchbank", "state": "CA", "type": "w2", "start_date": null, "email": "ianthe@thornquill.example"},
+        {"line": 7, "name": "Owain Etheridge", "state": "CA", "type": "w2", "start_date": null, "email": "owain@thornquill.example"},
+        {"line": 8, "name": "Perrine Gallowhill", "state": "CA", "type": "w2", "start_date": null, "email": "perrine@thornquill.example"},
+        {"line": 9, "name": "Saverio Lutterell", "state": "CA", "type": "contractor", "start_date": null, "email": "saverio@thornquill.example"},
+        {"line": 10, "name": "Dilys Ackroyd", "state": "CA", "type": "contractor", "start_date": null, "email": "dilys@thornquill.example"}
+      ],
+      "questions": [],
+      "answers": []
+    },
+    "M4": {
+      "facts": [
+        {"fact": "audit.call_held", "line": 3, "text": "walked them both through the cost audit", "value": "held", "sure": true, "kind": "new"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M5": {
+      "facts": [
+        {"fact": "bor.signed_letter", "line": 2, "text": "Signed by Ianthe Marchbank", "value": "received", "sure": true, "kind": "new"},
+        {"fact": "bor.signer_name", "line": 2, "text": "Ianthe Marchbank", "value": "Ianthe Marchbank", "sure": true, "kind": "same"}
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [],
+  "planted": [
+    {"case": "decoy:broker_contact", "fact": "bor.current_broker", "message": "M2"}
+  ]
+}

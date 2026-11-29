@@ -1,0 +1,271 @@
+{
+  "client": "S18",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 6,
+          "text": "6 W-2 employees",
+          "value": 6,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 8,
+          "text": "Rippling",
+          "value": "Rippling",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 8,
+          "text": "Folke Szabados",
+          "value": "Folke Szabados",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 10,
+          "text": "Tovah Esterhuizen",
+          "value": "Tovah Esterhuizen",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 10,
+          "text": "Co-founder & CEO",
+          "value": "Co-founder & CEO",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.census",
+          "line": 4,
+          "text": "attached: the census file",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_notice",
+          "line": 12,
+          "text": "group renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-09-10"
+        },
+        {
+          "fact": "bor.legal_name",
+          "line": 20,
+          "text": "Siltmoor Instruments, Inc.",
+          "value": "Siltmoor Instruments, Inc.",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 21,
+          "text": "Drummelin Health Plans",
+          "value": "Drummelin Health Plans",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 22,
+          "text": "Medical group no.: DH5180264",
+          "value": "medical:DH5180264",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 23,
+          "text": "1 Dec 2026",
+          "value": "2026-12-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 24,
+          "text": "first of the month after 30 days of employment",
+          "value": "first of month after 30 days",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.current_broker",
+          "line": 32,
+          "text": "Corviston Insurance Services",
+          "value": "Corviston Insurance Services",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "payroll.schedule",
+          "line": 18,
+          "text": "the 1st and the 15th",
+          "value": "twice a month",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 19,
+          "text": "payroll@siltmoor.example",
+          "value": "payroll@siltmoor.example",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.section125",
+          "line": 20,
+          "text": "Section 125: yes",
+          "value": "yes",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 6,
+          "name": "Tovah Esterhuizen",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "tovah@siltmoor.example"
+        },
+        {
+          "line": 7,
+          "name": "Folke Szabados",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "folke@siltmoor.example"
+        },
+        {
+          "line": 8,
+          "name": "Zdenka Ruskova",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "zdenka@siltmoor.example"
+        },
+        {
+          "line": 9,
+          "name": "Isidro Fairbrother",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "isidro@siltmoor.example"
+        },
+        {
+          "line": 10,
+          "name": "Henna Toivonen",
+          "state": "UT",
+          "type": "w2",
+          "start_date": null,
+          "email": "henna@siltmoor.example"
+        },
+        {
+          "line": 11,
+          "name": "Arvo Strathearn",
+          "state": "UT",
+          "type": "w2",
+          "start_date": null,
+          "email": "arvo@siltmoor.example"
+        },
+        {
+          "line": 12,
+          "name": "Liesbeth Dellacroce",
+          "state": "CA",
+          "type": "w2",
+          "start_date": "2026-10-19",
+          "email": "liesbeth@siltmoor.example"
+        },
+        {
+          "line": 13,
+          "name": "Yuval Hallworth",
+          "state": "UT",
+          "type": "w2",
+          "start_date": "2026-11-02",
+          "email": "yuval@siltmoor.example"
+        }
+      ],
+      "questions": [],
+      "answers": []
+    },
+    "M4": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked both of them through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "bor.signed_letter",
+          "line": 2,
+          "text": "Signed by Tovah Esterhuizen",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 2,
+          "text": "Tovah Esterhuizen",
+          "value": "Tovah Esterhuizen",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [],
+  "planted": [
+    {
+      "case": "decoy:notice_date",
+      "fact": "audit.renewal_date",
+      "message": "M2"
+    },
+    {
+      "case": "decoy:odd_number",
+      "fact": "bor.group_numbers",
+      "message": "M2"
+    }
+  ]
+}

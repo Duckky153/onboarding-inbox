@@ -1,0 +1,141 @@
+{
+ "fingerprint": "89fb8db4d164b76e",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked C. and J. through the cost audit",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 4,
+    "quote": "renewal 3/1/27, matches the notice",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Kestrelwain Software, Inc.",
+    "line": 5,
+    "quote": "Kestrelwain Software, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 60 days",
+    "line": 6,
+    "quote": "new-hire wait is first of the month after 60 days",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 7,
+    "quote": "Section 125 doc: yes",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Jessamine Quarmby",
+    "line": 8,
+    "quote": "Jessamine Quarmby runs it",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Ambervane",
+    "line": 3,
+    "quote": "Ambervane",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "legal name, C. read it off the plan doc: Kestrelwain Software, Inc."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "legal name, C. read it off the plan doc: Kestrelwain Software, Inc."
+   },
+   {
+    "request": "F3.1",
+    "status": "answered",
+    "line": 5,
+    "quote": "legal name, C. read it off the plan doc: Kestrelwain Software, Inc."
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 6,
+    "quote": "new-hire wait is first of the month after 60 days, C. keeping it as is"
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 6,
+    "quote": "new-hire wait is first of the month after 60 days, C. keeping it as is"
+   },
+   {
+    "request": "F3.2",
+    "status": "answered",
+    "line": 6,
+    "quote": "new-hire wait is first of the month after 60 days, C. keeping it as is"
+   },
+   {
+    "request": "F1.12",
+    "status": "answered",
+    "line": 7,
+    "quote": "Section 125 doc: yes, J. has the PDF and will email it"
+   },
+   {
+    "request": "F2.10",
+    "status": "answered",
+    "line": 7,
+    "quote": "Section 125 doc: yes, J. has the PDF and will email it"
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 7,
+    "quote": "Section 125 doc: yes, J. has the PDF and will email it"
+   },
+   {
+    "request": "F1.10",
+    "status": "promised",
+    "line": 9,
+    "quote": "J. sending the address once IT gets to it"
+   },
+   {
+    "request": "F2.9",
+    "status": "promised",
+    "line": 9,
+    "quote": "J. sending the address once IT gets to it"
+   },
+   {
+    "request": "F3.3",
+    "status": "promised",
+    "line": 9,
+    "quote": "J. sending the address once IT gets to it"
+   }
+  ]
+ }
+}

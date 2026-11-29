@@ -1,0 +1,77 @@
+{
+ "fingerprint": "c7e398f9601f57c0",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Cindermoor Health",
+    "line": 20,
+    "quote": "Carrier: Cindermoor Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 22,
+    "quote": "Renewal date: April 1st, 2027",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Forwarding the renewal notice Raimund at our broker sent last week, PDF attached.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 4,
+    "quote": "I've also attached the census file they used for this renewal so you're working",
+    "line_end": 5,
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Quillon Robotics, Inc.",
+    "line": 19,
+    "quote": "Group: Quillon Robotics, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical CMH4471902",
+    "line": 21,
+    "quote": "Medical group number: CMH4471902",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Penharrow Insurance Services",
+    "line": 32,
+    "quote": "Senior Account Manager, Penharrow Insurance Services",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 60 days",
+    "line": 23,
+    "quote": "Waiting period for new hires: first of the month after 60 days of employment",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

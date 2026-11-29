@@ -1,0 +1,93 @@
+{
+ "fingerprint": "129135a57eb15d57",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Ostrevane Health",
+    "line": 7,
+    "line_end": 8,
+    "quote": "Pebblekite Labs, Inc. has medical coverage with",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Pebblekite Labs, Inc.",
+    "line": 7,
+    "quote": "Pebblekite Labs, Inc. has medical coverage with",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical M7Q4Z9P2",
+    "line": 8,
+    "quote": "Ostrevane Health, group number M7Q4Z9P2.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental D3K8V1R6",
+    "line": 10,
+    "quote": "number D3K8V1R6. Renewal date: January 1, 2027.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 10,
+    "quote": "Renewal date: January 1, 2027.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 11,
+    "line_end": 12,
+    "quote": "New hires are eligible the first of the month",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 7,
+    "quote": "Pebblekite Labs, Inc. has medical coverage with"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 10,
+    "quote": "Renewal date: January 1, 2027."
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 7,
+    "quote": "Pebblekite Labs, Inc. has medical coverage with"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 8,
+    "quote": "Ostrevane Health, group number M7Q4Z9P2."
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 11,
+    "quote": "New hires are eligible the first of the month"
+   }
+  ]
+ }
+}

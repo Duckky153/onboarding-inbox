@@ -1,0 +1,74 @@
+{
+ "fingerprint": "d2a08f5a943c13f7",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "2",
+    "line": 18,
+    "quote": "just the 2 of us on W-2 since the spring",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Dunmarrow Health",
+    "line": 19,
+    "quote": "medical is with Dunmarrow Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 20,
+    "quote": "renewal is 2/1/27",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 21,
+    "quote": "payroll runs through ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Kenver Inchbald",
+    "line": 4,
+    "quote": "Kenver Inchbald (cc'd) runs ops and payroll here",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "kenver@pewterlark.example",
+    "line": 12,
+    "quote": "From: Kenver Inchbald <kenver@pewterlark.example>",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 21,
+    "quote": "I run it on the 15th and last day of the month",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 6,
+    "quote": "What's the order of things from here, do you need all our paperwork before a first call?",
+    "kind": "setup"
+   }
+  ],
+  "requests": []
+ }
+}

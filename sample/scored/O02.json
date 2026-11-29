@@ -1,0 +1,165 @@
+{
+ "client": "O02",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Brisvane Labs",
+ "domain": "brisvane.example",
+ "day0": "2026-09-14",
+ "contact": "Berit Venn",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Berit Venn",
+   "from_email": "berit@brisvane.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-14T09:12",
+   "subject": "Switching brokers",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "We have plans through VelaSure and are moving from",
+    "Pinecone Benefit House to your team. I think we're",
+    "three W-2s right now. Renewal is in November, I think.",
+    "I run ops and can pull the paperwork together."
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Berit Venn",
+   "from_email": "berit@brisvane.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-15T10:03",
+   "subject": "Fwd: Brisvane Labs renewal packet",
+   "attachments": [
+    "brisvane-renewal.pdf"
+   ],
+   "lines": [
+    "Forwarding what VelaSure sent.",
+    "---------- Forwarded message ---------",
+    "From: Nilo Fen <nilo@velasure.example>",
+    "Date: July 10, 2026",
+    "Subject: Brisvane Labs renewal notice",
+    "",
+    "Brisvane Labs, Inc. has these group lines:",
+    "Medical, group number: TM4Q8L2",
+    "Dental, group number: TD9R7K3",
+    "The medical plan renews November 1, 2026.",
+    "New hires are eligible the first of the month after hire.",
+    "Renewal details are in the attached renewal.",
+    "Mailing reference 481205. Service: 555-0138.",
+    "Nilo Fen, Pinecone Benefit House"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "team_list",
+   "channel": "email",
+   "from_name": "Berit Venn",
+   "from_email": "berit@brisvane.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-16T13:20",
+   "subject": "Roster and files",
+   "attachments": [
+    "census-sept.xlsx"
+   ],
+   "lines": [
+    "Here's the team list and the census file from Pinecone.",
+    "Name | Type | Work location | Start date | Work email",
+    "Berit Venn | W-2 | Oakland, CA | | berit@brisvane.example",
+    "Ivo Brask | employee | CA | | ivo@brisvane.example",
+    "Sela Orin | 1099 | CA | |",
+    "Tavi Noor | FT | Oregon | 10/05/2026 | tavi@brisvane.example"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Berit Venn",
+   "from_email": "berit@brisvane.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-18T08:45",
+   "subject": "Re: A few details",
+   "attachments": [
+    "section125-note.pdf"
+   ],
+   "lines": [
+    "Thanks, details here: we're four W-2 employees today.",
+    "The company legal name is Brisvane Labs, Inc.",
+    "Our current broker is Pinecone Benefit House.",
+    "Ivo will sign the letter, CEO. I'll confirm the wait later.",
+    "I use Gusto; I handle payroll at berit@brisvane.example.",
+    "We run payroll every other Friday. Section 125, not sure.",
+    "Ivo's email is ivo.brask@brisvane.example. Tavi starts Oct 5."
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-21T11:30",
+   "subject": "Call notes",
+   "attachments": [],
+   "lines": [
+    "- Walked Berit and Ivo through the cost audit on the call.",
+    "- Ivo asked: can Tavi join the plan before the start date?",
+    "- Sent broker of record letter for e-signature."
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "signed_letter",
+   "channel": "esign",
+   "from_name": "Signing service",
+   "from_email": "no-reply@sign.example",
+   "role": "service",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-22T15:06",
+   "subject": "Completed: Broker of record letter",
+   "attachments": [
+    "BOR-letter-signed.pdf"
+   ],
+   "lines": [
+    "All parties have signed.",
+    "Signed by Ivo Brask on September 22, 2026.",
+    "The signed copy is attached."
+   ]
+  },
+  {
+   "id": "M7",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Berit Venn",
+   "from_email": "berit@brisvane.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-09-23T09:10",
+   "subject": "Wait rule",
+   "attachments": [],
+   "lines": [
+    "Correction: new hires wait until the first of the month",
+    "after 30 days."
+   ]
+  }
+ ]
+}

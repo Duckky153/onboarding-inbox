@@ -1,0 +1,107 @@
+{
+ "fingerprint": "2c1508c5051652bc",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_date",
+    "value": "2026-12-01",
+    "line": 17,
+    "quote": "renew effective 12/01/2026",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Tamberlin Health",
+    "line": 17,
+    "quote": "Tamberlin Health",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 1,
+    "quote": "here's the renewal notice",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical TH40827Q",
+    "line": 20,
+    "quote": "Medical - group no. TH40827Q",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental TD5531870",
+    "line": 21,
+    "quote": "Dental - group no. TD5531870",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision TV2209AK",
+    "line": 22,
+    "quote": "Vision - group no. TV2209AK",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 24,
+    "quote": "coverage starts on the first of the month after 30 days",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 4,
+    "quote": "Gusto",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "promised",
+    "line": 4,
+    "quote": "Sorcha is pulling the people list out of Gusto, she said tomorrow."
+   },
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 17,
+    "quote": "Your group plans with Tamberlin Health are set to renew effective 12/01/2026."
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 1,
+    "quote": "here's the renewal notice"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 20,
+    "quote": "Medical - group no. TH40827Q"
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 24,
+    "quote": "Eligibility for new employees: coverage starts on the first of the month after 30 days"
+   }
+  ]
+ }
+}

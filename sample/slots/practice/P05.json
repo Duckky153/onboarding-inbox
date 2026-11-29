@@ -1,0 +1,63 @@
+{
+ "band": "26 or more",
+ "client": "P05",
+ "set": "practice",
+ "w2_current": 43,
+ "upcoming_hires": 1,
+ "contractors": 2,
+ "states": [
+  "CA",
+  "VA",
+  "NC"
+ ],
+ "payroll_tool": "Rippling",
+ "lines": [
+  "medical",
+  "dental"
+ ],
+ "day0": "2026-10-15",
+ "renewal_date": "2027-04-01",
+ "messages": [
+  "kickoff",
+  "notice_forward",
+  "team_list",
+  "question",
+  "reply",
+  "reply"
+ ],
+ "cases": [
+  {
+   "case": "missing",
+   "fact": "bor.legal_name"
+  },
+  {
+   "case": "missing",
+   "fact": "bor.signer_title"
+  },
+  {
+   "case": "unsure",
+   "fact": "setup.waiting_period"
+  },
+  {
+   "case": "advice"
+  },
+  {
+   "case": "advice"
+  },
+  {
+   "case": "setup_question"
+  }
+ ],
+ "decoys": [
+  "notice_date"
+ ],
+ "date_formats": [
+  "2027-03-01",
+  "3/1/27",
+  "Mar 1"
+ ],
+ "audit_call": "none",
+ "signed_letter": false,
+ "clean": false,
+ "writer": "claude"
+}

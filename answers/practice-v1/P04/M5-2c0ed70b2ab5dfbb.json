@@ -1,0 +1,26 @@
+{
+ "fingerprint": "2c0ed70b2ab5dfbb",
+ "attempts": 2,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked them both through the cost audit, Tullwood's renewal PDF as the starting point",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 5,
+    "quote": "once I sign, do you let Tullwood know or is that on us?",
+    "kind": "setup"
+   }
+  ],
+  "requests": []
+ }
+}

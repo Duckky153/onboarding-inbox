@@ -1,0 +1,58 @@
+{
+ "fingerprint": "083c8270b638f288",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "14",
+    "line": 2,
+    "quote": "14 W-2 folks I think",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Alderwick Benefits",
+    "line": 3,
+    "quote": "Currently on group plans with Alderwick Benefits.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Brindle Health",
+    "line": 4,
+    "quote": "Medical is with Brindle Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 4,
+    "quote": "renewal Jan 1, 2027",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 2,
+    "quote": "small California startup",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 6,
+    "quote": "Also, should we switch to a different medical plan?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

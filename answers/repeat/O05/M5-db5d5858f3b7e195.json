@@ -1,0 +1,159 @@
+{
+ "fingerprint": "db5d5858f3b7e195",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Niko Tamm",
+    "line": 1,
+    "quote": "Niko Tamm, CEO, will sign the BOR letter.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 1,
+    "quote": "Niko Tamm, CEO, will sign the BOR letter.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 2,
+    "quote": "We use Gusto; Paz Rill runs payroll at",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Paz Rill",
+    "line": 2,
+    "quote": "We use Gusto; Paz Rill runs payroll at",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "paz@cinderwake.example",
+    "line": 3,
+    "quote": "paz@cinderwake.example.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 3,
+    "quote": "Every two weeks.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "not sure",
+    "line": 4,
+    "quote": "Not sure yet.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 1,
+    "quote": "Niko Tamm, CEO, will sign the BOR letter."
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 1,
+    "quote": "Niko Tamm, CEO, will sign the BOR letter."
+   },
+   {
+    "request": "F3.3",
+    "status": "answered",
+    "line": 1,
+    "quote": "Niko Tamm, CEO, will sign the BOR letter."
+   },
+   {
+    "request": "F1.9",
+    "status": "answered",
+    "line": 2,
+    "quote": "We use Gusto; Paz Rill runs payroll at"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 2,
+    "quote": "We use Gusto; Paz Rill runs payroll at"
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 2,
+    "quote": "We use Gusto; Paz Rill runs payroll at"
+   },
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 2,
+    "quote": "We use Gusto; Paz Rill runs payroll at"
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 2,
+    "quote": "We use Gusto; Paz Rill runs payroll at"
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 2,
+    "quote": "We use Gusto; Paz Rill runs payroll at"
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 3,
+    "quote": "Every two weeks."
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 3,
+    "quote": "Every two weeks."
+   },
+   {
+    "request": "F3.6",
+    "status": "answered",
+    "line": 3,
+    "quote": "Every two weeks."
+   },
+   {
+    "request": "F1.12",
+    "status": "answered",
+    "line": 4,
+    "quote": "Section 125? Not sure yet."
+   },
+   {
+    "request": "F2.9",
+    "status": "answered",
+    "line": 4,
+    "quote": "Section 125? Not sure yet."
+   },
+   {
+    "request": "F3.7",
+    "status": "answered",
+    "line": 4,
+    "quote": "Section 125? Not sure yet."
+   }
+  ]
+ }
+}

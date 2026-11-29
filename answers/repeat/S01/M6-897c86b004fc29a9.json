@@ -1,0 +1,93 @@
+{
+ "fingerprint": "897c86b004fc29a9",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 5,
+    "quote": "Tavi works from Truckee, CA, not Reno.",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Tavi",
+    "state": "CA"
+   }
+  ],
+  "questions": [
+   {
+    "line": 9,
+    "quote": "do you need anything from Tavi directly, or is it just me and Marit?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 6,
+    "quote": "legal name still pending, C. waiting on their lawyer."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 6,
+    "quote": "legal name still pending, C. waiting on their lawyer."
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 6,
+    "quote": "legal name still pending, C. waiting on their lawyer."
+   },
+   {
+    "request": "F4.1",
+    "status": "promised",
+    "line": 6,
+    "quote": "legal name still pending, C. waiting on their lawyer."
+   },
+   {
+    "request": "F2.4",
+    "status": "promised",
+    "line": 8,
+    "quote": "Tavi's work email still to come"
+   },
+   {
+    "request": "F3.4",
+    "status": "promised",
+    "line": 8,
+    "quote": "Tavi's work email still to come"
+   },
+   {
+    "request": "F4.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "Tavi's work email still to come"
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "Tavi works from Truckee, CA, not Reno."
+   },
+   {
+    "request": "F3.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "Tavi works from Truckee, CA, not Reno."
+   },
+   {
+    "request": "F4.3",
+    "status": "answered",
+    "line": 5,
+    "quote": "Tavi works from Truckee, CA, not Reno."
+   }
+  ]
+ }
+}

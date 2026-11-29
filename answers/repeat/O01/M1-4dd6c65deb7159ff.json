@@ -1,0 +1,42 @@
+{
+ "fingerprint": "4dd6c65deb7159ff",
+ "attempts": 2,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "3",
+    "line": 2,
+    "quote": "3 W-2 folks today",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 4,
+    "quote": "I think medical renews Feb 1, 2027",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 2,
+    "quote": "small CA startup",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 4,
+    "quote": "Can you check whether",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

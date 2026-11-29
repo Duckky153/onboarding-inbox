@@ -1,0 +1,41 @@
+{
+ "fingerprint": "0ac54bdb8b8796e9",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 2,
+    "quote": "Walked Nikhil and Noor through the cost audit.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 3,
+    "quote": "Title: CEO.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 4,
+    "quote": "When do people get new ID cards?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 6,
+    "quote": "Hana's email still to come from Noor."
+   }
+  ]
+ }
+}

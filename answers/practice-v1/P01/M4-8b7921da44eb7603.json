@@ -1,0 +1,48 @@
+{
+ "fingerprint": "8b7921da44eb7603",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "promised",
+    "line": 3,
+    "quote": "so the roster slips a few days"
+   },
+   {
+    "request": "F1.5",
+    "status": "promised",
+    "line": 3,
+    "quote": "so the roster slips a few days"
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 3,
+    "quote": "so the roster slips a few days"
+   },
+   {
+    "request": "F2.3",
+    "status": "promised",
+    "line": 3,
+    "quote": "so the roster slips a few days"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 8,
+    "quote": "go through the signed contracts folder this week and get you the name."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 8,
+    "quote": "go through the signed contracts folder this week and get you the name."
+   }
+  ]
+ }
+}

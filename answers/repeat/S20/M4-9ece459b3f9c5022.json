@@ -1,0 +1,17 @@
+{
+ "fingerprint": "9ece459b3f9c5022",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [],
+  "employees": [],
+  "questions": [
+   {
+    "line": 2,
+    "quote": "when does the payroll part kick in, and does Kenver have to set anything up for it now?",
+    "kind": "setup"
+   }
+  ],
+  "requests": []
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "fingerprint": "700613bc5d25a1d4",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "presented the cost audit to both",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-01-01",
+    "line": 4,
+    "quote": "renewal the 1st of Jan",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 5,
+    "quote": "new-hire rule stays first of the month after hire",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

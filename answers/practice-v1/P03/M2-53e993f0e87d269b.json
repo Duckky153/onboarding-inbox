@@ -1,0 +1,85 @@
+{
+ "fingerprint": "53e993f0e87d269b",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 16,
+    "line_end": 17,
+    "quote": "renew on",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Renewal notice from Quellbrook is below",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 4,
+    "quote": "I also attached the census file",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical QB7730418",
+    "line": 19,
+    "quote": "Medical - group number QB7730418",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 21,
+    "line_end": 22,
+    "quote": "coverage begins on the first of the month after 30 days",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 17,
+    "quote": "1 Apr 2027. The line of coverage below renews for the new plan year:"
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 3,
+    "quote": "Renewal notice from Quellbrook is below"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 4,
+    "quote": "I also attached the census file"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 19,
+    "quote": "Medical - group number QB7730418"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 21,
+    "quote": "Eligibility for new employees: coverage begins on the first of the month after 30 days"
+   }
+  ]
+ }
+}

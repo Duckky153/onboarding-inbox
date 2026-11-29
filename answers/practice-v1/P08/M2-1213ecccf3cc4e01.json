@@ -1,0 +1,199 @@
+{
+ "fingerprint": "1213ecccf3cc4e01",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "23",
+    "line": 2,
+    "quote": "All 23 of us are W-2",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.schedule",
+    "value": "twice a month",
+    "line": 30,
+    "quote": "Pay schedule is twice a month",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Jessamine Quarmby",
+    "line": 1,
+    "quote": "Jessamine Quarmby, I run payroll and people ops here.",
+    "sure": true,
+    "kind": "correction"
+   }
+  ],
+  "employees": [
+   {
+    "line": 5,
+    "name": "Cressida Wickersham",
+    "type": "w2",
+    "email": "cressida@kestrelwain.example"
+   },
+   {
+    "line": 6,
+    "name": "Alaric Kovalenko",
+    "type": "w2",
+    "email": "alaric@kestrelwain.example"
+   },
+   {
+    "line": 7,
+    "name": "Jessamine Quarmby",
+    "type": "w2",
+    "email": "jessamine@kestrelwain.example"
+   },
+   {
+    "line": 8,
+    "name": "Gisela Haugland",
+    "type": "w2",
+    "email": "gisela.h@kestrelwain.example"
+   },
+   {
+    "line": 9,
+    "name": "Cornelius Fairclough",
+    "type": "w2",
+    "email": "cornelius@kestrelwain.example"
+   },
+   {
+    "line": 10,
+    "name": "Niamh Akintola",
+    "type": "w2",
+    "email": "n.akintola@kestrelwain.example"
+   },
+   {
+    "line": 11,
+    "name": "Hamish Rountree",
+    "type": "w2",
+    "email": "hamish@kestrelwain.example"
+   },
+   {
+    "line": 12,
+    "name": "Mirabel Dziedzic",
+    "type": "w2"
+   },
+   {
+    "line": 13,
+    "name": "Oskar Hjelm",
+    "type": "w2",
+    "email": "oskar@kestrelwain.example"
+   },
+   {
+    "line": 14,
+    "name": "Marguerite Jablonski",
+    "type": "w2",
+    "email": "marguerite@kestrelwain.example"
+   },
+   {
+    "line": 15,
+    "name": "Peregrine Mullally",
+    "type": "w2",
+    "email": "peregrine@kestrelwain.example"
+   },
+   {
+    "line": 16,
+    "name": "Keziah Yeboah",
+    "type": "w2",
+    "email": "keziah@kestrelwain.example"
+   },
+   {
+    "line": 17,
+    "name": "Emmerich Lachance",
+    "type": "w2",
+    "email": "emmerich@kestrelwain.example"
+   },
+   {
+    "line": 18,
+    "name": "Winifred Arceneaux",
+    "type": "w2",
+    "email": "winifred@kestrelwain.example"
+   },
+   {
+    "line": 19,
+    "name": "Fergus Ndiaye",
+    "type": "w2",
+    "email": "fergus@kestrelwain.example"
+   },
+   {
+    "line": 20,
+    "name": "Thomasina Grzelak",
+    "type": "w2",
+    "email": "thomasina@kestrelwain.example"
+   },
+   {
+    "line": 21,
+    "name": "Lysander Pakula",
+    "type": "w2",
+    "email": "lysander@kestrelwain.example"
+   },
+   {
+    "line": 22,
+    "name": "Constance Ferrier",
+    "type": "w2",
+    "email": "constance@kestrelwain.example"
+   },
+   {
+    "line": 23,
+    "name": "Jethro Nethercott",
+    "type": "w2",
+    "email": "jethro@kestrelwain.example"
+   },
+   {
+    "line": 24,
+    "name": "Araminta Valderrama",
+    "type": "w2",
+    "email": "araminta@kestrelwain.example"
+   },
+   {
+    "line": 25,
+    "name": "Bartley Ngata",
+    "type": "w2",
+    "email": "bartley@kestrelwain.example"
+   },
+   {
+    "line": 26,
+    "name": "Ysabel Corriveau",
+    "type": "w2",
+    "email": "ysabel@kestrelwain.example"
+   },
+   {
+    "line": 27,
+    "name": "Ximena Larrabee",
+    "type": "w2",
+    "email": "ximena@kestrelwain.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 4,
+    "quote": "email | name | location | type"
+   },
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 2,
+    "quote": "All 23 of us are W-2"
+   },
+   {
+    "request": "F1.10",
+    "status": "promised",
+    "line": 31,
+    "quote": "I'll send you that address once IT sets it up."
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 30,
+    "quote": "Pay schedule is twice a month"
+   }
+  ]
+ }
+}

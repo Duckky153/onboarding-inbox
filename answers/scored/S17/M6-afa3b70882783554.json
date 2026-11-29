@@ -1,0 +1,26 @@
+{
+ "fingerprint": "afa3b70882783554",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "- walked Nadira and Ferris through the cost audit, renewal PDF + census as the base",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 4,
+    "quote": "F. asked: can Jarrah stay on our plan even though he's out of state?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "fingerprint": "2d35c76885cb9e60",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 8,
+    "quote": "The plan renews 3/1/27",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 3,
+    "quote": "I'll forward it"
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 3,
+    "quote": "I'll forward it"
+   },
+   {
+    "request": "F3.1",
+    "status": "promised",
+    "line": 3,
+    "quote": "I'll forward it"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 6,
+    "quote": "I'll pull it off their latest invoice and send it along with the census."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 6,
+    "quote": "I'll pull it off their latest invoice and send it along with the census."
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 6,
+    "quote": "I'll pull it off their latest invoice and send it along with the census."
+   }
+  ]
+ }
+}

@@ -1,0 +1,686 @@
+{
+ "client": "P02",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 5,
+     "text": "28 W-2 people",
+     "value": 28,
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 5,
+     "text": "California",
+     "value": "CA",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 6,
+     "text": "Sorrelfield",
+     "value": "Sorrelfield",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 6,
+     "text": "Mar 1",
+     "value": "2027-03-01",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 7,
+     "text": "Deel",
+     "value": "Deel",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_name",
+     "line": 7,
+     "text": "Saoirse Ferrante runs it",
+     "value": "Saoirse Ferrante",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 8,
+     "text": "signer for the broker letter is Ambrose",
+     "value": "Ambrose",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 13,
+     "text": "should we move to a richer plan at renewal?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_notice",
+     "line": 6,
+     "text": "Your group renewal notice",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-10-01"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 11,
+     "text": "Sorrelfield Health",
+     "value": "Sorrelfield Health",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 13,
+     "text": "Velloway Analytics, Inc.",
+     "value": "Velloway Analytics, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 14,
+     "text": "Medical, group number SF0418823",
+     "value": "medical:SF0418823",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 15,
+     "text": "2027-03-01",
+     "value": "2027-03-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 16,
+     "text": "first of the month following date of hire",
+     "value": "first of month after hire",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [
+    {
+     "fact": "bor.signer_name",
+     "line": 35,
+     "text": "Ottoline Brannagh",
+     "value": "Ottoline Brannagh",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 35,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 36,
+     "text": "saoirse@velloway.example",
+     "value": "saoirse@velloway.example",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 36,
+     "text": "twice a month",
+     "value": "twice a month",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [
+    {
+     "line": 5,
+     "name": "Ottoline Brannagh",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ottoline@velloway.example"
+    },
+    {
+     "line": 6,
+     "name": "Ambrose Quayle",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ambrose@velloway.example"
+    },
+    {
+     "line": 7,
+     "name": "Saoirse Ferrante",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "saoirse@velloway.example"
+    },
+    {
+     "line": 8,
+     "name": "Cosmo Pennington",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "cosmo@velloway.example"
+    },
+    {
+     "line": 9,
+     "name": "Lazlo Kerrigan",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "lazlo@velloway.example"
+    },
+    {
+     "line": 10,
+     "name": "Ruairi Nakashima",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ruairi@velloway.example"
+    },
+    {
+     "line": 11,
+     "name": "Benedikt Mwangi",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "benedikt@velloway.example"
+    },
+    {
+     "line": 12,
+     "name": "Dashiell Iwasaki",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "dashiell@velloway.example"
+    },
+    {
+     "line": 13,
+     "name": "Odalys Ferreira",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "odalys@velloway.example"
+    },
+    {
+     "line": 14,
+     "name": "Leopold Beaumont",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "leopold@velloway.example"
+    },
+    {
+     "line": 15,
+     "name": "Wilhelmina Okwu",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "wilhelmina@velloway.example"
+    },
+    {
+     "line": 16,
+     "name": "Caspian Andrade",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "caspian@velloway.example"
+    },
+    {
+     "line": 17,
+     "name": "Ignatius Varga",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ignatius@velloway.example"
+    },
+    {
+     "line": 18,
+     "name": "Linnea Thibodeaux",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "linnea@velloway.example"
+    },
+    {
+     "line": 19,
+     "name": "Mattias Ashdown",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "mattias@velloway.example"
+    },
+    {
+     "line": 20,
+     "name": "Noor Gwynn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "noor@velloway.example"
+    },
+    {
+     "line": 21,
+     "name": "Octavian Lowe",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "octavian@velloway.example"
+    },
+    {
+     "line": 22,
+     "name": "Perpetua Rasmussen",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "perpetua@velloway.example"
+    },
+    {
+     "line": 23,
+     "name": "Quincy Tsakalos",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "quincy@velloway.example"
+    },
+    {
+     "line": 24,
+     "name": "Elspeth Corcoran",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "elspeth@velloway.example"
+    },
+    {
+     "line": 25,
+     "name": "Kasimir Dlamini",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "kasimir@velloway.example"
+    },
+    {
+     "line": 26,
+     "name": "Severin Brightman",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "severin@velloway.example"
+    },
+    {
+     "line": 27,
+     "name": "Wendeline Hargreave",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "wendeline@velloway.example"
+    },
+    {
+     "line": 28,
+     "name": "Anselm Dumont",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "anselm@velloway.example"
+    },
+    {
+     "line": 29,
+     "name": "Giselle Quiroga",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "giselle@velloway.example"
+    },
+    {
+     "line": 30,
+     "name": "Fintan Ahlgren",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "fintan@velloway.example"
+    },
+    {
+     "line": 31,
+     "name": "Mireille Sato",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "mireille@velloway.example"
+    },
+    {
+     "line": 32,
+     "name": "Evander Ilunga",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "evander@velloway.example"
+    },
+    {
+     "line": 33,
+     "name": "Junia Tavora",
+     "state": "CA",
+     "type": "w2",
+     "start_date": "2026-11-02",
+     "email": null
+    }
+   ],
+   "questions": [
+    {
+     "line": 38,
+     "text": "Want it as a spreadsheet instead?",
+     "kind": "setup"
+    }
+   ],
+   "answers": [
+    {
+     "request": "R1",
+     "ask": "employee_list",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R1",
+     "ask": "census",
+     "status": "promised",
+     "line": 37
+    },
+    {
+     "request": "R1",
+     "ask": "current_broker",
+     "status": "promised",
+     "line": 37
+    },
+    {
+     "request": "R1",
+     "ask": "signer",
+     "status": "answered",
+     "line": 35
+    },
+    {
+     "request": "R1",
+     "ask": "admin_email",
+     "status": "answered",
+     "line": 36
+    },
+    {
+     "request": "R1",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 36
+    },
+    {
+     "request": "R1",
+     "ask": "section125",
+     "status": "promised",
+     "line": 37
+    }
+   ]
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "bor.signer_name",
+     "line": 3,
+     "text": "Ottoline Brannagh",
+     "value": "Ottoline Brannagh",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 3,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 5,
+     "text": "Section 125: yes",
+     "value": "yes",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.work_states",
+     "line": 7,
+     "text": "Reno",
+     "value": "NV",
+     "sure": true,
+     "kind": "correction"
+    }
+   ],
+   "employees": [
+    {
+     "line": 4,
+     "name": "Junia Tavora",
+     "email": "junia@velloway.example"
+    },
+    {
+     "line": 7,
+     "name": "Kasimir Dlamini",
+     "state": "NV"
+    }
+   ],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R2",
+     "ask": "signer",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R2",
+     "ask": "work_emails",
+     "status": "answered",
+     "line": 4
+    },
+    {
+     "request": "R2",
+     "ask": "section125",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R2",
+     "ask": "census",
+     "status": "promised",
+     "line": 10
+    },
+    {
+     "request": "R2",
+     "ask": "current_broker",
+     "status": "promised",
+     "line": 10
+    }
+   ]
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "audit.renewal_date",
+     "line": 8,
+     "text": "3/1/27",
+     "value": "2027-03-01",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R3",
+     "ask": "census",
+     "status": "promised",
+     "line": 3
+    },
+    {
+     "request": "R3",
+     "ask": "current_broker",
+     "status": "promised",
+     "line": 6
+    }
+   ]
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "current_broker"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": true
+  },
+  {
+   "id": "R2",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "census"
+    },
+    {
+     "group": "current_broker"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Junia Tavora"
+     ]
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "bor.signer_name",
+     "values": [
+      "Ambrose",
+      "Ottoline Brannagh"
+     ]
+    }
+   ],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M4",
+   "asks": [
+    {
+     "group": "census"
+    },
+    {
+     "group": "current_broker"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R4",
+   "after": "M5",
+   "asks": [
+    {
+     "group": "census"
+    },
+    {
+     "group": "current_broker"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  }
+ ],
+ "planted": [
+  {
+   "case": "missing",
+   "fact": "audit.census",
+   "message": "M5"
+  },
+  {
+   "case": "missing",
+   "fact": "bor.current_broker",
+   "message": "M5"
+  },
+  {
+   "case": "two_answers",
+   "fact": "bor.signer_name",
+   "message": "M3"
+  },
+  {
+   "case": "corrected",
+   "fact": "payroll.work_states",
+   "message": "M4"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M1"
+  },
+  {
+   "case": "setup_question",
+   "fact": null,
+   "message": "M3"
+  }
+ ]
+}

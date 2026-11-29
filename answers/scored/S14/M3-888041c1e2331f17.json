@@ -1,0 +1,348 @@
+{
+ "fingerprint": "888041c1e2331f17",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 8,
+    "quote": "San Francisco, CA",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 41,
+    "quote": "Richmond, VA",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 8,
+    "name": "Concetta Ruelle",
+    "state": "CA",
+    "type": "w2",
+    "email": "concetta@tallowfen.example"
+   },
+   {
+    "line": 9,
+    "name": "Tirzah Ellingworth",
+    "state": "CA",
+    "type": "w2",
+    "email": "tirzah@tallowfen.example"
+   },
+   {
+    "line": 10,
+    "name": "Achille Barbosa",
+    "state": "CA",
+    "type": "w2",
+    "email": "achille@tallowfen.example"
+   },
+   {
+    "line": 11,
+    "name": "Akosua Lindemann",
+    "state": "CA",
+    "type": "w2",
+    "email": "akosua@tallowfen.example"
+   },
+   {
+    "line": 12,
+    "name": "Afonso Kettlewell",
+    "state": "CA",
+    "type": "w2",
+    "email": "afonso@tallowfen.example"
+   },
+   {
+    "line": 13,
+    "name": "Amira Sheringham",
+    "state": "CA",
+    "type": "w2",
+    "email": "amira@tallowfen.example"
+   },
+   {
+    "line": 14,
+    "name": "Arjun Holmberg",
+    "state": "CA",
+    "type": "w2",
+    "email": "arjun@tallowfen.example"
+   },
+   {
+    "line": 15,
+    "name": "Ayaka Brightwater",
+    "state": "CA",
+    "type": "w2",
+    "email": "ayaka@tallowfen.example"
+   },
+   {
+    "line": 16,
+    "name": "Beatriz Okamoto",
+    "state": "CA",
+    "type": "w2",
+    "email": "beatriz@tallowfen.example"
+   },
+   {
+    "line": 17,
+    "name": "Bongani Cottingham",
+    "state": "CA",
+    "type": "w2",
+    "email": "bongani@tallowfen.example"
+   },
+   {
+    "line": 18,
+    "name": "Calista Iyer",
+    "state": "CA",
+    "type": "w2",
+    "email": "calista@tallowfen.example"
+   },
+   {
+    "line": 19,
+    "name": "Chidi Valadares",
+    "state": "CA",
+    "type": "w2",
+    "email": "chidi@tallowfen.example"
+   },
+   {
+    "line": 20,
+    "name": "Corrado Pillai",
+    "state": "CA",
+    "type": "w2",
+    "email": "corrado@tallowfen.example"
+   },
+   {
+    "line": 21,
+    "name": "Dariush Lanyon",
+    "state": "CA",
+    "type": "w2",
+    "email": "dariush@tallowfen.example"
+   },
+   {
+    "line": 22,
+    "name": "Defne Hartsough",
+    "state": "CA",
+    "type": "w2",
+    "email": "defne@tallowfen.example"
+   },
+   {
+    "line": 23,
+    "name": "Efua Nordin",
+    "state": "CA",
+    "type": "w2",
+    "email": "efua@tallowfen.example"
+   },
+   {
+    "line": 24,
+    "name": "Emiliano Rosewarne",
+    "state": "CA",
+    "type": "w2",
+    "email": "emiliano@tallowfen.example"
+   },
+   {
+    "line": 25,
+    "name": "Euphemia Takeda",
+    "state": "CA",
+    "type": "w2",
+    "email": "euphemia@tallowfen.example"
+   },
+   {
+    "line": 26,
+    "name": "Farid Quigley",
+    "state": "CA",
+    "type": "w2",
+    "email": "farid@tallowfen.example"
+   },
+   {
+    "line": 27,
+    "name": "Gwendolen Sowunmi",
+    "state": "CA",
+    "type": "w2",
+    "email": "gwendolen@tallowfen.example"
+   },
+   {
+    "line": 28,
+    "name": "Haruka Tierney",
+    "state": "CA",
+    "type": "w2",
+    "email": "haruka@tallowfen.example"
+   },
+   {
+    "line": 29,
+    "name": "Ishaan Bolitho",
+    "state": "CA",
+    "type": "w2",
+    "email": "ishaan@tallowfen.example"
+   },
+   {
+    "line": 30,
+    "name": "Jiwoo Ferraro",
+    "state": "CA",
+    "type": "w2",
+    "email": "jiwoo@tallowfen.example"
+   },
+   {
+    "line": 31,
+    "name": "Kavya Ormerod",
+    "state": "CA",
+    "type": "w2",
+    "email": "kavya@tallowfen.example"
+   },
+   {
+    "line": 32,
+    "name": "Lazarus Yildiz",
+    "state": "CA",
+    "type": "w2",
+    "email": "lazarus@tallowfen.example"
+   },
+   {
+    "line": 33,
+    "name": "Leonor Gagnon",
+    "state": "CA",
+    "type": "w2",
+    "email": "leonor@tallowfen.example"
+   },
+   {
+    "line": 34,
+    "name": "Majken Ibekwe",
+    "state": "CA",
+    "type": "w2",
+    "email": "majken@tallowfen.example"
+   },
+   {
+    "line": 35,
+    "name": "Mateus Rawcliffe",
+    "state": "CA",
+    "type": "w2",
+    "email": "mateus@tallowfen.example"
+   },
+   {
+    "line": 36,
+    "name": "Nandini Wikstrom",
+    "state": "CA",
+    "type": "w2",
+    "email": "nandini@tallowfen.example"
+   },
+   {
+    "line": 37,
+    "name": "Obinna Tedesco",
+    "state": "CA",
+    "type": "w2",
+    "email": "obinna@tallowfen.example"
+   },
+   {
+    "line": 38,
+    "name": "Padraig Lockhart",
+    "state": "CA",
+    "type": "w2",
+    "email": "padraig@tallowfen.example"
+   },
+   {
+    "line": 39,
+    "name": "Rodrigo Vickery",
+    "state": "CA",
+    "type": "w2",
+    "email": "rodrigo@tallowfen.example"
+   },
+   {
+    "line": 40,
+    "name": "Seoyeon Dahlgren",
+    "state": "CA",
+    "type": "w2",
+    "email": "seoyeon@tallowfen.example"
+   },
+   {
+    "line": 41,
+    "name": "Remigio Strachan",
+    "state": "VA",
+    "type": "w2",
+    "email": "remigio@tallowfen.example"
+   },
+   {
+    "line": 42,
+    "name": "Stellan Akinyemi",
+    "state": "VA",
+    "type": "w2",
+    "email": "stellan@tallowfen.example"
+   },
+   {
+    "line": 43,
+    "name": "Tanvi Kovacs",
+    "state": "VA",
+    "type": "w2",
+    "email": "tanvi@tallowfen.example"
+   },
+   {
+    "line": 44,
+    "name": "Dorotea Sengupta",
+    "state": "VA",
+    "type": "w2",
+    "email": "dorotea@tallowfen.example"
+   },
+   {
+    "line": 45,
+    "name": "Timur Callaghan",
+    "state": "VA",
+    "type": "w2",
+    "email": "timur@tallowfen.example"
+   },
+   {
+    "line": 46,
+    "name": "Yetunde Pettersen",
+    "state": "VA",
+    "type": "w2",
+    "email": "yetunde@tallowfen.example"
+   },
+   {
+    "line": 47,
+    "name": "Emre Abara",
+    "state": "VA",
+    "type": "w2"
+   },
+   {
+    "line": 48,
+    "name": "Zoltan Matsuda",
+    "state": "VA",
+    "type": "w2",
+    "email": "zoltan@tallowfen.example"
+   },
+   {
+    "line": 49,
+    "name": "Huong Merriweather",
+    "state": "VA",
+    "type": "w2",
+    "email": "huong@tallowfen.example"
+   },
+   {
+    "line": 50,
+    "name": "Itzel Navarrete",
+    "state": "VA",
+    "type": "w2"
+   },
+   {
+    "line": 51,
+    "name": "Samira Thwaite",
+    "state": "VA",
+    "type": "w2",
+    "email": "samira@tallowfen.example"
+   },
+   {
+    "line": 52,
+    "name": "Ronan Esteves",
+    "state": "VA",
+    "type": "w2"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Full team list below, exported from Deel this morning."
+   }
+  ]
+ }
+}

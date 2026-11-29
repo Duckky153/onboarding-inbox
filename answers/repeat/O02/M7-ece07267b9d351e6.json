@@ -1,0 +1,21 @@
+{
+ "fingerprint": "ece07267b9d351e6",
+ "attempts": 2,
+ "reply": {
+  "message_id": "M7",
+  "facts": [
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 1,
+    "line_end": 2,
+    "quote": "Correction: new hires wait until the first of the month",
+    "sure": true,
+    "kind": "correction"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": []
+ }
+}

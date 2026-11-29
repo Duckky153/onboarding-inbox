@@ -1,0 +1,45 @@
+{
+ "note": "Counts only, from the private usage log of every AI call this build made. Billed: nothing (a flat-rate plan, no pay-per-call key). The list price is what the same tokens would cost at the published per-token rate.",
+ "runs": {
+  "practice-v1": {
+   "calls": 80,
+   "tokens": 322872,
+   "list_price_equivalent_usd": 1.06
+  },
+  "practice-v2": {
+   "calls": 54,
+   "tokens": 223629,
+   "list_price_equivalent_usd": 0.73
+  },
+  "repeat": {
+   "calls": 172,
+   "tokens": 691217,
+   "list_price_equivalent_usd": 1.73
+  },
+  "scored": {
+   "calls": 171,
+   "tokens": 692707,
+   "list_price_equivalent_usd": 2.19
+  },
+  "scored (page client D01)": {
+   "calls": 6,
+   "tokens": 24105,
+   "list_price_equivalent_usd": 0.08
+  },
+  "smoke": {
+   "calls": 3,
+   "tokens": 11349,
+   "list_price_equivalent_usd": 0.04
+  },
+  "smoke-canary": {
+   "calls": 2,
+   "tokens": 13450,
+   "list_price_equivalent_usd": 0.0
+  }
+ },
+ "total": {
+  "calls": 488,
+  "tokens": 1979329,
+  "list_price_equivalent_usd": 5.84
+ }
+}

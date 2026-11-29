@@ -1,0 +1,135 @@
+{
+ "fingerprint": "71832bb8c33a2872",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Casimira Tregenza",
+    "line": 5,
+    "quote": "Casimira Tregenza signs",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 5,
+    "quote": "she's our CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "ninian@ombrevale.example",
+    "line": 6,
+    "quote": "ninian@ombrevale.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 60 days",
+    "line": 7,
+    "quote": "I think coverage starts the first of the month after 60 days",
+    "sure": false,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 5,
+    "quote": "BOR letter: Casimira Tregenza signs, she's our CEO."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "BOR letter: Casimira Tregenza signs, she's our CEO."
+   },
+   {
+    "request": "F3.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "BOR letter: Casimira Tregenza signs, she's our CEO."
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 6,
+    "quote": "Anything payroll can come to me at ninian@ombrevale.example."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 6,
+    "quote": "Anything payroll can come to me at ninian@ombrevale.example."
+   },
+   {
+    "request": "F3.6",
+    "status": "answered",
+    "line": 6,
+    "quote": "Anything payroll can come to me at ninian@ombrevale.example."
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 7,
+    "quote": "I think coverage starts the first of the month after 60 days"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "I think coverage starts the first of the month after 60 days"
+   },
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "I think coverage starts the first of the month after 60 days"
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 9,
+    "quote": "will forward when it lands"
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 9,
+    "quote": "will forward when it lands"
+   },
+   {
+    "request": "F3.2",
+    "status": "promised",
+    "line": 9,
+    "quote": "will forward when it lands"
+   },
+   {
+    "request": "F1.1",
+    "status": "promised",
+    "line": 10,
+    "quote": "I'll clean it up and send it next week"
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 10,
+    "quote": "I'll clean it up and send it next week"
+   },
+   {
+    "request": "F3.1",
+    "status": "promised",
+    "line": 10,
+    "quote": "I'll clean it up and send it next week"
+   }
+  ]
+ }
+}

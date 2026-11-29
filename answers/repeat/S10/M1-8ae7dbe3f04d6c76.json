@@ -1,0 +1,58 @@
+{
+ "fingerprint": "8ae7dbe3f04d6c76",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "7",
+    "line": 6,
+    "quote": "7 of us on W-2",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Tamberlin Health",
+    "line": 7,
+    "quote": "health plan is with Tamberlin Health I think",
+    "sure": false,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2026-12-01",
+    "line": 8,
+    "quote": "it renews December 1st",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 9,
+    "quote": "payroll is Gusto",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Sorcha Vaillancourt",
+    "line": 9,
+    "quote": "Sorcha Vaillancourt runs it",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 12,
+    "quote": "can our 2 contractors get on the medical plan if they want, or is it W-2 only?",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

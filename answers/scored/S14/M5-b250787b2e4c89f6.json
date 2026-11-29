@@ -1,0 +1,119 @@
+{
+ "fingerprint": "b250787b2e4c89f6",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Concetta Ruelle",
+    "line": 6,
+    "quote": "Signer for the broker of record letter is Concetta Ruelle, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 6,
+    "quote": "Signer for the broker of record letter is Concetta Ruelle, CEO.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@tallowfen.example",
+    "line": 7,
+    "quote": "use payroll@tallowfen.example",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.census",
+    "value": "received",
+    "line": 5,
+    "quote": "Census is attached",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 5,
+    "quote": "Census is attached"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 5,
+    "quote": "Census is attached"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 6,
+    "quote": "Signer for the broker of record letter is Concetta Ruelle, CEO."
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 6,
+    "quote": "Signer for the broker of record letter is Concetta Ruelle, CEO."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "use payroll@tallowfen.example"
+   },
+   {
+    "request": "F2.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "use payroll@tallowfen.example"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 8,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 10,
+    "quote": "I'm digging the contract out of our files and will send it next Friday."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 10,
+    "quote": "I'm digging the contract out of our files and will send it next Friday."
+   },
+   {
+    "request": "F2.4",
+    "status": "promised",
+    "line": 12,
+    "quote": "I'll send"
+   }
+  ]
+ }
+}

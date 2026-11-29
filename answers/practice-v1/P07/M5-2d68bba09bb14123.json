@@ -1,0 +1,54 @@
+{
+ "fingerprint": "2d68bba09bb14123",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked C and E through the cost audit",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-03-01",
+    "line": 4,
+    "quote": "C confirmed renewal is March, the 1st, matches the notice",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 5,
+    "quote": "new-hire wait: 1st of the month after 30 days",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 9,
+    "name": "Emeric"
+   }
+  ],
+  "questions": [
+   {
+    "line": 6,
+    "quote": "do I have to change anything in ADP before March or will you tell me?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F3.5",
+    "status": "answered",
+    "line": 5,
+    "quote": "new-hire wait: 1st of the month after 30 days"
+   }
+  ]
+ }
+}

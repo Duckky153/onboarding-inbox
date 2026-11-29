@@ -1,0 +1,167 @@
+{
+ "fingerprint": "f2580af707b8898f",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 3,
+    "quote": "Oakland CA",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NV",
+    "line": 15,
+    "quote": "Nevada",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 3,
+    "name": "Nessa Vale",
+    "state": "CA",
+    "type": "w2",
+    "email": "nessa@pinelatticelabs.example"
+   },
+   {
+    "line": 4,
+    "name": "Ivo Kett",
+    "state": "CA",
+    "type": "w2",
+    "email": "ivo@pinelatticelabs.example"
+   },
+   {
+    "line": 5,
+    "name": "Pella Norn",
+    "state": "CA",
+    "email": "pella@pinelatticelabs.example"
+   },
+   {
+    "line": 6,
+    "name": "Jori Elm",
+    "state": "CA",
+    "type": "w2",
+    "email": "jori@pinelatticelabs.example"
+   },
+   {
+    "line": 7,
+    "name": "Tavi Sorn",
+    "state": "CA",
+    "type": "w2",
+    "email": "tavi@pinelatticelabs.example"
+   },
+   {
+    "line": 8,
+    "name": "Minna Fen",
+    "state": "CA",
+    "type": "w2",
+    "email": "minna@pinelatticelabs.example"
+   },
+   {
+    "line": 9,
+    "name": "Aven Quill",
+    "state": "CA",
+    "type": "w2",
+    "email": "aven@pinelatticelabs.example"
+   },
+   {
+    "line": 10,
+    "name": "Miro Berge",
+    "state": "CA",
+    "type": "w2",
+    "email": "miro@pinelatticelabs.example"
+   },
+   {
+    "line": 11,
+    "name": "Sela Brin",
+    "state": "CA",
+    "type": "w2",
+    "email": "sela@pinelatticelabs.example"
+   },
+   {
+    "line": 12,
+    "name": "Oren Vask",
+    "state": "CA",
+    "type": "w2",
+    "email": "oren@pinelatticelabs.example"
+   },
+   {
+    "line": 13,
+    "name": "Davi Rell",
+    "state": "CA",
+    "type": "w2",
+    "email": "davi@pinelatticelabs.example"
+   },
+   {
+    "line": 14,
+    "name": "Kiri Aune",
+    "state": "CA",
+    "type": "w2",
+    "email": "kiri@pinelatticelabs.example"
+   },
+   {
+    "line": 15,
+    "name": "Noora Engen",
+    "state": "NV",
+    "type": "contractor",
+    "email": "noora@pinelatticelabs.example"
+   },
+   {
+    "line": 16,
+    "name": "Toma Venn",
+    "state": "CA",
+    "type": "w2",
+    "start_date": "2026-11-02",
+    "email": "toma@pinelatticelabs.example"
+   },
+   {
+    "line": 17,
+    "name": "Yuli Kes",
+    "state": "CA",
+    "type": "w2",
+    "email": "yuli@pinelatticelabs.example"
+   },
+   {
+    "line": 18,
+    "name": "Renn Pavo",
+    "state": "CA",
+    "type": "w2",
+    "email": "renn@pinelatticelabs.example"
+   },
+   {
+    "line": 19,
+    "name": "Uma Dorr",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 20,
+    "name": "Cato Wynn",
+    "state": "CA",
+    "type": "w2",
+    "email": "cato@pinelatticelabs.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here is the team list from our sheet."
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 1,
+    "quote": "Here is the team list from our sheet."
+   }
+  ]
+ }
+}

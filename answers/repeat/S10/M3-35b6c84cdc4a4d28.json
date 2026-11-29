@@ -1,0 +1,113 @@
+{
+ "fingerprint": "35b6c84cdc4a4d28",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.schedule",
+    "value": "every two weeks",
+    "line": 19,
+    "quote": "We run payroll every other Friday",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Matthias Cheverton",
+    "state": "CA",
+    "type": "w2",
+    "email": "matthias@pindrelle.example"
+   },
+   {
+    "line": 8,
+    "name": "Sorcha Vaillancourt",
+    "state": "CA",
+    "type": "w2",
+    "email": "sorcha@pindrelle.example"
+   },
+   {
+    "line": 9,
+    "name": "Torsten Mulcahy",
+    "state": "CA",
+    "type": "w2",
+    "email": "torsten@pindrelle.example"
+   },
+   {
+    "line": 10,
+    "name": "Rozalia Birkett",
+    "state": "ID",
+    "type": "w2",
+    "email": "rozalia@pindrelle.example"
+   },
+   {
+    "line": 11,
+    "name": "Hilario Prewitt",
+    "state": "CA",
+    "type": "w2",
+    "email": "hilario@pindrelle.example"
+   },
+   {
+    "line": 12,
+    "name": "Domenica Quaile",
+    "state": "CA",
+    "type": "w2"
+   },
+   {
+    "line": 13,
+    "name": "Gunnar Yarrow",
+    "state": "CA",
+    "type": "w2",
+    "email": "gunnar@pindrelle.example"
+   },
+   {
+    "line": 14,
+    "name": "Ottavia Hollinrake",
+    "state": "CA",
+    "type": "contractor",
+    "email": "ottavia@hollinrakestudio.example"
+   },
+   {
+    "line": 15,
+    "name": "Ignacy Glanville",
+    "state": "CA",
+    "type": "contractor"
+   }
+  ],
+  "questions": [
+   {
+    "line": 17,
+    "quote": "Did you want the contractors on this list too, or should I take them off?",
+    "kind": "setup"
+   }
+  ],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 6,
+    "quote": "name | location | type | work email"
+   },
+   {
+    "request": "F2.1",
+    "status": "answered",
+    "line": 6,
+    "quote": "name | location | type | work email"
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 19,
+    "quote": "We run payroll every other Friday, if that helps."
+   },
+   {
+    "request": "F2.7",
+    "status": "answered",
+    "line": 19,
+    "quote": "We run payroll every other Friday, if that helps."
+   }
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "fingerprint": "dfb5988b2e8951e4",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.renewal_date",
+    "value": "2026-12-01",
+    "line": 18,
+    "quote": "renews effective 12/01/2026",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "audit.renewal_notice",
+    "value": "received",
+    "line": 3,
+    "quote": "Renewal notice is below, it showed up this morning.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Tessaline Health",
+    "line": 18,
+    "quote": "Your group coverage with Tessaline Health renews",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Saltmeadow Audio, Inc.",
+    "line": 16,
+    "quote": "Employer: Saltmeadow Audio, Inc.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical TS4471906",
+    "line": 22,
+    "quote": "Medical               TS4471906",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.current_broker",
+    "value": "Ferncastle Insurance Services",
+    "line": 27,
+    "quote": "your broker of record, Ferncastle Insurance Services",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after 30 days",
+    "line": 24,
+    "quote": "Waiting period for new hires: first of the month after 30 days of employment.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.2",
+    "status": "answered",
+    "line": 3,
+    "quote": "Renewal notice is below, it showed up this morning."
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 16,
+    "quote": "Employer: Saltmeadow Audio, Inc."
+   },
+   {
+    "request": "F1.5",
+    "status": "answered",
+    "line": 22,
+    "quote": "Medical               TS4471906"
+   },
+   {
+    "request": "F1.6",
+    "status": "answered",
+    "line": 27,
+    "quote": "your broker of record, Ferncastle Insurance Services"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 24,
+    "quote": "Waiting period for new hires: first of the month after 30 days of employment."
+   }
+  ]
+ }
+}

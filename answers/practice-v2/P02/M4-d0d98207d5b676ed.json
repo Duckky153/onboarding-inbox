@@ -1,0 +1,98 @@
+{
+ "fingerprint": "d0d98207d5b676ed",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M4",
+  "facts": [
+   {
+    "fact": "bor.signer_name",
+    "value": "Ottoline Brannagh",
+    "line": 3,
+    "quote": "The signer is Ottoline Brannagh, CEO.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 3,
+    "quote": "The signer is Ottoline Brannagh, CEO.",
+    "sure": true,
+    "kind": "same"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "yes",
+    "line": 5,
+    "quote": "Section 125: yes, we have a plan document.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "NV",
+    "line": 8,
+    "quote": "so he's Nevada, not Sacramento",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [
+   {
+    "line": 4,
+    "name": "Junia",
+    "email": "junia@velloway.example"
+   },
+   {
+    "line": 7,
+    "name": "Kasimir",
+    "state": "NV"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.4",
+    "status": "answered",
+    "line": 5,
+    "quote": "Section 125: yes, we have a plan document."
+   },
+   {
+    "request": "F2.3",
+    "status": "answered",
+    "line": 4,
+    "quote": "Junia's work email is set up now: junia@velloway.example"
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 11,
+    "quote": "will send both when she's back."
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 11,
+    "quote": "will send both when she's back."
+   },
+   {
+    "request": "F1.3",
+    "status": "promised",
+    "line": 11,
+    "quote": "will send both when she's back."
+   },
+   {
+    "request": "F2.2",
+    "status": "promised",
+    "line": 11,
+    "quote": "will send both when she's back."
+   }
+  ]
+ }
+}

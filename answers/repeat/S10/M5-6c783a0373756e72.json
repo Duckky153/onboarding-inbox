@@ -1,0 +1,105 @@
+{
+ "fingerprint": "6c783a0373756e72",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M5",
+  "facts": [
+   {
+    "fact": "payroll.admin_name",
+    "value": "Torsten Mulcahy",
+    "line": 6,
+    "quote": "Torsten Mulcahy took it over and he's",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "payroll.admin_email",
+    "value": "torsten@pindrelle.example",
+    "line": 7,
+    "quote": "Use torsten@pindrelle.example for anything payroll.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.section125",
+    "value": "no",
+    "line": 9,
+    "quote": "Section 125: no, we don't have one.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "Gusto",
+    "line": 6,
+    "quote": "the one in Gusto now",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.10",
+    "status": "answered",
+    "line": 7,
+    "quote": "Use torsten@pindrelle.example for anything payroll."
+   },
+   {
+    "request": "F2.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "Use torsten@pindrelle.example for anything payroll."
+   },
+   {
+    "request": "F3.6",
+    "status": "answered",
+    "line": 7,
+    "quote": "Use torsten@pindrelle.example for anything payroll."
+   },
+   {
+    "request": "F4.5",
+    "status": "answered",
+    "line": 7,
+    "quote": "Use torsten@pindrelle.example for anything payroll."
+   },
+   {
+    "request": "F1.12",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125: no, we don't have one."
+   },
+   {
+    "request": "F2.8",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125: no, we don't have one."
+   },
+   {
+    "request": "F3.7",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125: no, we don't have one."
+   },
+   {
+    "request": "F4.6",
+    "status": "answered",
+    "line": 9,
+    "quote": "Section 125: no, we don't have one."
+   },
+   {
+    "request": "F3.5",
+    "status": "promised",
+    "line": 12,
+    "quote": "I'll send the address as soon as it exists."
+   },
+   {
+    "request": "F4.4",
+    "status": "promised",
+    "line": 12,
+    "quote": "I'll send the address as soon as it exists."
+   }
+  ]
+ }
+}

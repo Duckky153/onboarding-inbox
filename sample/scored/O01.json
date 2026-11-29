@@ -1,0 +1,138 @@
+{
+ "client": "O01",
+ "set": "scored",
+ "note": "Sample data. Every company, person, number and message here is made up.",
+ "company": "Juniper Kite Labs, Inc.",
+ "domain": "juniperkite.example",
+ "day0": "2026-10-05",
+ "contact": "Tove Solano",
+ "specialist": "Lucy",
+ "messages": [
+  {
+   "id": "M1",
+   "kind": "kickoff",
+   "channel": "email",
+   "from_name": "Tove Solano",
+   "from_email": "tove@juniperkite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-05T09:18",
+   "subject": "Switching brokers",
+   "attachments": [],
+   "lines": [
+    "Hi Lucy,",
+    "We're a small CA startup, 3 W-2 folks today, already on",
+    "group plans with our current broker. Looking to move over.",
+    "I think medical renews Feb 1, 2027. Can you check whether",
+    "we should add vision while we're doing this?",
+    "Tove"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "notice_forward",
+   "channel": "email",
+   "from_name": "Tove Solano",
+   "from_email": "tove@juniperkite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-06T11:02",
+   "subject": "Fwd: Juniper Kite renewal",
+   "attachments": [
+    "renewal-oct.pdf",
+    "census-oct.xlsx"
+   ],
+   "lines": [
+    "Hi Lucy, attaching the notice and census from our broker.",
+    "---------- Forwarded message ---------",
+    "From: Nessa Venn <nessa@harborfern.example>",
+    "Date: September 28, 2026",
+    "Subject: Juniper Kite Labs, Inc. renewal notice",
+    "",
+    "Juniper Kite Labs, Inc.",
+    "Medical group number: JKLM48291",
+    "Dental group number: JKDNT7731",
+    "Your medical and dental coverage renews February 1, 2027.",
+    "New hires are eligible the first of the month after hire.",
+    "Please see the attached renewal for details.",
+    "Harbor Fern Benefits"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "reply",
+   "channel": "email",
+   "from_name": "Tove Solano",
+   "from_email": "tove@juniperkite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-07T14:26",
+   "subject": "Re: Getting started",
+   "attachments": [],
+   "lines": [
+    "Current broker is Harbor Fern Benefits. Legal name is Juniper",
+    "Kite Labs, Inc. I can sign the BOR, Tove Solano, CEO.",
+    "Dental is JKDNT7731, as in the notice. I'll sign tonight."
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "call_notes",
+   "channel": "call_notes",
+   "from_name": "Lucy",
+   "from_email": "lucy@broker.example",
+   "role": "specialist",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-08T16:05",
+   "subject": "Call notes",
+   "attachments": [],
+   "lines": [
+    "- Tove and I walked through the cost audit on the call.",
+    "- Asked: could we add vision later if we decide to?"
+   ]
+  },
+  {
+   "id": "M5",
+   "kind": "question",
+   "channel": "chat",
+   "from_name": "Arvid Rill",
+   "from_email": "arvid@juniperkite.example",
+   "role": "client",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-09T10:41",
+   "subject": "",
+   "attachments": [],
+   "lines": [
+    "Payroll is Rippling. I run it, Arvid Rill,",
+    "arvid@juniperkite.example. We pay every other Friday.",
+    "Section 125 doc? not sure. Would a new hire be covered",
+    "from day one if they start mid-month?"
+   ]
+  },
+  {
+   "id": "M6",
+   "kind": "signed_letter",
+   "channel": "esign",
+   "from_name": "Signing service",
+   "from_email": "no-reply@sign.example",
+   "role": "service",
+   "to": "you",
+   "cc": [],
+   "date": "2026-10-12T08:12",
+   "subject": "Completed: Broker of record letter",
+   "attachments": [
+    "BOR-letter-signed.pdf"
+   ],
+   "lines": [
+    "All parties have signed.",
+    "Signed by Tove Solano on October 11, 2026.",
+    "The signed copy is attached."
+   ]
+  }
+ ]
+}

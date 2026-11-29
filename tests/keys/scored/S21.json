@@ -1,0 +1,600 @@
+{
+  "client": "S21",
+  "messages": {
+    "M1": {
+      "facts": [
+        {
+          "fact": "payroll.work_states",
+          "line": 6,
+          "text": "Oakland",
+          "value": "CA",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.w2_count",
+          "line": 6,
+          "text": "16 W-2 employees",
+          "value": 16,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.carrier",
+          "line": 7,
+          "text": "Bellwyn Health",
+          "value": "Bellwyn Health",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "audit.renewal_date",
+          "line": 7,
+          "text": "1/1/27",
+          "value": "2027-01-01",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.current_broker",
+          "line": 8,
+          "text": "Hollisford Benefits Group",
+          "value": "Hollisford Benefits Group",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.tool",
+          "line": 9,
+          "text": "Gusto",
+          "value": "Gusto",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 9,
+          "text": "Katalin Ingersoll",
+          "value": "Katalin Ingersoll",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M2": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 23,
+          "text": "15 W-2",
+          "value": 15,
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.schedule",
+          "line": 24,
+          "text": "1st and 15th",
+          "value": "twice a month",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "setup.waiting_period",
+          "line": 25,
+          "text": "the first of the month after their start date",
+          "value": "first of month after hire",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 7,
+          "name": "Albrecht Applegarth",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "albrecht@tarnhollow.example"
+        },
+        {
+          "line": 8,
+          "name": "Melisande Northcott",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "mel@tarnhollow.example"
+        },
+        {
+          "line": 9,
+          "name": "Katalin Ingersoll",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "katalin@tarnhollow.example"
+        },
+        {
+          "line": 10,
+          "name": "Reinhold Zamorano",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "reinhold@tarnhollow.example"
+        },
+        {
+          "line": 11,
+          "name": "Annelie Kincaid",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "annelie@tarnhollow.example"
+        },
+        {
+          "line": 12,
+          "name": "Dietrich Yablonski",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "dietrich@tarnhollow.example"
+        },
+        {
+          "line": 13,
+          "name": "Florentyna Coldwell",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "florentyna@tarnhollow.example"
+        },
+        {
+          "line": 14,
+          "name": "Ildiko Kowalewski",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": null
+        },
+        {
+          "line": 15,
+          "name": "Jadwiga Prendergast",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "jadwiga@tarnhollow.example"
+        },
+        {
+          "line": 16,
+          "name": "Nadezhda Wexley",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "nadezhda@tarnhollow.example"
+        },
+        {
+          "line": 17,
+          "name": "Sebastiano Holmgren",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "sebastiano@tarnhollow.example"
+        },
+        {
+          "line": 18,
+          "name": "Benedikta Gundersen",
+          "state": "CA",
+          "type": "w2",
+          "start_date": null,
+          "email": "benedikta@tarnhollow.example"
+        },
+        {
+          "line": 19,
+          "name": "Silvester Underhill",
+          "state": "MA",
+          "type": "w2",
+          "start_date": null,
+          "email": "silvester@tarnhollow.example"
+        },
+        {
+          "line": 20,
+          "name": "Vespera Trelawney",
+          "state": "MA",
+          "type": "w2",
+          "start_date": null,
+          "email": "vespera@tarnhollow.example"
+        },
+        {
+          "line": 21,
+          "name": "Gottfried Iverson",
+          "state": "VA",
+          "type": "w2",
+          "start_date": null,
+          "email": "gottfried@tarnhollow.example"
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "employee_list",
+          "status": "answered",
+          "line": 3
+        },
+        {
+          "request": "R1",
+          "ask": "schedule",
+          "status": "answered",
+          "line": 24
+        },
+        {
+          "request": "R1",
+          "ask": "waiting_period",
+          "status": "answered",
+          "line": 25
+        }
+      ]
+    },
+    "M3": {
+      "facts": [
+        {
+          "fact": "bor.legal_name",
+          "line": 2,
+          "text": "Tarnhollow Robotics, Inc.",
+          "value": "Tarnhollow Robotics, Inc.",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [
+        {
+          "line": 1,
+          "text": "when does Hollisford find out we're leaving?",
+          "kind": "setup"
+        }
+      ],
+      "answers": [
+        {
+          "request": "R1",
+          "ask": "legal_name",
+          "status": "answered",
+          "line": 2
+        }
+      ]
+    },
+    "M4": {
+      "facts": [
+        {
+          "fact": "audit.w2_count",
+          "line": 5,
+          "text": "15 W-2 employees",
+          "value": 15,
+          "sure": true,
+          "kind": "same"
+        },
+        {
+          "fact": "audit.renewal_notice",
+          "line": 6,
+          "text": "renewal notice",
+          "value": "received",
+          "sure": true,
+          "kind": "new",
+          "date": "2026-09-09"
+        },
+        {
+          "fact": "bor.group_numbers",
+          "line": 7,
+          "text": "medical group number on it: BWH40027715",
+          "value": "medical:BWH40027715",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.admin_name",
+          "line": 11,
+          "text": "Reinhold Zamorano",
+          "value": "Reinhold Zamorano",
+          "sure": true,
+          "kind": "correction"
+        },
+        {
+          "fact": "payroll.admin_email",
+          "line": 12,
+          "text": "reinhold@tarnhollow.example",
+          "value": "reinhold@tarnhollow.example",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [
+        {
+          "line": 8,
+          "name": "Ildiko Kowalewski",
+          "email": "ildiko@tarnhollow.example"
+        }
+      ],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R2",
+          "ask": "w2_count",
+          "status": "answered",
+          "line": 5
+        },
+        {
+          "request": "R2",
+          "ask": "renewal_notice",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R2",
+          "ask": "census",
+          "status": "promised",
+          "line": 9
+        },
+        {
+          "request": "R2",
+          "ask": "group_numbers",
+          "status": "answered",
+          "line": 7
+        },
+        {
+          "request": "R2",
+          "ask": "work_emails",
+          "status": "answered",
+          "line": 8
+        },
+        {
+          "request": "R2",
+          "ask": "admin_email",
+          "status": "answered",
+          "line": 12
+        }
+      ]
+    },
+    "M5": {
+      "facts": [
+        {
+          "fact": "payroll.section125",
+          "line": 5,
+          "text": "Section 125: yes",
+          "value": "yes",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 6,
+          "text": "Albrecht Applegarth",
+          "value": "Albrecht Applegarth",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_title",
+          "line": 6,
+          "text": "CEO",
+          "value": "CEO",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "payroll.schedule",
+          "line": 7,
+          "text": "every other Friday",
+          "value": "every two weeks",
+          "sure": true,
+          "kind": "correction"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": [
+        {
+          "request": "R3",
+          "ask": "census",
+          "status": "promised",
+          "line": 9
+        },
+        {
+          "request": "R3",
+          "ask": "signer",
+          "status": "answered",
+          "line": 6
+        },
+        {
+          "request": "R3",
+          "ask": "section125",
+          "status": "answered",
+          "line": 5
+        }
+      ]
+    },
+    "M6": {
+      "facts": [
+        {
+          "fact": "audit.call_held",
+          "line": 3,
+          "text": "walked AA + RZ through the cost audit",
+          "value": "held",
+          "sure": true,
+          "kind": "new"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    },
+    "M7": {
+      "facts": [
+        {
+          "fact": "bor.signed_letter",
+          "line": 2,
+          "text": "Signed by Albrecht Applegarth",
+          "value": "received",
+          "sure": true,
+          "kind": "new"
+        },
+        {
+          "fact": "bor.signer_name",
+          "line": 2,
+          "text": "Albrecht Applegarth",
+          "value": "Albrecht Applegarth",
+          "sure": true,
+          "kind": "same"
+        }
+      ],
+      "employees": [],
+      "questions": [],
+      "answers": []
+    }
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "after": "M1",
+      "asks": [
+        {
+          "group": "employee_list"
+        },
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "legal_name"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "waiting_period"
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "schedule"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R2",
+      "after": "M3",
+      "asks": [
+        {
+          "group": "renewal_notice"
+        },
+        {
+          "group": "census"
+        },
+        {
+          "group": "group_numbers",
+          "line": "medical"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "work_emails",
+          "names": [
+            "Ildiko Kowalewski"
+          ]
+        },
+        {
+          "group": "admin_email"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [
+        {
+          "fact": "audit.w2_count",
+          "values": [
+            16,
+            15
+          ]
+        }
+      ],
+      "broker_line": false
+    },
+    {
+      "id": "R3",
+      "after": "M4",
+      "asks": [
+        {
+          "group": "census"
+        },
+        {
+          "group": "signer"
+        },
+        {
+          "group": "section125"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    },
+    {
+      "id": "R4",
+      "after": "M5",
+      "asks": [
+        {
+          "group": "census"
+        }
+      ],
+      "confirm": [],
+      "two_answers": [],
+      "broker_line": false
+    }
+  ],
+  "planted": [
+    {
+      "case": "missing",
+      "fact": "audit.census",
+      "message": null
+    },
+    {
+      "case": "two_answers",
+      "fact": "audit.w2_count",
+      "message": "M2"
+    },
+    {
+      "case": "corrected",
+      "fact": "payroll.schedule",
+      "message": "M5"
+    },
+    {
+      "case": "corrected",
+      "fact": "payroll.admin_name",
+      "message": "M4"
+    },
+    {
+      "case": "fact_elsewhere",
+      "fact": "bor.legal_name",
+      "message": "M3"
+    },
+    {
+      "case": "decoy:quoted_old",
+      "fact": "audit.w2_count",
+      "message": "M1"
+    }
+  ]
+}

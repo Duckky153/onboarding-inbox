@@ -1,0 +1,26 @@
+{
+ "fingerprint": "bfaefa8e0ad28d23",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "- walked CR + RT through the cost audit, page by page",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 4,
+    "quote": "CR asked: \"is this kind of renewal increase normal for our size, or do we push back?\"",
+    "kind": "advice"
+   }
+  ],
+  "requests": []
+ }
+}

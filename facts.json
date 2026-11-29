@@ -1,0 +1,514 @@
+{
+  "note": "Sample data build. The facts each onboarding stage needs from a client, the fixed sentence that asks for each, and how each is read and checked. Written before any message. Locked before the scored read.",
+  "stages": [
+    {
+      "n": 1,
+      "name": "Free cost audit",
+      "tag": "Day 0–2",
+      "closing": "audit.call_held"
+    },
+    {
+      "n": 2,
+      "name": "BOR letter signed",
+      "tag": "Day 2–3",
+      "closing": "bor.signed_letter"
+    },
+    {
+      "n": 3,
+      "name": "Carriers set up · plans live",
+      "tag": "Same day",
+      "closing": "setup.carriers_confirm"
+    },
+    {
+      "n": 4,
+      "name": "Compliance & payroll integrated",
+      "tag": "Day 10",
+      "closing": "payroll.connected"
+    }
+  ],
+  "facts": [
+    {
+      "id": "audit.w2_count",
+      "label": "W-2 employees",
+      "stage": 1,
+      "phrase": "the W-2 count",
+      "type": "count",
+      "min": 1,
+      "max": 200,
+      "synonyms": [
+        "w-2",
+        "w2",
+        "employees",
+        "people",
+        "team",
+        "of us",
+        "headcount",
+        "on payroll"
+      ],
+      "ask_group": "w2_count",
+      "ask": "How many W-2 employees do you have today?",
+      "confirm": "Do you have {value} W-2 employees today?"
+    },
+    {
+      "id": "audit.employee_list",
+      "label": "Team list",
+      "stage": 1,
+      "phrase": "the team list",
+      "type": "rows",
+      "synonyms": [
+        "team list",
+        "list",
+        "roster",
+        "employees"
+      ],
+      "ask_group": "employee_list",
+      "ask": "Could you send your team list, with each person's state, whether they're W-2 or a contractor, a start date for anyone who hasn't started yet, and their work email?"
+    },
+    {
+      "id": "audit.carrier",
+      "label": "Medical carrier",
+      "stage": 1,
+      "phrase": "the medical carrier",
+      "type": "text",
+      "max_len": 60,
+      "synonyms": [
+        "carrier",
+        "medical",
+        "insurer",
+        "health plan",
+        "plan"
+      ],
+      "ask_group": "carrier",
+      "ask": "Which carrier is your medical plan with today?",
+      "confirm": "Is your medical plan with {value}?"
+    },
+    {
+      "id": "audit.renewal_date",
+      "label": "Renewal date",
+      "stage": 1,
+      "phrase": "the renewal date",
+      "type": "date",
+      "first_of_month": true,
+      "within_months": 13,
+      "synonyms": [
+        "renew",
+        "renewal",
+        "renews",
+        "plan year",
+        "effective"
+      ],
+      "ask_group": "renewal_date",
+      "ask": "When does your medical plan renew?",
+      "confirm": "Does your plan renew {value}?"
+    },
+    {
+      "id": "audit.renewal_notice",
+      "label": "Renewal notice",
+      "stage": 1,
+      "phrase": "the renewal notice",
+      "type": "event",
+      "values": [
+        "received"
+      ],
+      "synonyms": [
+        "renewal notice",
+        "notice",
+        "renewal letter",
+        "renewal"
+      ],
+      "ask_group": "renewal_notice",
+      "ask": "Could you forward the renewal notice from your carrier?"
+    },
+    {
+      "id": "audit.census",
+      "label": "Census file",
+      "stage": 1,
+      "phrase": "the census file",
+      "type": "event",
+      "values": [
+        "received"
+      ],
+      "synonyms": [
+        "census"
+      ],
+      "ask_group": "census",
+      "ask": "Could you send the census file your current broker used?"
+    },
+    {
+      "id": "audit.call_held",
+      "label": "Audit call",
+      "stage": 1,
+      "phrase": "the audit call",
+      "type": "event",
+      "values": [
+        "held"
+      ],
+      "closing": true,
+      "only_from": "call_notes",
+      "synonyms": [
+        "cost audit",
+        "audit"
+      ]
+    },
+    {
+      "id": "bor.legal_name",
+      "label": "Legal name",
+      "stage": 2,
+      "phrase": "the legal name",
+      "type": "text",
+      "max_len": 120,
+      "synonyms": [
+        "legal name",
+        "inc",
+        "llc",
+        "corp",
+        "name"
+      ],
+      "ask_group": "legal_name",
+      "ask": "What is the company's legal name, as it appears on your plan documents?",
+      "confirm": "Is the legal name {value}, as on your plan documents?"
+    },
+    {
+      "id": "bor.group_numbers",
+      "label": "Group numbers",
+      "stage": 2,
+      "phrase": "the group number",
+      "type": "group",
+      "lines": [
+        "medical",
+        "dental",
+        "vision"
+      ],
+      "min_len": 6,
+      "max_len": 12,
+      "synonyms": [
+        "group number",
+        "group no",
+        "group #",
+        "group"
+      ],
+      "ask_group": "group_numbers",
+      "ask": "Could you send the group number for your {line} plan? It's usually on the renewal notice or an ID card."
+    },
+    {
+      "id": "bor.current_broker",
+      "label": "Current broker",
+      "stage": 2,
+      "phrase": "the current broker",
+      "type": "text",
+      "max_len": 80,
+      "synonyms": [
+        "broker",
+        "agency",
+        "benefits"
+      ],
+      "ask_group": "current_broker",
+      "ask": "Who is your current broker?"
+    },
+    {
+      "id": "bor.signer_name",
+      "label": "Signer",
+      "stage": 2,
+      "phrase": "the signer",
+      "type": "name",
+      "max_len": 60,
+      "synonyms": [
+        "sign",
+        "signs",
+        "signer",
+        "signing"
+      ],
+      "ask_group": "signer",
+      "ask": "Who will sign the broker of record letter, and what is their title?",
+      "ask_title": "What is {name}'s title, as it should appear on the broker of record letter?",
+      "confirm": "Will {value} sign the broker of record letter?",
+      "ask_title_unknown": "What is the signer's title?"
+    },
+    {
+      "id": "bor.signer_title",
+      "label": "Signer's title",
+      "stage": 2,
+      "phrase": "the signer's title",
+      "type": "text",
+      "max_len": 60,
+      "synonyms": [
+        "title",
+        "ceo",
+        "coo",
+        "cfo",
+        "founder",
+        "president",
+        "head of",
+        "director",
+        "officer"
+      ],
+      "ask_group": "signer"
+    },
+    {
+      "id": "bor.signed_letter",
+      "label": "Signed letter",
+      "stage": 2,
+      "phrase": "the signed letter",
+      "type": "event",
+      "values": [
+        "received"
+      ],
+      "closing": true,
+      "synonyms": [
+        "signed",
+        "completed",
+        "all parties have signed",
+        "signature"
+      ]
+    },
+    {
+      "id": "setup.work_emails",
+      "label": "Work emails",
+      "stage": 3,
+      "phrase": "the work emails",
+      "type": "derived",
+      "from": "rows",
+      "ask_group": "work_emails",
+      "ask": "Could you send {name}'s work email once it's set up? It's blank on the list.",
+      "ask_many": "Could you send work emails for {names} once they're set up? They're blank on the list.",
+      "promised": "I'll watch for {name}'s work email once it's set up.",
+      "promised_many": "I'll watch for the work emails for {names} once they're set up."
+    },
+    {
+      "id": "setup.start_dates",
+      "label": "Start dates",
+      "stage": 3,
+      "phrase": "the start dates",
+      "type": "derived",
+      "from": "rows",
+      "ask_group": "start_dates",
+      "ask": "When does {name} start?",
+      "ask_many": "What are the start dates for {names}?",
+      "promised": "I'll watch for {name}'s start date once it's set.",
+      "promised_many": "I'll watch for the start dates for {names} once they're set."
+    },
+    {
+      "id": "setup.waiting_period",
+      "label": "New-hire wait",
+      "stage": 3,
+      "phrase": "the new-hire wait",
+      "type": "enum",
+      "decision": true,
+      "values": [
+        "first of month after hire",
+        "first of month after 30 days",
+        "first of month after 60 days",
+        "none"
+      ],
+      "synonyms": [
+        "wait",
+        "waiting",
+        "new hire",
+        "new hires",
+        "eligible"
+      ],
+      "ask_group": "waiting_period",
+      "ask": "How long do new hires wait before their plan starts?",
+      "confirm": "Is the new-hire wait {value}?",
+      "say": {
+        "first of month after hire": "the first of the month after hire",
+        "first of month after 30 days": "the first of the month after 30 days",
+        "first of month after 60 days": "the first of the month after 60 days"
+      },
+      "confirm_values": {
+        "none": "Is there no new-hire wait?"
+      }
+    },
+    {
+      "id": "setup.carriers_confirm",
+      "label": "Carrier setup",
+      "stage": 3,
+      "phrase": "each carrier's confirmation",
+      "type": "event",
+      "values": [
+        "received"
+      ],
+      "closing": true,
+      "never_in_sample": true
+    },
+    {
+      "id": "payroll.tool",
+      "label": "Payroll tool",
+      "stage": 4,
+      "phrase": "the payroll tool",
+      "type": "text",
+      "max_len": 40,
+      "known": [
+        "Gusto",
+        "Rippling",
+        "Deel",
+        "ADP"
+      ],
+      "synonyms": [
+        "payroll",
+        "gusto",
+        "rippling",
+        "deel",
+        "adp"
+      ],
+      "ask_group": "payroll_tool",
+      "ask": "Which payroll tool do you use?"
+    },
+    {
+      "id": "payroll.admin_name",
+      "label": "Runs payroll",
+      "stage": 4,
+      "phrase": "the payroll contact",
+      "type": "name",
+      "max_len": 60,
+      "synonyms": [
+        "payroll",
+        "runs",
+        "handles",
+        "does"
+      ],
+      "ask_group": "admin_name",
+      "ask": "Who runs payroll on your side?"
+    },
+    {
+      "id": "payroll.admin_email",
+      "label": "Payroll email",
+      "stage": 4,
+      "phrase": "the payroll email",
+      "type": "email",
+      "max_len": 80,
+      "synonyms": [
+        "@"
+      ],
+      "ask_group": "admin_email",
+      "ask": "What email should we use for {name} on payroll?"
+    },
+    {
+      "id": "payroll.schedule",
+      "label": "Pay schedule",
+      "stage": 4,
+      "phrase": "the pay schedule",
+      "type": "enum",
+      "values": [
+        "weekly",
+        "every two weeks",
+        "twice a month",
+        "monthly"
+      ],
+      "synonyms": [
+        "weekly",
+        "every week",
+        "every two weeks",
+        "every other week",
+        "every other friday",
+        "biweekly",
+        "bi-weekly",
+        "twice a month",
+        "semi-monthly",
+        "semimonthly",
+        "15th and last",
+        "15th and the last",
+        "1st and 15th",
+        "monthly",
+        "once a month"
+      ],
+      "ask_group": "schedule",
+      "ask": "How often do you run payroll?"
+    },
+    {
+      "id": "payroll.section125",
+      "label": "Section 125 doc",
+      "stage": 4,
+      "phrase": "the Section 125 document",
+      "type": "enum",
+      "decision": true,
+      "values": [
+        "yes",
+        "no",
+        "not sure"
+      ],
+      "synonyms": [
+        "section 125",
+        "125",
+        "pop",
+        "premium only",
+        "plan document",
+        "pre-tax"
+      ],
+      "ask_group": "section125",
+      "ask": "Do you have a Section 125 plan document? If so, could you send it?"
+    },
+    {
+      "id": "payroll.work_states",
+      "label": "Work states",
+      "stage": 4,
+      "phrase": "the work states",
+      "type": "states",
+      "from": "rows",
+      "ask_group": "employee_list"
+    },
+    {
+      "id": "payroll.connected",
+      "label": "Payroll setup",
+      "stage": 4,
+      "phrase": "the payroll setup",
+      "type": "event",
+      "values": [
+        "received"
+      ],
+      "closing": true,
+      "never_in_sample": true
+    }
+  ],
+  "ask_order": [
+    "employee_list",
+    "w2_count",
+    "carrier",
+    "renewal_date",
+    "renewal_notice",
+    "census",
+    "legal_name",
+    "group_numbers",
+    "current_broker",
+    "signer",
+    "work_emails",
+    "start_dates",
+    "waiting_period",
+    "payroll_tool",
+    "admin_name",
+    "admin_email",
+    "schedule",
+    "section125"
+  ],
+  "followup": {
+    "greeting": "Hi {name},",
+    "thanks_docs": "Thanks for {documents}.",
+    "thanks_reply": "Thanks for the reply.",
+    "thanks_call": "Thanks for the call.",
+    "thanks_both": "Thanks for the reply and the call.",
+    "thanks_note": "Thanks for the note.",
+    "two_answers": "I've seen both {a} and {b} for {phrase}. Which is right?",
+    "broker": "I've passed the plan question to the licensed broker on your account, who will get back to you directly.",
+    "lead_in": "Here's what I still need:",
+    "closing": "Best,",
+    "broker_many": "I've passed the plan questions to the licensed broker on your account, who will get back to you directly.",
+    "broker_you": "I've passed your plan question to the licensed broker on your account, who will answer you directly.",
+    "broker_many_you": "I've passed your plan questions to the licensed broker on your account, who will answer you directly.",
+    "broker_name": "{name}, I've passed your plan question to the licensed broker on your account, who will answer you directly.",
+    "broker_many_name": "{name}, I've passed your plan questions to the licensed broker on your account, who will answer you directly.",
+    "promised": "I'll watch for {phrases}.",
+    "setup_name": "{name}, I'll get back to you separately on your other question.",
+    "setup_you": "I'll get back to you separately on your other question.",
+    "setup_many": "I'll get back to you separately on the other questions.",
+    "setup_name_only": "{name}, I'll get back to you separately on your question.",
+    "setup_you_only": "I'll get back to you separately on your question.",
+    "setup_many_only": "I'll get back to you separately on your questions.",
+    "lead_in_repeat": "Still open from my note on {date}:",
+    "two_states": "The team list shows people in {a}, and earlier I heard {b}. Which states do people work in?"
+  },
+  "documents": {
+    "audit.renewal_notice": "the renewal notice",
+    "audit.employee_list": "the team list",
+    "audit.census": "the census file"
+  }
+}

@@ -1,0 +1,82 @@
+{
+ "fingerprint": "b82171229b6fa570",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M1",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "21",
+    "line": 6,
+    "quote": "21 W-2s right now",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "CA",
+    "line": 7,
+    "quote": "almost everyone is in San Diego",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "VA",
+    "line": 7,
+    "quote": "a few in Virginia",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.carrier",
+    "value": "Corvenna Health",
+    "line": 8,
+    "quote": "medical only, through Corvenna Health",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-04-01",
+    "line": 9,
+    "quote": "renews Apr 1",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.tool",
+    "value": "ADP",
+    "line": 10,
+    "quote": "payroll is on ADP",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.admin_name",
+    "value": "Ulrike Marchbanks",
+    "line": 10,
+    "quote": "Ulrike Marchbanks runs it",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Amabel Stannard",
+    "line": 11,
+    "quote": "Amabel Stannard signs for us",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [
+   {
+    "line": 16,
+    "quote": "Roughly how long does the switch take on your end once we've sent everything?",
+    "kind": "setup"
+   }
+  ],
+  "requests": []
+ }
+}

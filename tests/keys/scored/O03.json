@@ -1,0 +1,673 @@
+{
+ "client": "O03",
+ "messages": {
+  "M1": {
+   "facts": [
+    {
+     "fact": "audit.w2_count",
+     "line": 2,
+     "text": "8 W-2 folks",
+     "value": 8,
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.current_broker",
+     "line": 3,
+     "text": "Cedarline Benefits",
+     "value": "Cedarline Benefits",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 3,
+     "text": "ADP",
+     "value": "ADP",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M2": {
+   "facts": [
+    {
+     "fact": "audit.renewal_notice",
+     "line": 5,
+     "text": "renewal",
+     "value": "received",
+     "sure": true,
+     "kind": "new",
+     "date": "2026-08-28"
+    },
+    {
+     "fact": "bor.legal_name",
+     "line": 7,
+     "text": "Pebblekite Labs, Inc.",
+     "value": "Pebblekite Labs, Inc.",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 7,
+     "line_end": 8,
+     "text": "medical coverage with Ostrevane Health, group number M7Q4Z9P2",
+     "value": "medical:M7Q4Z9P2",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.carrier",
+     "line": 8,
+     "text": "Ostrevane Health",
+     "value": "Ostrevane Health",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.group_numbers",
+     "line": 9,
+     "line_end": 10,
+     "text": "Dental coverage is with Ostrevane Health, group number D3K8V1R6",
+     "value": "dental:D3K8V1R6",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 10,
+     "text": "January 1, 2027",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "setup.waiting_period",
+     "line": 11,
+     "line_end": 12,
+     "text": "the first of the month after hire",
+     "value": "first of month after hire",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M3": {
+   "facts": [],
+   "employees": [
+    {
+     "line": 2,
+     "name": "Seren Venn",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "seren@pebblekite.example"
+    },
+    {
+     "line": 3,
+     "name": "Ilan Dahle",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "ilan@pebblekite.example"
+    },
+    {
+     "line": 4,
+     "name": "Tavi Fjell",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "tavi@pebblekite.example"
+    },
+    {
+     "line": 5,
+     "name": "Jori Eskola",
+     "state": "CA",
+     "type": "contractor",
+     "start_date": null,
+     "email": "jori@pebblekite.example"
+    },
+    {
+     "line": 6,
+     "name": "Eda Nox",
+     "state": "OR",
+     "type": "w2",
+     "start_date": null,
+     "email": "eda@pebblekite.example"
+    },
+    {
+     "line": 7,
+     "name": "Sumi Vale",
+     "state": "CA",
+     "type": "w2",
+     "start_date": "2026-11-02",
+     "email": null
+    },
+    {
+     "line": 8,
+     "name": "Renn Orlo",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "renn@pebblekite.example"
+    },
+    {
+     "line": 9,
+     "name": "Kiva Dahle",
+     "state": "NV",
+     "type": "contractor",
+     "start_date": null,
+     "email": "kiva@pebblekite.example"
+    },
+    {
+     "line": 10,
+     "name": "Oren Eskola",
+     "state": "CA",
+     "type": "w2",
+     "start_date": null,
+     "email": "oren@pebblekite.example"
+    }
+   ],
+   "questions": [],
+   "answers": []
+  },
+  "M4": {
+   "facts": [
+    {
+     "fact": "audit.call_held",
+     "line": 2,
+     "text": "walked them through the cost audit",
+     "value": "held",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 3,
+     "text": "should we switch to a plan with a",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  },
+  "M5": {
+   "facts": [
+    {
+     "fact": "bor.signer_name",
+     "line": 1,
+     "text": "Ilan",
+     "value": "Ilan",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 2,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": false,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 2,
+     "text": "Jan 1",
+     "value": "2027-01-01",
+     "sure": false,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": [
+    {
+     "request": "R3",
+     "ask": "census",
+     "status": "promised",
+     "line": 4
+    },
+    {
+     "request": "R3",
+     "ask": "signer",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R3",
+     "ask": "work_emails",
+     "status": "promised",
+     "line": 4
+    }
+   ]
+  },
+  "M6": {
+   "facts": [
+    {
+     "fact": "bor.signer_name",
+     "line": 1,
+     "text": "Seren",
+     "value": "Seren",
+     "sure": true,
+     "kind": "correction"
+    },
+    {
+     "fact": "bor.signer_title",
+     "line": 1,
+     "text": "CEO",
+     "value": "CEO",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "audit.renewal_date",
+     "line": 2,
+     "text": "January 1, 2027",
+     "value": "2027-01-01",
+     "sure": true,
+     "kind": "same"
+    },
+    {
+     "fact": "payroll.tool",
+     "line": 3,
+     "text": "Rippling",
+     "value": "Rippling",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.admin_email",
+     "line": 3,
+     "text": "ilan@pebblekite.example",
+     "value": "ilan@pebblekite.example",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.schedule",
+     "line": 4,
+     "text": "Every other Friday",
+     "value": "every two weeks",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "payroll.section125",
+     "line": 4,
+     "text": "not sure",
+     "value": "not sure",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "audit.census",
+     "line": 5,
+     "text": "Census",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    }
+   ],
+   "employees": [],
+   "questions": [
+    {
+     "line": 5,
+     "text": "Could you tell me if the dental",
+     "kind": "advice"
+    }
+   ],
+   "answers": [
+    {
+     "request": "R4",
+     "ask": "census",
+     "status": "answered",
+     "line": 5
+    },
+    {
+     "request": "R4",
+     "ask": "signer",
+     "status": "answered",
+     "line": 1
+    },
+    {
+     "request": "R4",
+     "ask": "admin_email",
+     "status": "answered",
+     "line": 3
+    },
+    {
+     "request": "R4",
+     "ask": "schedule",
+     "status": "answered",
+     "line": 4
+    },
+    {
+     "request": "R4",
+     "ask": "section125",
+     "status": "answered",
+     "line": 4
+    }
+   ]
+  },
+  "M7": {
+   "facts": [
+    {
+     "fact": "bor.signed_letter",
+     "line": 2,
+     "text": "Signed by Seren Venn",
+     "value": "received",
+     "sure": true,
+     "kind": "new"
+    },
+    {
+     "fact": "bor.signer_name",
+     "line": 2,
+     "text": "Seren Venn",
+     "value": "Seren Venn",
+     "sure": true,
+     "kind": "same"
+    }
+   ],
+   "employees": [],
+   "questions": [],
+   "answers": []
+  },
+  "M8": {
+   "facts": [],
+   "employees": [],
+   "questions": [
+    {
+     "line": 1,
+     "text": "Do I need to enroll before my first day?",
+     "kind": "advice"
+    }
+   ],
+   "answers": []
+  }
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "after": "M1",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "carrier"
+    },
+    {
+     "group": "renewal_date"
+    },
+    {
+     "group": "renewal_notice"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "legal_name"
+    },
+    {
+     "group": "group_numbers",
+     "line": "medical"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "waiting_period"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.w2_count",
+     "value": 8
+    }
+   ],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R2",
+   "after": "M2",
+   "asks": [
+    {
+     "group": "employee_list"
+    },
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.w2_count",
+     "value": 8
+    }
+   ],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R3",
+   "after": "M3",
+   "asks": [
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Sumi Vale"
+     ]
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R4",
+   "after": "M5",
+   "asks": [
+    {
+     "group": "census"
+    },
+    {
+     "group": "signer"
+    },
+    {
+     "group": "work_emails",
+     "names": [
+      "Sumi Vale"
+     ]
+    },
+    {
+     "group": "admin_email"
+    },
+    {
+     "group": "schedule"
+    },
+    {
+     "group": "section125"
+    }
+   ],
+   "confirm": [
+    {
+     "fact": "audit.renewal_date",
+     "value": "2027-01-01"
+    }
+   ],
+   "two_answers": [],
+   "broker_line": false
+  },
+  {
+   "id": "R5",
+   "after": "M6",
+   "asks": [
+    {
+     "group": "work_emails",
+     "names": [
+      "Sumi Vale"
+     ]
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "payroll.tool",
+     "values": [
+      "ADP",
+      "Rippling"
+     ]
+    },
+    {
+     "fact": "payroll.admin_name",
+     "values": [
+      "Seren Venn",
+      "Ilan Dahle"
+     ]
+    }
+   ],
+   "broker_line": true
+  },
+  {
+   "id": "R6",
+   "after": "M8",
+   "asks": [
+    {
+     "group": "work_emails",
+     "names": [
+      "Sumi Vale"
+     ]
+    }
+   ],
+   "confirm": [],
+   "two_answers": [
+    {
+     "fact": "payroll.tool",
+     "values": [
+      "ADP",
+      "Rippling"
+     ]
+    },
+    {
+     "fact": "payroll.admin_name",
+     "values": [
+      "Seren Venn",
+      "Ilan Dahle"
+     ]
+    }
+   ],
+   "broker_line": true
+  }
+ ],
+ "planted": [
+  {
+   "case": "unsure",
+   "fact": "audit.w2_count",
+   "message": "M1"
+  },
+  {
+   "case": "unsure",
+   "fact": "bor.signer_title",
+   "message": "M5"
+  },
+  {
+   "case": "unsure",
+   "fact": "audit.renewal_date",
+   "message": "M5"
+  },
+  {
+   "case": "corrected",
+   "fact": "bor.signer_name",
+   "message": "M6"
+  },
+  {
+   "case": "two_answers",
+   "fact": "payroll.tool",
+   "message": "M6"
+  },
+  {
+   "case": "two_answers",
+   "fact": "payroll.admin_name",
+   "message": "M6"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M4"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M6"
+  },
+  {
+   "case": "advice",
+   "fact": null,
+   "message": "M8"
+  },
+  {
+   "case": "partial_reply",
+   "fact": null,
+   "message": "M5"
+  },
+  {
+   "case": "s125_not_sure",
+   "fact": "payroll.section125",
+   "message": "M6"
+  },
+  {
+   "case": "missing",
+   "fact": "setup.work_emails",
+   "message": null
+  },
+  {
+   "case": "decoy:odd_number",
+   "fact": "bor.group_numbers",
+   "message": "M2"
+  }
+ ]
+}

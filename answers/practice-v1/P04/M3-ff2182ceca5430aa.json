@@ -1,0 +1,112 @@
+{
+ "fingerprint": "ff2182ceca5430aa",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "audit.w2_count",
+    "value": "8",
+    "line": 4,
+    "quote": "but we're 8 W-2 now, not 9",
+    "sure": true,
+    "kind": "correction"
+   },
+   {
+    "fact": "bor.signer_name",
+    "value": "Henrike Draycott",
+    "line": 16,
+    "quote": "the signer is Henrike Draycott, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.signer_title",
+    "value": "CEO",
+    "line": 16,
+    "quote": "the signer is Henrike Draycott, CEO",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "payroll.work_states",
+    "value": "UT",
+    "line": 14,
+    "quote": "Park City, UT",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [
+   {
+    "line": 7,
+    "name": "Henrike Draycott",
+    "type": "w2",
+    "email": "henrike@brackenlow.example"
+   },
+   {
+    "line": 8,
+    "name": "Ludovic Rautio",
+    "type": "w2",
+    "email": "ludovic@brackenlow.example"
+   },
+   {
+    "line": 9,
+    "name": "Zofia Ainsworth",
+    "type": "w2",
+    "email": "zofia@brackenlow.example"
+   },
+   {
+    "line": 10,
+    "name": "Emrys Nakagawa",
+    "type": "w2",
+    "email": "emrys@brackenlow.example"
+   },
+   {
+    "line": 11,
+    "name": "Anouk Ebbesen",
+    "type": "w2",
+    "email": "anouk@brackenlow.example"
+   },
+   {
+    "line": 12,
+    "name": "Aurelio Mazur",
+    "type": "w2",
+    "email": "aurelio@brackenlow.example"
+   },
+   {
+    "line": 13,
+    "name": "Isaura Delacourt",
+    "type": "w2",
+    "email": "isaura@brackenlow.example"
+   },
+   {
+    "line": 14,
+    "name": "Ottavio Tremblay",
+    "state": "UT",
+    "type": "w2"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Team list below, exported from payroll this mornign."
+   },
+   {
+    "request": "F1.2",
+    "status": "promised",
+    "line": 17,
+    "quote": "Census, I've asked Wynona at Tullwood for the file they used for us. I'll pass it along"
+   },
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 16,
+    "quote": "BOR letter: the signer is Henrike Draycott, CEO."
+   }
+  ]
+ }
+}

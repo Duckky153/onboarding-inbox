@@ -1,0 +1,100 @@
+{
+ "fingerprint": "ccdec25e550cc9a8",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M2",
+  "facts": [
+   {
+    "fact": "audit.carrier",
+    "value": "Juniper Harbor Health",
+    "line": 7,
+    "line_end": 8,
+    "quote": "Harbor Health, group number M7Q4N82K. Dental coverage,",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.legal_name",
+    "value": "Pine Lattice Labs, Inc.",
+    "line": 7,
+    "quote": "Pine Lattice Labs, Inc. medical coverage, carrier Juniper",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "medical M7Q4N82K",
+    "line": 8,
+    "quote": "Harbor Health, group number M7Q4N82K. Dental coverage,",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "dental 8841027",
+    "line": 9,
+    "quote": "group number DENTAL: 8841027. Vision coverage, group",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "bor.group_numbers",
+    "value": "vision 22641809",
+    "line": 10,
+    "quote": "number VISION: 22641809. Medical renews February 1, 2027.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 10,
+    "quote": "Medical renews February 1, 2027.",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "setup.waiting_period",
+    "value": "first of month after hire",
+    "line": 11,
+    "quote": "New hires are eligible the first of the month after hire.",
+    "sure": true,
+    "kind": "new"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.3",
+    "status": "answered",
+    "line": 7,
+    "quote": "Pine Lattice Labs, Inc. medical coverage, carrier Juniper"
+   },
+   {
+    "request": "F1.4",
+    "status": "answered",
+    "line": 10,
+    "quote": "number VISION: 22641809. Medical renews February 1, 2027."
+   },
+   {
+    "request": "F1.7",
+    "status": "answered",
+    "line": 7,
+    "quote": "Pine Lattice Labs, Inc. medical coverage, carrier Juniper"
+   },
+   {
+    "request": "F1.8",
+    "status": "answered",
+    "line": 8,
+    "quote": "Harbor Health, group number M7Q4N82K. Dental coverage,"
+   },
+   {
+    "request": "F1.11",
+    "status": "answered",
+    "line": 11,
+    "quote": "New hires are eligible the first of the month after hire."
+   }
+  ]
+ }
+}

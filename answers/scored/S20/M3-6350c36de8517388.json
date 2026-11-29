@@ -1,0 +1,42 @@
+{
+ "fingerprint": "6350c36de8517388",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M3",
+  "facts": [
+   {
+    "fact": "payroll.admin_email",
+    "value": "payroll@pewterlark.example",
+    "line": 10,
+    "quote": "please use payroll@pewterlark.example",
+    "sure": true,
+    "kind": "correction"
+   }
+  ],
+  "employees": [
+   {
+    "line": 6,
+    "name": "Senara Vellacott",
+    "state": "CA",
+    "type": "w2",
+    "email": "senara@pewterlark.example"
+   },
+   {
+    "line": 7,
+    "name": "Kenver Inchbald",
+    "state": "CA",
+    "type": "w2",
+    "email": "kenver@pewterlark.example"
+   }
+  ],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "answered",
+    "line": 3,
+    "quote": "Team list below."
+   }
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "fingerprint": "dc06bc14355e2ea4",
+ "attempts": 1,
+ "reply": {
+  "message_id": "M6",
+  "facts": [
+   {
+    "fact": "audit.call_held",
+    "value": "held",
+    "line": 3,
+    "quote": "walked C + N through the cost audit",
+    "sure": true,
+    "kind": "new"
+   },
+   {
+    "fact": "audit.renewal_date",
+    "value": "2027-02-01",
+    "line": 4,
+    "quote": "C confirmed plan year starts February 1st",
+    "sure": true,
+    "kind": "same"
+   }
+  ],
+  "employees": [],
+  "questions": [],
+  "requests": [
+   {
+    "request": "F1.1",
+    "status": "promised",
+    "line": 7,
+    "quote": "employee list: N says ADP export Fri"
+   },
+   {
+    "request": "F2.1",
+    "status": "promised",
+    "line": 7,
+    "quote": "employee list: N says ADP export Fri"
+   },
+   {
+    "request": "F3.1",
+    "status": "promised",
+    "line": 7,
+    "quote": "employee list: N says ADP export Fri"
+   },
+   {
+    "request": "F4.1",
+    "status": "promised",
+    "line": 7,
+    "quote": "employee list: N says ADP export Fri"
+   },
+   {
+    "request": "F5.1",
+    "status": "promised",
+    "line": 7,
+    "quote": "employee list: N says ADP export Fri"
+   }
+  ]
+ }
+}
