@@ -88,7 +88,7 @@ main { display: grid; grid-template-columns: minmax(300px, 372px) minmax(300px, 
 .col.src { padding: 16px 0; }
 .source { background: var(--white); border: 1px solid var(--hair); border-radius: 8px; padding: 18px 22px; overflow: auto; flex: 0 1 auto; min-height: 0; }
 .source .shead { position: sticky; top: -18px; margin: -18px -22px 0; padding: 18px 22px 2px; background: var(--white); z-index: 1; }
-.source .fade { position: sticky; bottom: -18px; height: 28px; margin: -28px -22px -18px; background: linear-gradient(rgba(255, 255, 255, 0), var(--white)); pointer-events: none; opacity: 0; transition: opacity .15s; }
+.source .fade { position: sticky; bottom: -18px; height: 28px; margin: -28px -22px 0; background: linear-gradient(rgba(255, 255, 255, 0), var(--white)); pointer-events: none; opacity: 0; transition: opacity .15s; }
 .source.more .fade { opacity: 1; }
 .source .from { font-size: 17px; font-weight: 500; margin-top: 8px; }
 .source .sub { font-size: 13px; color: var(--label); }

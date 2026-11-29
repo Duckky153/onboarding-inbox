@@ -71,7 +71,7 @@ Scoring and checks:
 
 ### Fixes from the film review
 
-40. **Page only, from the review of the demo film:** the fourth stage name wraps on windows up to 1400 px wide instead of pushing its tag and circle out of line; opening a fact from a stage view shows "As of Day … · …" on the tracker with a button back to the latest step, and the latest step keeps its approval; the row that finishes a stage sits under its own label ("What finishes the stage"), so "n of m facts in" counts the facts above it; the message's head stays pinned while its lines scroll, and a message opens with its flagged line in view; a fade at the bottom of the message says there is more below. No number moved.
+40. **Page only, from the review of the demo film:** the fourth stage name wraps on windows up to 1400 px wide instead of pushing its tag and circle out of line; opening a fact from a stage view shows "As of Day … · …" on the tracker with a button back to the latest step, and the latest step keeps its approval; the row that finishes a stage sits under its own label ("What finishes the stage"), so "n of m facts in" counts the facts above it; the message's head stays pinned while its lines scroll, and a message opens with its flagged line in view; a fade at the bottom of the message says there is more below (only on messages longer than the panel; the film's confirmation read caught it showing on short ones too). No number moved.
 
 ### What moved
 
