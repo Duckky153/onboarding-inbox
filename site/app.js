@@ -51,8 +51,11 @@
         esc(st.name) + '</span><span class="dtag">' + esc(st.tag) + "</span>" + icon(status) + "</button>";
     }).join("");
     var pct = (p.progress / 4) * 100;
+    var m = D.messages[state.step - 1];
+    var asof = state.step < state.reached ? '<div class="asof">' + esc(C.as_of.replace("{n}", m.day).replace("{kind}", m.kind)) +
+      ' <button type="button" id="latest">' + esc(C.latest) + "</button></div>" : "";
     return '<section class="tracker"><div class="client">' + esc(D.client.name) + '</div><div class="kick">' + esc(D.client.kickoff) +
-      "</div>" + rows + '<div class="bar"><div class="track"><div class="fill" style="width:' + pct + '%"></div></div><span class="count">' +
+      "</div>" + asof + rows + '<div class="bar"><div class="track"><div class="fill" style="width:' + pct + '%"></div></div><span class="count">' +
       esc(D.words.progress.replace("{n}", p.progress)) + "</span></div></section>";
   }
 
@@ -81,8 +84,9 @@
       return '<span class="' + cls + '" data-line="' + n + '">' + (esc(l.text) || "&nbsp;") + "</span>";
     }).join("");
     var att = src.attachments && src.attachments.length ? '<div class="att">' + esc(src.attachments.join(", ")) + "</div>" : "";
-    return '<section class="source"><div class="caps">' + esc(src.head) + '</div><div class="from">' + esc(src.from) +
-      '</div><div class="sub">' + esc(src.sub) + '</div><div class="subject">' + esc(src.subject) + '</div><div class="body">' + lines + "</div>" + att + "</section>";
+    return '<section class="source"><div class="shead"><div class="caps">' + esc(src.head) + '</div><div class="from">' + esc(src.from) +
+      '</div><div class="sub">' + esc(src.sub) + '</div><div class="subject">' + esc(src.subject) + '</div></div><div class="body">' + lines + "</div>" + att +
+      '<div class="fade" aria-hidden="true"></div></section>';
   }
 
   function rowKey(r, i) { return (r.fid || r.kind) + ":" + i; }
@@ -113,6 +117,7 @@
     var st = rowStatus(r);
     if (ticking !== null && st === "done" && i >= tickUpTo) st = "ring";
     var away = state.view === "stage" && r.msg && r.msg !== stepData().msg;
+    var lead = r.closing ? '<div class="finishes">' + esc(C.finishes) + "</div>" : "";
     var attrs = ' data-key="' + esc(key) + '"' + (r.fid ? ' data-fid="' + esc(r.fid) + '"' : "") +
       (r.msg ? ' data-msg="' + esc(r.msg) + '"' : "") + (away ? ' data-away="1"' : "");
     if (r.kind === "question") {
@@ -128,7 +133,7 @@
     if (PHONE.matches && state.peek === key && r.lines && r.lines.length && state.view === "message") {
       peek = '<span class="peek">' + esc(r.lines.map(function (n) { return stepData().source.lines[n - 1].text; }).join("\n")) + "</span>";
     }
-    return '<button type="button" class="row' + (r.muted ? " muted" : "") + (away ? " away" : "") + '"' + attrs + '><span class="lab">' +
+    return lead + '<button type="button" class="row' + (r.muted ? " muted" : "") + (away ? " away" : "") + (r.closing ? " closing" : "") + '"' + attrs + '><span class="lab">' +
       esc(r.label) + '</span><span class="val">' + val + "</span>" + icon(st) + peek + "</button>";
   }
 
@@ -194,10 +199,23 @@
     var srcEl = app.querySelector(".source"), el = srcEl && srcEl.querySelector('.ln[data-line="' + n + '"]');
     if (!el) return;
     if (PHONE.matches) { if (state.pinFid) el.scrollIntoView({ block: "center" }); return; }
+    var head = srcEl.querySelector(".shead"), hh = head ? head.offsetHeight : 0;
     var top = el.offsetTop - srcEl.offsetTop, bottom = top + el.offsetHeight;
-    if (top < srcEl.scrollTop + 8) srcEl.scrollTop = Math.max(0, top - 24);
+    if (top - hh < srcEl.scrollTop + 8) srcEl.scrollTop = Math.max(0, top - hh - 24);
     else if (bottom > srcEl.scrollTop + srcEl.clientHeight - 8) srcEl.scrollTop = bottom - srcEl.clientHeight + 24;
   }
+  function paintFade() {
+    var srcEl = app.querySelector(".source");
+    if (srcEl) srcEl.classList.toggle("more", srcEl.scrollHeight - srcEl.scrollTop - srcEl.clientHeight > 4);
+  }
+  // On opening a message, its flagged line (the orange one) is brought into view; the head stays pinned above it.
+  function showProblemLine() {
+    var srcEl = app.querySelector(".source");
+    if (!srcEl || state.view !== "message" || PHONE.matches) return;
+    var el = srcEl.querySelector(".ln.blank, .ln.question");
+    if (el) showLine(Number(el.dataset.line));
+  }
+
   function render(keep) {
     if (!D) return;
     var active = document.activeElement, focusId = null, focusKey = null;
@@ -217,6 +235,7 @@
       if (el) el.focus({ preventScroll: true });
     }
     paintFocus();
+    paintFade();
   }
 
   function setHash(push) {
@@ -229,6 +248,7 @@
   function approve() {
     if (state.approved) return;
     state.approved = true;
+    if (state.step === state.reached) state.reachedApproved = true;
     if (FILM) { render(true); return; }
     var n = currentRows().length, before = stepData().before.progress;
     ticking = 0;
@@ -250,13 +270,14 @@
   function go(step, opts) {
     opts = opts || {};
     if (step < 1 || step > D.steps.length) return;
-    state.step = step; state.approved = step < state.reached; state.view = "message"; state.focus = null; state.peek = null;
+    state.step = step; state.approved = step < state.reached || (step === state.reached && !!state.reachedApproved); state.view = "message"; state.focus = null; state.peek = null;
     state.focusLines = opts.lines || null;
     state.pinFid = opts.fid || null;
     if (!opts.lines) pinXY = null;
     render();
     setHash(opts.push !== false);
-    if (opts.lines) showLine(opts.lines[0]);
+    if (opts.lines) showLine(opts.lines[0]); else showProblemLine();
+    paintFade();
     if (opts.focus !== false) {
       var target = document.getElementById(state.approved ? "next" : "approve");
       if (target) target.focus({ preventScroll: true });
@@ -268,7 +289,8 @@
   }
   function next() {
     if (!state.approved || ticking !== null) return;
-    if (state.step === D.steps.length) { state.reached = 1; go(1); return; }
+    if (state.step === D.steps.length) { state.reached = 1; state.reachedApproved = false; go(1); return; }
+    if (state.step + 1 > state.reached) state.reachedApproved = false;
     state.reached = Math.max(state.reached, state.step + 1);
     go(state.step + 1);
   }
@@ -309,6 +331,7 @@
     if (t.id === "approve") return approve();
     if (t.id === "next") return next();
     if (t.id === "back") return closeStage();
+    if (t.id === "latest") return go(state.reached);
     if (t.id === "tested") return toggleSheet(!state.sheet);
     if (t.id === "sheetclose") return toggleSheet(false);
     if (t.dataset.go) {
@@ -337,6 +360,7 @@
       return paintFocus();
     }
   });
+  app.addEventListener("scroll", function (e) { if (e.target.classList && e.target.classList.contains("source")) paintFade(); }, true);
   app.addEventListener("mousemove", function (e) {
     if (pinXY && (Math.abs(e.clientX - pinXY[0]) > 4 || Math.abs(e.clientY - pinXY[1]) > 4)) { pinXY = null; }
   });
@@ -377,6 +401,8 @@
     if (m) { state.step = Math.min(Math.max(1, Number(m[1])), D.steps.length); state.reached = state.step; }
     render();
     setHash(false);
+    showProblemLine();
+    paintFade();
     if (FILM) {
       document.documentElement.classList.add("film");
       window.__app = { apply: function (s) { Object.assign(state, s); if (!s.reached) state.reached = Math.max(state.reached, state.step); ticking = null; render(); }, data: D };

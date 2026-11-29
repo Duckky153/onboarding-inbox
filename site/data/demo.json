@@ -170,7 +170,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -230,7 +231,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -272,7 +274,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -348,7 +351,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -534,7 +538,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -594,7 +599,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -636,7 +642,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -712,7 +719,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -969,7 +977,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -1036,7 +1045,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -1080,7 +1090,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -1156,7 +1167,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -1347,7 +1359,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -1414,7 +1427,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -1458,7 +1472,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -1534,7 +1549,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -1862,7 +1878,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -1929,7 +1946,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -1978,7 +1996,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -2071,7 +2090,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -2346,7 +2366,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -2413,7 +2434,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -2462,7 +2484,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -2555,7 +2578,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -2961,7 +2985,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -3028,7 +3053,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -3077,7 +3103,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -3170,7 +3197,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -3357,7 +3385,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -3424,7 +3453,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -3473,7 +3503,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -3566,7 +3597,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -3837,7 +3869,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -3906,7 +3939,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -3955,7 +3989,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -4036,7 +4071,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -4255,7 +4291,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -4324,7 +4361,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -4373,7 +4411,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -4454,7 +4493,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -4744,7 +4784,8 @@
         "msg": "M5",
         "lines": [
          2
-        ]
+        ],
+        "closing": true
        }
       ]
      },
@@ -4815,7 +4856,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -4864,7 +4906,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -4945,7 +4988,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -5123,7 +5167,8 @@
         "msg": "M5",
         "lines": [
          2
-        ]
+        ],
+        "closing": true
        }
       ]
      },
@@ -5194,7 +5239,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -5243,7 +5289,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -5324,7 +5371,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -5556,7 +5604,8 @@
         "msg": "M5",
         "lines": [
          2
-        ]
+        ],
+        "closing": true
        }
       ]
      },
@@ -5627,7 +5676,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -5676,7 +5726,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -5757,7 +5808,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -5928,7 +5980,8 @@
         "msg": "M5",
         "lines": [
          2
-        ]
+        ],
+        "closing": true
        }
       ]
      },
@@ -5999,7 +6052,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -6048,7 +6102,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -6129,7 +6184,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -6367,7 +6423,8 @@
         "msg": "M5",
         "lines": [
          2
-        ]
+        ],
+        "closing": true
        }
       ]
      },
@@ -6441,7 +6498,8 @@
         "lines": [
          1,
          2
-        ]
+        ],
+        "closing": true
        }
       ]
      },
@@ -6490,7 +6548,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -6571,7 +6630,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }
@@ -6740,7 +6800,8 @@
         "msg": "M5",
         "lines": [
          2
-        ]
+        ],
+        "closing": true
        }
       ]
      },
@@ -6814,7 +6875,8 @@
         "lines": [
          1,
          2
-        ]
+        ],
+        "closing": true
        }
       ]
      },
@@ -6863,7 +6925,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      },
@@ -6944,7 +7007,8 @@
         "under": "",
         "status": "pending",
         "msg": null,
-        "lines": []
+        "lines": [],
+        "closing": true
        }
       ]
      }

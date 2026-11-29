@@ -22,5 +22,8 @@
  "next_label": "Next message",
  "intro": "You are the specialist: the AI finds each stage's facts, code writes the follow-ups, and plan questions go to the licensed broker. Approve sends nothing.",
  "waiting_followup": "Approve marks the draft ready. Nothing is sent.",
- "skip": "Skip to Approve"
+ "skip": "Skip to Approve",
+ "as_of": "As of Day {n} · {kind}",
+ "latest": "Back to the latest",
+ "finishes": "What finishes the stage"
 }

@@ -69,6 +69,10 @@ Scoring and checks:
 38. **Scoring** (`recheck.py`): questions are scored as the engine keeps them, over the lines their routed words cover, for the AI and the keyword rules alike; a value counts as wrong only when the key never holds it for that fact, and values the key gives only later are counted apart ("early"). The README's table adds a middle column: the corrected scoring on the code as it was locked, so what the scoring change moved and what the code fixes moved can be told apart.
 39. **Files**: the stale `runs/recheck.json` (first-round numbers) is removed; `lock.json` now also fingerprints the locked code's runs and the saved AI answers; the README's other-company line gives wrong facts and plan questions too, and says it is scored against the resolved keys; the public notes lose their last build words ("yardstick", "standing in", "the auditor", "the broker sends one follow-up").
 
+### Fixes from the film review
+
+40. **Page only, from the review of the demo film:** the fourth stage name wraps on windows up to 1400 px wide instead of pushing its tag and circle out of line; opening a fact from a stage view shows "As of Day … · …" on the tracker with a button back to the latest step, and the latest step keeps its approval; the row that finishes a stage sits under its own label ("What finishes the stage"), so "n of m facts in" counts the facts above it; the message's head stays pinned while its lines scroll, and a message opens with its flagged line in view; a fade at the bottom of the message says there is more below. No number moved.
+
 ### What moved
 
 - **`score.py`, the locked scorer, on the replay:** the same counts as the locked read for the AI and the keyword rules. Only "parts of answers refused" moved, 1,676 to 1,678 (a row with an unknown city is now kept, with only its state refused). On the second read, plan questions caught moved from 32 to 33 of 35 and false alarms from 3 to 2 (item 24's one-line-off fix).

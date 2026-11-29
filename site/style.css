@@ -50,12 +50,14 @@ main { display: grid; grid-template-columns: minmax(300px, 372px) minmax(300px, 
 /* tracker: the onboarding tracker's inner card */
 .tracker { margin: 16px 12px 0 16px; background: var(--white); border: 1px solid var(--hair); border-radius: 15px; padding: 14px 18px 0; flex: none; overflow: hidden; }
 .tracker .client { font-size: 15px; font-weight: 500; }
+.tracker .asof { font-size: 12px; color: var(--accent-text); background: var(--accent-9); border-radius: 6px; padding: 5px 8px; margin: 4px 0 6px; }
+.tracker .asof button { text-decoration: underline; color: var(--plum); font-size: 12px; margin-left: 4px; }
 .tracker .kick { font-size: 12px; color: var(--label); margin-top: 2px; margin-bottom: 4px; }
-.stage { display: grid; grid-template-columns: 1fr auto 24px; align-items: center; gap: 12px; padding: 13px 0; border-top: 1px solid var(--hair); width: 100%; }
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) auto 24px; align-items: center; gap: 12px; padding: 13px 0; border-top: 1px solid var(--hair); width: 100%; }
 .stage:hover .sname { text-decoration: underline; text-decoration-color: var(--ring); text-underline-offset: 3px; }
 .stage:first-of-type { border-top: 0; }
 .stage .sname { font-size: 14.5px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.25; white-space: nowrap; }
-@media (max-width: 1180px) { .stage .sname { white-space: normal; } }
+@media (max-width: 1400px) { .stage .sname { white-space: normal; } }
 .stage.sel { box-shadow: inset 2px 0 0 var(--plum); padding-left: 10px; }
 .dtag { font-size: 12px; color: var(--muted); border: 1px solid var(--ring); border-radius: 8px; padding: 4px 9px; white-space: nowrap; line-height: 1.2; }
 .ic { width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex: none; }
@@ -85,6 +87,9 @@ main { display: grid; grid-template-columns: minmax(300px, 372px) minmax(300px, 
 /* source: white paper on the ground */
 .col.src { padding: 16px 0; }
 .source { background: var(--white); border: 1px solid var(--hair); border-radius: 8px; padding: 18px 22px; overflow: auto; flex: 0 1 auto; min-height: 0; }
+.source .shead { position: sticky; top: -18px; margin: -18px -22px 0; padding: 18px 22px 2px; background: var(--white); z-index: 1; }
+.source .fade { position: sticky; bottom: -18px; height: 28px; margin: -28px -22px -18px; background: linear-gradient(rgba(255, 255, 255, 0), var(--white)); pointer-events: none; opacity: 0; transition: opacity .15s; }
+.source.more .fade { opacity: 1; }
 .source .from { font-size: 17px; font-weight: 500; margin-top: 8px; }
 .source .sub { font-size: 13px; color: var(--label); }
 .source .subject { font-size: 14px; font-weight: 500; letter-spacing: 1.4px; text-transform: uppercase; margin: 16px 0 10px; }
@@ -118,6 +123,8 @@ main { display: grid; grid-template-columns: minmax(300px, 372px) minmax(300px, 
 .row .under { display: block; font-size: 12px; font-weight: 400; color: var(--label); margin-top: 2px; }
 .row.away .under { text-decoration: underline; text-decoration-color: var(--ring); text-underline-offset: 2px; }
 .rows .ic { width: 26px; height: 26px; }
+.finishes { font-size: 11px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: var(--label); border-top: 1.5px solid var(--ring); padding-top: 10px; margin-top: 2px; }
+.row.closing { border-top: 0; padding-top: 6px; }
 .rows .ic.done { background: var(--done-pale); color: var(--done); }
 .row.q { grid-template-columns: 1fr 26px; }
 .row.q .lab { color: var(--accent-text); }

@@ -341,6 +341,12 @@
    "old": "f5e775318ed96b0dff6276ea95eb26da0fdbcd0f1397449040f7f634b25870db",
    "new": "0e5251f150943ef426b5bd967ad54c8f915800a143c83f067af8fa8fbfba3386",
    "why": "verifiers: add-read fingerprints the locked runs and the saved AI answers, and verify checks them (CHANGES.md 39)"
+  },
+  {
+   "file": "export.py",
+   "old": "1aeb21c9ee009a581c4ae113e7df0b3fba6c4a24ea858c49fa3d6028b874715c",
+   "new": "586c57c30b4178e63ac3d1d651e252369e4770b581808dba1c7d85b1dec32ef5",
+   "why": "film review: the row that finishes a stage is marked, so the page can set it apart from the facts the count covers (page only)"
   }
  ],
  "read": {

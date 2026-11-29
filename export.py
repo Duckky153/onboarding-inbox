@@ -513,8 +513,9 @@ def stage_view(st, d, client, approved, day0, msgs_by_id, c=None, missed=None):
         src = closing["src"][-1]
         rows.append({"fid": closing["fid"], "label": closing["label"], "value": display(closing, client, None, d),
                      "under": src_label(client, src, msgs_by_id, day0), "status": row_status(closing, approved),
-                     "msg": src["msg"], "lines": fact_lines(closing, c, src["msg"], d, msgs_by_id) if c else [src["line"]]})
+                     "msg": src["msg"], "lines": fact_lines(closing, c, src["msg"], d, msgs_by_id) if c else [src["line"]],
+                     "closing": True})
     else:
         rows.append({"fid": closing["fid"], "label": closing["label"], "value": W["closing_pending"][closing["fid"]],
-                     "under": "", "status": "pending", "msg": None, "lines": []})
+                     "under": "", "status": "pending", "msg": None, "lines": [], "closing": True})
     return {"n": st["n"], "line": engine.stage_line(st, d), "rows": rows}
