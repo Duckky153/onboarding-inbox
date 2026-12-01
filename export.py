@@ -296,14 +296,25 @@ def build_demo(run, client, misses=None):
                 step_out["problem"] = [W["followup_problem"]["none_one" if k == 1 else "none_many"].format(name=name, k=k)]
             promised = {p_["group"] for p_ in fu.get("promised") or []}
             rows = [followup_row(a, d, a["group"] in promised and a["kind"] == "ask") for a in fu["asks"]]
-            for who in fu.get("broker_askers") or ([None] if fu["broker_line"] else []):
-                rows.append({"kind": "question", "to": "broker", "label": W["broker_mark"],
-                             "value": W["row"]["asked_by"].format(name=who.split()[0]) if who else W["row"]["passed_on"],
-                             "status": "broker", "muted": True, "lines": []})
-            for who in fu.get("setup_askers") or []:
-                rows.append({"kind": "question", "to": "specialist", "label": W["specialist_mark"],
-                             "value": W["row"]["asked_by"].format(name=who.split()[0]) if who else W["row"]["for_you"],
-                             "status": "open", "muted": True, "lines": []})
+            # each question this follow-up answers is shown in the client's words, with who asked it (readability pass)
+            prev = max([f["step"] for f in c.requests if f["step"] < fu["step"]] or [0])
+            new_qs = [q for q in c.questions if prev < q["step"] < fu["step"]]
+            fu_people = fu.get("people") or [client["contact"]]
+
+            def q_row(q, to, label, status, fallback):
+                who = followup.asker_of(q, client, fu_people) if q else None
+                return {"kind": "question", "to": to, "label": label,
+                        "value": (q.get("route") or q["quote"]) if q else fallback,
+                        "note": W["row"]["asked_by"].format(name=who.split()[0]) if who else "",
+                        "status": status, "muted": True, "lines": []}
+            if fu.get("broker_askers") or fu["broker_line"]:
+                bq = [q for q in new_qs if q["to"] == "broker"]
+                rows += [q_row(q, "broker", W["broker_mark"], "broker", None) for q in bq] or \
+                    [q_row(None, "broker", W["broker_mark"], "broker", W["row"]["passed_on"])]
+            if fu.get("setup_askers"):
+                sq = [q for q in new_qs if q["to"] == "specialist"]
+                rows += [q_row(q, "specialist", W["specialist_mark"], "open", None) for q in sq] or \
+                    [q_row(None, "specialist", W["specialist_mark"], "open", W["row"]["for_you"])]
             step_out["before"]["rows"] = rows
             step_out["after"]["rows"] = rows
             step_out["feeds"] = sorted({FACTS[a["facts"][0]]["stage"] for a in fu["asks"]})
@@ -469,7 +480,7 @@ def source_of(m, c, day0):
                 tints[ln] = "question"
     lines = [{"text": t, "tint": tints.get(i), "muted": t.lstrip().startswith(">")} for i, t in enumerate(m["lines"], 1)]
     return {"head": head, "from": m["from_name"] if m["role"] != "service" else m["from_name"], "sub": sub,
-            "subject": m["subject"].upper(), "lines": lines, "attachments": m.get("attachments", [])}
+            "subject": m["subject"], "lines": lines, "attachments": m.get("attachments", [])}
 
 
 def followup_source(fu, client):
@@ -480,7 +491,7 @@ def followup_source(fu, client):
     lines = []
     for i, t in enumerate(fu["text"]):
         lines.append({"text": t, "tint": "ask" if i in fu.get("ask_lines", []) else None, "muted": False})
-    return {"head": head, "from": client["specialist"], "sub": W["specialist_title"], "subject": "RE: " + client["messages"][0]["subject"].upper(),
+    return {"head": head, "from": client["specialist"], "sub": W["specialist_title"], "subject": "Re: " + client["messages"][0]["subject"],
             "lines": lines, "attachments": []}
 
 

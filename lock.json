@@ -347,6 +347,30 @@
    "old": "1aeb21c9ee009a581c4ae113e7df0b3fba6c4a24ea858c49fa3d6028b874715c",
    "new": "586c57c30b4178e63ac3d1d651e252369e4770b581808dba1c7d85b1dec32ef5",
    "why": "film review: the row that finishes a stage is marked, so the page can set it apart from the facts the count covers (page only)"
+  },
+  {
+   "file": "export.py",
+   "old": "586c57c30b4178e63ac3d1d651e252369e4770b581808dba1c7d85b1dec32ef5",
+   "new": "b4499fae7a1c4a993132d1e674a6c1de21c76a400c1ee4e1dc98341fc03357b9",
+   "why": "readability pass 2026-12-01, page only: a follow-up's question rows show the client's question with who asked it; subject lines kept in the message's own case (CHANGES.md 41)"
+  },
+  {
+   "file": "wording.json",
+   "old": "267013de0d72c99ca0b2cfef87f6609ecb847516d6f0ee6ae986845fab31b3d2",
+   "new": "8df70983edfe7f088d1b0b692f1c1fa48d850be9c1bac987b8cc98a3fb365a8a",
+   "why": "readability pass 2026-12-01, page wording only: For you, A question for you, Asked by, It waits for, Missed by the AI with where the value comes from, stages done, target day for each stage (CHANGES.md 41)"
+  },
+  {
+   "file": "sentences.json",
+   "old": "4ee031e3f1855abf64a57099b1b6c99fd8c0ea9c8e84f8b0217d795de1ea4490",
+   "new": "9489cbbffd131c2616922767aa6b0389b9b5e51cb8097c4a6bb29e5f001d470a",
+   "why": "readability pass 2026-12-01, sheet wording only: plainer table labels and note, the note says the 670 are the facts the AI returned; no count changed (CHANGES.md 41)"
+  },
+  {
+   "file": "sentences.json",
+   "old": "9489cbbffd131c2616922767aa6b0389b9b5e51cb8097c4a6bb29e5f001d470a",
+   "new": "bd001c45ec72fc5810b459058c55bc61fd49b50620a220966b6c8e62abdb1021",
+   "why": "readability pass 2026-12-01, second read: the targets sentence reordered so no number ends a line alone; no count changed (CHANGES.md 41)"
   }
  ],
  "read": {

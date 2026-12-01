@@ -2,7 +2,7 @@
  "note": "Sample data. Every company, person, number and message here is made up.",
  "client": {
   "name": "Quillmont Labs",
-  "kickoff": "Kickoff Mon Nov 16"
+  "kickoff": "Kickoff Mon Nov 16 · target day for each stage"
  },
  "stages": [
   {
@@ -108,7 +108,7 @@
         "label": "W-2 employees",
         "value": "About 14, not sure",
         "under": "",
-        "note": "Missed by the AI",
+        "note": "Missed by the AI. Value from the answer key.",
         "status": "muted",
         "muted": true,
         "msg": null,
@@ -435,7 +435,7 @@
       "label": "W-2 employees",
       "value": "About 14, not sure",
       "status": "muted",
-      "note": "Missed by the AI",
+      "note": "Missed by the AI. Value from the answer key.",
       "lines": [],
       "chip": false,
       "muted": true
@@ -476,7 +476,7 @@
         "label": "W-2 employees",
         "value": "About 14, not sure",
         "under": "",
-        "note": "Missed by the AI",
+        "note": "Missed by the AI. Value from the answer key.",
         "status": "muted",
         "muted": true,
         "msg": null,
@@ -803,7 +803,7 @@
       "label": "W-2 employees",
       "value": "About 14, not sure",
       "status": "muted",
-      "note": "Missed by the AI",
+      "note": "Missed by the AI. Value from the answer key.",
       "lines": [],
       "chip": false,
       "muted": true
@@ -814,7 +814,7 @@
     "head": "EMAIL · MON NOV 16, 9:12 AM",
     "from": "Nikhil Sato",
     "sub": "to you · cc Noor Sadeghpour",
-    "subject": "KICKING OFF BENEFITS",
+    "subject": "Kicking off benefits",
     "lines": [
      {
       "text": "Hi! Excited to get going. Quick dump of where we are:",
@@ -913,7 +913,7 @@
         "label": "W-2 employees",
         "value": "About 14, not sure",
         "under": "",
-        "note": "Missed by the AI",
+        "note": "Missed by the AI. Value from the answer key.",
         "status": "muted",
         "muted": true,
         "msg": null,
@@ -1295,7 +1295,7 @@
         "label": "W-2 employees",
         "value": "About 14, not sure",
         "under": "",
-        "note": "Missed by the AI",
+        "note": "Missed by the AI. Value from the answer key.",
         "status": "muted",
         "muted": true,
         "msg": null,
@@ -1647,7 +1647,7 @@
     "head": "EMAIL · MON NOV 16, 6:40 PM",
     "from": "Nikhil Sato",
     "sub": "to you · cc Noor Sadeghpour",
-    "subject": "FWD: YOUR SABLECREST RENEWAL NOTICE",
+    "subject": "Fwd: Your Sablecrest renewal notice",
     "lines": [
      {
       "text": "Notice from our broker below. Turns out it's Feb 1, not Jan.",
@@ -3244,7 +3244,8 @@
       "kind": "question",
       "to": "broker",
       "label": "For the licensed broker",
-      "value": "Nikhil's question",
+      "value": "Honestly, are we better off on an HSA plan?",
+      "note": "Asked by Nikhil",
       "status": "broker",
       "muted": true,
       "lines": []
@@ -3644,7 +3645,8 @@
       "kind": "question",
       "to": "broker",
       "label": "For the licensed broker",
-      "value": "Nikhil's question",
+      "value": "Honestly, are we better off on an HSA plan?",
+      "note": "Asked by Nikhil",
       "status": "broker",
       "muted": true,
       "lines": []
@@ -3655,7 +3657,7 @@
     "head": "DRAFT · TO NIKHIL · CC NOOR",
     "from": "Lucy",
     "sub": "Specialist",
-    "subject": "RE: KICKING OFF BENEFITS",
+    "subject": "Re: Kicking off benefits",
     "lines": [
      {
       "text": "Hi Nikhil and Noor,",
@@ -4099,7 +4101,7 @@
        4
       ],
       "chip": true,
-      "note": "For the specialist"
+      "note": "For you"
      },
      {
       "kind": "fact",
@@ -4521,7 +4523,7 @@
        4
       ],
       "chip": true,
-      "note": "For the specialist"
+      "note": "For you"
      },
      {
       "kind": "fact",
@@ -4583,7 +4585,7 @@
     "head": "EMAIL · TUE NOV 17, 10:02 AM",
     "from": "Noor Sadeghpour",
     "sub": "to you · cc Nikhil Sato",
-    "subject": "RE: KICKING OFF BENEFITS",
+    "subject": "Re: Kicking off benefits",
     "lines": [
      {
       "text": "Hi Lucy,",
@@ -4998,7 +5000,7 @@
      {
       "kind": "question",
       "to": "specialist",
-      "label": "For the specialist",
+      "label": "For you",
       "value": "When do people get new ID cards?",
       "status": "open",
       "lines": [
@@ -5381,7 +5383,7 @@
      {
       "kind": "question",
       "to": "specialist",
-      "label": "For the specialist",
+      "label": "For you",
       "value": "When do people get new ID cards?",
       "status": "open",
       "lines": [
@@ -5456,7 +5458,7 @@
    "panel": "Facts found",
    "problem": [
     "The audit call was held.",
-    "A question for the specialist."
+    "A question for you."
    ],
    "feeds": [
     1,
@@ -5828,7 +5830,8 @@
       "kind": "question",
       "to": "broker",
       "label": "For the licensed broker",
-      "value": "Noor's question",
+      "value": "Can our part-time designer join, and which plan fits her?",
+      "note": "Asked by Noor",
       "status": "broker",
       "muted": true,
       "lines": []
@@ -5836,8 +5839,9 @@
      {
       "kind": "question",
       "to": "specialist",
-      "label": "For the specialist",
-      "value": "Noor's question",
+      "label": "For you",
+      "value": "When do people get new ID cards?",
+      "note": "Asked by Noor",
       "status": "open",
       "muted": true,
       "lines": []
@@ -6204,7 +6208,8 @@
       "kind": "question",
       "to": "broker",
       "label": "For the licensed broker",
-      "value": "Noor's question",
+      "value": "Can our part-time designer join, and which plan fits her?",
+      "note": "Asked by Noor",
       "status": "broker",
       "muted": true,
       "lines": []
@@ -6212,8 +6217,9 @@
      {
       "kind": "question",
       "to": "specialist",
-      "label": "For the specialist",
-      "value": "Noor's question",
+      "label": "For you",
+      "value": "When do people get new ID cards?",
+      "note": "Asked by Noor",
       "status": "open",
       "muted": true,
       "lines": []
@@ -6224,7 +6230,7 @@
     "head": "DRAFT · TO NIKHIL · CC NOOR",
     "from": "Lucy",
     "sub": "Specialist",
-    "subject": "RE: KICKING OFF BENEFITS",
+    "subject": "Re: Kicking off benefits",
     "lines": [
      {
       "text": "Hi Nikhil and Noor,",
@@ -6276,7 +6282,7 @@
    },
    "panel": "Follow-up, written by code",
    "problem": [
-    "Nothing new to ask. Watches for 1 thing the client promised."
+    "Nothing new to ask. It waits for 1 thing the client promised."
    ],
    "feeds": [
     3
@@ -7045,7 +7051,7 @@
     "head": "EMAIL · THU NOV 19, 11:20 AM",
     "from": "Signing service",
     "sub": "to you",
-    "subject": "COMPLETED: BROKER OF RECORD LETTER",
+    "subject": "Completed: Broker of record letter",
     "lines": [
      {
       "text": "All parties have signed.",
@@ -7078,6 +7084,6 @@
  ],
  "standin": false,
  "words": {
-  "progress": "{n} / 4"
+  "progress": "{n} of 4 stages done"
  }
 }

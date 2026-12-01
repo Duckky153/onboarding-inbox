@@ -5,11 +5,11 @@
    "head": [
     "",
     "AI",
-    "Keyword rules"
+    "Keyword rules (no AI)"
    ],
    "rows": [
     [
-     "Found, tied to its line",
+     "Found, with its source line",
      "617 of 650",
      "582 of 650"
     ],
@@ -31,7 +31,7 @@
    "head": [
     "",
     "AI",
-    "Keyword rules"
+    "Keyword rules (no AI)"
    ],
    "rows": [
     [
@@ -45,8 +45,8 @@
      "4"
     ]
    ],
-   "line": "The AI flagged the one it missed too; the code passed on only half of it, which is now fixed."
+   "line": "The AI did flag the one it missed. The code passed on only half of it. That is now fixed."
   }
  ],
- "note": "These are the one scored read's counts. After fixing bugs that AI reviewers found on these clients, the same answers score 618 found, 3 of 670 returned wrong and 35 of 35 plan questions; 5 of the 16 targets set before the read were missed. Rows marked \"Missed by the AI\" on the page come from the answer key."
+ "note": "The tables show the one scored test. AI reviewers then found bugs on these clients. After those fixes, the same answers score 618 found, 3 wrong of the 670 facts the AI returned, and 35 of 35 plan questions. Of the 16 targets set before the test, 5 were missed. Rows marked \"Missed by the AI\" on the page come from the answer key."
 }

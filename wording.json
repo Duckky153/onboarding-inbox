@@ -3,10 +3,10 @@
  "panel": "Facts found",
  "panel_followup": "Follow-up, written by code",
  "broker_mark": "For the licensed broker",
- "specialist_mark": "For the specialist",
+ "specialist_mark": "For you",
  "problem": {
   "advice": "A plan question for the broker.",
-  "setup": "A question for the specialist.",
+  "setup": "A question for you.",
   "two": "Two answers for {phrase}.",
   "confirm_one": "{Phrase} isn't confirmed.",
   "confirm_many": "{n} facts aren't confirmed.",
@@ -29,8 +29,8 @@
  "followup_problem": {
   "one": "Asks {name} for 1 thing.",
   "many": "Asks {name} for {n} things.",
-  "none_one": "Nothing new to ask. Watches for 1 thing the client promised.",
-  "none_many": "Nothing new to ask. Watches for {k} things the client promised."
+  "none_one": "Nothing new to ask. It waits for 1 thing the client promised.",
+  "none_many": "Nothing new to ask. It waits for {k} things the client promised."
  },
  "row": {
   "not_given": "Not given yet",
@@ -41,11 +41,11 @@
   "two": "Two answers",
   "passed_on": "With the broker",
   "was": "was {value}",
-  "not_sure_note": "For the specialist",
+  "not_sure_note": "For you",
   "unsure_suffix": "{value}, not sure",
   "or": "{a} or {b}",
   "counted": "Counted from the team list",
-  "missed": "Missed by the AI",
+  "missed": "Missed by the AI. Value from the answer key.",
   "wrong": "Wrong: should be {value}",
   "other_signer": "Signed by someone else",
   "held": "Held {date}",
@@ -70,7 +70,7 @@
   "count_unsure": "{value} on the list, to confirm",
   "promised": "Promised by the client",
   "states_prose": "{value} (from the email)",
-  "asked_by": "{name}'s question",
+  "asked_by": "Asked by {name}",
   "for_you": "A question"
  },
  "stage_line": {
@@ -96,7 +96,7 @@
   "payroll.connected": "Not in these messages"
  },
  "source_from": "{kind} · Day {day}",
- "progress": "{n} / 4",
+ "progress": "{n} of 4 stages done",
  "kind_lower": {
   "kickoff": "kickoff email",
   "notice_forward": "renewal notice",
@@ -118,7 +118,7 @@
   "other": "Client message",
   "followup": "Follow-up"
  },
- "kickoff": "Kickoff {day} {date}",
+ "kickoff": "Kickoff {day} {date} · target day for each stage",
  "call_with": "Call with {names}",
  "specialist_title": "Specialist"
 }

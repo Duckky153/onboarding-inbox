@@ -1,7 +1,7 @@
 {
  "note": "Page labels that carry no result. Not locked: they may change after the scored read.",
  "title": "Onboarding Inbox",
- "sample": "Sample data",
+ "sample": "Made-up sample data",
  "tested": "How it was tested",
  "code": "Code",
  "code_url": "https://github.com/Duckky153/onboarding-inbox",
@@ -20,10 +20,17 @@
  "sample_url": "https://github.com/Duckky153/onboarding-inbox/tree/main/sample",
  "prev_label": "Previous message",
  "next_label": "Next message",
- "intro": "You are the specialist: the AI finds each stage's facts, code writes the follow-ups, and plan questions go to the licensed broker. Approve sends nothing.",
- "waiting_followup": "Approve marks the draft ready. Nothing is sent.",
+ "intro": "You are Lucy, the specialist. The AI finds the facts, code writes the follow-ups, and plan questions go to the licensed broker.",
+ "waiting_followup": "Marks the draft ready. Sends nothing.",
  "skip": "Skip to Approve",
  "as_of": "As of Day {n} · {kind}",
  "latest": "Back to the latest",
- "finishes": "What finishes the stage"
+ "finishes": "What finishes the stage",
+ "intro_strong": "Press Approve to go through {n} messages. Nothing is sent.",
+ "key": [
+  "waiting",
+  "sent to the broker",
+  "done"
+ ],
+ "end": "End of the sample. Stages 3 and 4 are not in these messages."
 }

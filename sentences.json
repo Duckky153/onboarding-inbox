@@ -16,10 +16,10 @@
  "sheet_head": [
   "",
   "AI",
-  "Keyword rules"
+  "Keyword rules (no AI)"
  ],
  "sheet_facts_rows": [
-  "Found, tied to its line",
+  "Found, with its source line",
   "Wrong",
   "Missed"
  ],
@@ -29,14 +29,14 @@
   "Marked for the broker",
   "Other questions marked by mistake"
  ],
- "sheet_note": "These are the one scored read's counts. After fixing bugs that AI reviewers found on these clients, the same answers score {found} found, {wrong} of {filled} returned wrong and {advice} of {advice_keyed} plan questions; {k} of the {m} targets set before the read were missed. Rows marked \"Missed by the AI\" on the page come from the answer key.",
+ "sheet_note": "The tables show the one scored test. AI reviewers then found bugs on these clients. After those fixes, the same answers score {found} found, {wrong} wrong of the {filled} facts the AI returned, and {advice} of {advice_keyed} plan questions. Of the {m} targets set before the test, {k} were missed. Rows marked \"Missed by the AI\" on the page come from the answer key.",
  "family": "On the {sn} clients written by Claude helpers, the AI found {sa} of {sb} facts, got {sw} wrong and marked {sq} of {sqk} plan questions; on the {on} written by another company's AI, it found {oa} of {ob}{below}, got {ow} wrong and marked {oq} of {oqk}. The keyword rules found {rs} and {ro}.",
  "below_bar": ", below the 9 in 10 bar",
  "family_rules_q": "All {k} plan questions the keyword rules missed were in the second group.",
  "after": "After that read, AI reviewers found bugs in the code and in the scoring, many of them on these same clients. The same saved answers were run through the fixed code and scored again, with no new AI call: {found} of {keyed} found, {wrong} of the {filled} facts returned wrong, and {advice} of {advice_keyed} plan questions.",
  "repeat_locked": "{n}, matched by exact line",
  "repeat_after": "{n}, matched by overlapping lines",
- "sheet_q_fixed": "The AI flagged the one it missed too; the code passed on only half of it, which is now fixed.",
+ "sheet_q_fixed": "The AI did flag the one it missed. The code passed on only half of it. That is now fixed.",
  "asks_given": "In the AI's follow-ups, {g} of {a} asks for a single fact asked again for something the client had already sent: each time, the AI had missed the fact or pointed at a line code could not confirm (the keyword rules: {rg} of {ra}).",
  "early": "A value counts as wrong only when the key never holds it for that fact; {e} values the key gives only in a later message (a current broker read off a renewal notice's sign-off, twice, and a payroll email) are counted as right, and the {wrong} wrong are counted beside them."
 }

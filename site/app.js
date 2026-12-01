@@ -34,7 +34,7 @@
     return '<a class="skip" href="#approve">' + esc(C.skip) + '</a><header class="top"><div class="name">' + esc(C.title) + '<a class="tag" href="' + esc(C.sample_url) + '" target="_blank" rel="noopener" title="' +
       esc(D.note) + '">' + esc(C.sample) + "</a></div><nav>" + tested + '<a href="' + esc(C.code_url) + '" target="_blank" rel="noopener">' + esc(C.code) +
       "</a></nav></header>" + (D.standin ? '<div class="banner">' + esc(C.standin) + "</div>" : "") +
-      '<div class="intro">' + esc(C.intro) + "</div>";
+      '<div class="intro">' + esc(C.intro) + (C.intro_strong ? ' <strong><a class="to-approve" href="#approve">' + esc(C.intro_strong.replace("{n}", D.messages.length)) + "</a></strong>" : "") + "</div>";
   }
 
   function tracker() {
@@ -56,7 +56,14 @@
       ' <button type="button" id="latest">' + esc(C.latest) + "</button></div>" : "";
     return '<section class="tracker"><div class="client">' + esc(D.client.name) + '</div><div class="kick">' + esc(D.client.kickoff) +
       "</div>" + asof + rows + '<div class="bar"><div class="track"><div class="fill" style="width:' + pct + '%"></div></div><span class="count">' +
-      esc(D.words.progress.replace("{n}", p.progress)) + "</span></div></section>";
+      esc(D.words.progress.replace("{n}", p.progress)) + "</span></div>" + iconKey() + "</section>";
+  }
+
+  // what the three marks mean, under the progress bar (readability pass)
+  function iconKey() {
+    if (!C.key) return "";
+    var k = ["open", "broker", "done"];
+    return '<div class="ikey">' + C.key.map(function (w, i) { return '<span>' + icon(k[i]) + esc(w) + "</span>"; }).join("") + "</div>";
   }
 
   function mlist() {
@@ -157,7 +164,7 @@
           esc(C.approve) + "</button></div></div>";
       } else {
         // Next appears only once the ticks have run, so a double click on Approve cannot skip a step
-        foot = '<div class="foot"><div class="btns"><span class="btn approved" id="approved" tabindex="-1">' + ICON.tick + esc(C.approved) + "</span>" +
+        foot = '<div class="foot">' + (last && C.end ? '<span class="wait end">' + esc(C.end) + "</span>" : "") + '<div class="btns"><span class="btn approved" id="approved" tabindex="-1">' + ICON.tick + esc(C.approved) + "</span>" +
           (ticking === null ? '<button type="button" class="btn next" id="next">' + esc(last ? C.again : C.next) + "</button>" : "") + "</div></div>";
       }
     }
@@ -315,11 +322,11 @@
   }
 
   app.addEventListener("click", function (e) {
-    var skip = e.target.closest("a.skip");
+    var skip = e.target.closest("a.skip, a.to-approve");
     if (skip) {
       e.preventDefault();
       var target = document.getElementById(state.approved ? "next" : "approve") || document.getElementById("back");
-      if (target) target.focus();
+      if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: "center" }); }
       return;
     }
     var t = e.target.closest("button, a");
