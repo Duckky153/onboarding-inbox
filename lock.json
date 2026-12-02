@@ -371,6 +371,12 @@
    "old": "9489cbbffd131c2616922767aa6b0389b9b5e51cb8097c4a6bb29e5f001d470a",
    "new": "bd001c45ec72fc5810b459058c55bc61fd49b50620a220966b6c8e62abdb1021",
    "why": "readability pass 2026-12-01, second read: the targets sentence reordered so no number ends a line alone; no count changed (CHANGES.md 41)"
+  },
+  {
+   "file": "wording.json",
+   "old": "8df70983edfe7f088d1b0b692f1c1fa48d850be9c1bac987b8cc98a3fb365a8a",
+   "new": "a304deb6da3d04de5b35122b35c83d5503e73e07dc198d4f7fac036c14e58301",
+   "why": "less-crowded pass 2026-12-02, page wording only: the follow-up panel says it is written by code, not the AI (CHANGES.md 42)"
   }
  ],
  "read": {

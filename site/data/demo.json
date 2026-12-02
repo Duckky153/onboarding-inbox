@@ -3722,7 +3722,7 @@
     ],
     "attachments": []
    },
-   "panel": "Follow-up, written by code",
+   "panel": "Follow-up, written by code, not the AI",
    "problem": [
     "Asks Nikhil and Noor for 4 things."
    ],
@@ -6280,7 +6280,7 @@
     ],
     "attachments": []
    },
-   "panel": "Follow-up, written by code",
+   "panel": "Follow-up, written by code, not the AI",
    "problem": [
     "Nothing new to ask. It waits for 1 thing the client promised."
    ],

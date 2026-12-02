@@ -8,7 +8,7 @@
  "readme_url": "https://github.com/Duckky153/onboarding-inbox#how-it-was-tested",
  "messages": "Messages",
  "day": "Day {n}",
- "waiting": "Waiting for approval",
+ "waiting": "Sends nothing.",
  "approve": "Approve",
  "approved": "Approved",
  "next": "Next message",
@@ -20,17 +20,20 @@
  "sample_url": "https://github.com/Duckky153/onboarding-inbox/tree/main/sample",
  "prev_label": "Previous message",
  "next_label": "Next message",
- "intro": "You are Lucy, the specialist. The AI finds the facts, code writes the follow-ups, and plan questions go to the licensed broker.",
- "waiting_followup": "Marks the draft ready. Sends nothing.",
+ "intro": "You are Lucy, the specialist: press Approve to step through a new client's first messages.",
+ "waiting_followup": "Sends nothing.",
  "skip": "Skip to Approve",
  "as_of": "As of Day {n} · {kind}",
  "latest": "Back to the latest",
  "finishes": "What finishes the stage",
- "intro_strong": "Press Approve to go through {n} messages. Nothing is sent.",
- "key": [
-  "waiting",
-  "sent to the broker",
-  "done"
- ],
- "end": "End of the sample. Stages 3 and 4 are not in these messages."
+ "end": "End of the sample. Stages 3 and 4 are not in these messages.",
+ "headline": "On made-up clients it had not seen, the AI found {found} onboarding facts and got {wrong} wrong.",
+ "message_head": "The message",
+ "status_words": {
+  "done": "Done",
+  "open": "Waiting",
+  "broker": "To broker",
+  "ring": "Found",
+  "muted": ""
+ }
 }

@@ -33,8 +33,14 @@
     var tested = S ? '<button type="button" id="tested" aria-expanded="' + (state.sheet ? "true" : "false") + '">' + esc(C.tested) + "</button>" : "";
     return '<a class="skip" href="#approve">' + esc(C.skip) + '</a><header class="top"><div class="name">' + esc(C.title) + '<a class="tag" href="' + esc(C.sample_url) + '" target="_blank" rel="noopener" title="' +
       esc(D.note) + '">' + esc(C.sample) + "</a></div><nav>" + tested + '<a href="' + esc(C.code_url) + '" target="_blank" rel="noopener">' + esc(C.code) +
-      "</a></nav></header>" + (D.standin ? '<div class="banner">' + esc(C.standin) + "</div>" : "") +
-      '<div class="intro">' + esc(C.intro) + (C.intro_strong ? ' <strong><a class="to-approve" href="#approve">' + esc(C.intro_strong.replace("{n}", D.messages.length)) + "</a></strong>" : "") + "</div>";
+      "</a></nav></header>" + (D.standin ? '<div class="banner">' + esc(C.standin) + "</div>" : "");
+  }
+
+  // the tested result as the headline, filled from the scored table, and one plain sentence under it
+  function hero() {
+    var t = S && S.tables && S.tables[0], h = "";
+    if (t && C.headline) h = C.headline.replace("{found}", t.rows[0][1]).replace("{wrong}", t.rows[1][1]);
+    return '<section class="hero">' + (h ? '<h1 class="result">' + esc(h) + "</h1>" : "") + '<p class="lead">' + esc(C.intro) + "</p></section>";
   }
 
   function tracker() {
@@ -55,8 +61,7 @@
     var asof = state.step < state.reached ? '<div class="asof">' + esc(C.as_of.replace("{n}", m.day).replace("{kind}", m.kind)) +
       ' <button type="button" id="latest">' + esc(C.latest) + "</button></div>" : "";
     return '<section class="tracker"><div class="client">' + esc(D.client.name) + '</div><div class="kick">' + esc(D.client.kickoff) +
-      "</div>" + asof + rows + '<div class="bar"><div class="track"><div class="fill" style="width:' + pct + '%"></div></div><span class="count">' +
-      esc(D.words.progress.replace("{n}", p.progress)) + "</span></div>" + iconKey() + "</section>";
+      "</div>" + asof + rows + '<p class="sr">' + esc(D.words.progress.replace("{n}", p.progress)) + "</p></section>";
   }
 
   // what the three marks mean, under the progress bar (readability pass)
@@ -79,7 +84,7 @@
     var stepper = '<div class="stepper"><button type="button" data-go="-1" aria-label="' + esc(C.prev_label) + '"' + (state.step > 1 ? "" : " disabled") +
       '>‹</button><span>' + esc(C.day.replace("{n}", m.day)) + " · " + esc(m.kind) + " · " + state.step + " / " + D.messages.length +
       '</span><button type="button" data-go="1" aria-label="' + esc(C.next_label) + '"' + (canNext ? "" : " disabled") + ">›</button></div>";
-    return '<section class="mlist" aria-label="' + esc(C.messages) + '"><ol>' + items + "</ol></section>" + stepper;
+    return stepper;
   }
 
   function source() {
@@ -119,6 +124,7 @@
     return "ring";
   }
 
+  function word(st) { var w = C.status_words && C.status_words[st]; return '<span class="sw ' + st + '">' + esc(w || "") + "</span>"; }
   function rowHtml(r, i, tickUpTo) {
     var key = rowKey(r, i);
     var st = rowStatus(r);
@@ -129,7 +135,7 @@
       (r.msg ? ' data-msg="' + esc(r.msg) + '"' : "") + (away ? ' data-away="1"' : "");
     if (r.kind === "question") {
       return '<button type="button" class="row q' + (r.muted ? " muted" : "") + '"' + attrs + '><span class="lab">' + esc(r.label) +
-        "</span>" + icon(st) + '<span class="qtext">' + (r.muted && !r.note ? esc(r.value) : "&ldquo;" + esc(r.value) + "&rdquo;") +
+        "</span>" + word(st) + '<span class="qtext">' + (r.muted && !r.note ? esc(r.value) : "&ldquo;" + esc(r.value) + "&rdquo;") +
         (r.note ? '<span class="note">' + esc(r.note) + "</span>" : "") + "</span></button>";
     }
     var val = r.chip ? '<span class="chip">' + esc(r.value) + "</span>" : esc(r.value);
@@ -137,15 +143,15 @@
     if (r.note) val += '<span class="note">' + esc(r.note) + "</span>";
     if (r.under) val += '<span class="under">' + esc(r.under) + "</span>";
     var peek = "";
-    if (PHONE.matches && state.peek === key && r.lines && r.lines.length && state.view === "message") {
+    if (state.peek === key && r.lines && r.lines.length && state.view === "message") {
       peek = '<span class="peek">' + esc(r.lines.map(function (n) { return stepData().source.lines[n - 1].text; }).join("\n")) + "</span>";
     }
     return lead + '<button type="button" class="row' + (r.muted ? " muted" : "") + (away ? " away" : "") + (r.closing ? " closing" : "") + '"' + attrs + '><span class="lab">' +
-      esc(r.label) + '</span><span class="val">' + val + "</span>" + icon(st) + peek + "</button>";
+      esc(r.label) + '</span><span class="val">' + val + "</span>" + word(st) + peek + "</button>";
   }
 
   function facts() {
-    if (state.sheet && S) return sheetHtml();
+    if (state.sheet && S) { lastFoot = ""; return sheetHtml(); }
     var s = stepData(), head, rows, foot = "";
     var list = currentRows();
     var tickUpTo = ticking === null ? 1e9 : ticking;
@@ -168,9 +174,11 @@
           (ticking === null ? '<button type="button" class="btn next" id="next">' + esc(last ? C.again : C.next) + "</button>" : "") + "</div></div>";
       }
     }
-    return '<div class="facts-wrap"><div class="facts">' + head + '<div class="rows">' + rows + "</div>" + foot + "</div></div>";
+    lastFoot = foot;   // the controls (Approve, Next, Back) sit in the row with the stepper, above the facts
+    return '<div class="facts-wrap"><div class="facts">' + head + '<div class="rows">' + rows + "</div></div></div>";
   }
 
+  var lastFoot = "";
   function sheetHtml() {
     var html = '<div class="facts-wrap sheet-wrap"><div class="sheet" role="region" aria-labelledby="sheet-title">';
     S.tables.forEach(function (t, i) {
@@ -229,8 +237,9 @@
     if (active && app.contains(active)) { focusId = active.id || null; focusKey = active.dataset ? active.dataset.key || active.dataset.stage || null : null; }
     var srcEl = app.querySelector(".source"), rowsEl = app.querySelector(".rows");
     var scroll = keep ? { src: srcEl ? srcEl.scrollTop : 0, rows: rowsEl ? rowsEl.scrollTop : 0 } : null;
-    app.innerHTML = header() + '<main' + (D.standin ? ' class="has-banner"' : "") + '><div class="col left">' + tracker() + mlist() +
-      '</div><div class="col src">' + source() + '</div><div class="col facts-col">' + facts() + "</div></main>";
+    var fx = facts();
+    app.innerHTML = header() + hero() + '<main class="one' + (D.standin ? " has-banner" : "") + '"><div class="card">' + tracker() + '<div class="ctl">' + mlist() + (fx, lastFoot) + "</div>" + fx +
+      '</div><section class="msg" aria-label="' + esc(C.message_head) + '"><div class="msg-head">' + esc(C.message_head) + "</div>" + source() + "</section></main>";
     if (scroll) {
       var s2 = app.querySelector(".source"), r2 = app.querySelector(".rows");
       if (s2) s2.scrollTop = scroll.src;
@@ -359,12 +368,13 @@
         go(target.step, { lines: r && r.lines && r.lines.length ? r.lines : null, fid: r ? r.fid : null });
         return;
       }
-      if (PHONE.matches) { state.peek = state.peek === t.dataset.key ? null : t.dataset.key; return render(true); }
+      state.peek = state.peek === t.dataset.key ? null : t.dataset.key;
+      if (PHONE.matches) return render(true);
       // on desktop a click pins the row's lines until the next click elsewhere
       state.focusLines = linesFor(t.dataset.key);
       state.focus = t.dataset.key;
       state.pinFid = null; pinXY = null;
-      return paintFocus();
+      return render(true);
     }
   });
   app.addEventListener("scroll", function (e) { if (e.target.classList && e.target.classList.contains("source")) paintFade(); }, true);

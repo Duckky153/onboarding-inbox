@@ -77,6 +77,17 @@ Scoring and checks:
 
 41. **Page and sheet wording, from a fresh reader's readability review:** the line under the header names you as Lucy, the specialist, and says Approve walks through the messages and sends nothing; a key under the progress bar says what the clock, arrow and tick mean; the progress reads "n of 4 stages done" and the kickoff line says the tags are each stage's target day; a follow-up's question rows show the client's question and who asked it (`export.py`), where they named only the person; "For the specialist" reads "For you"; a missed row says its value comes from the answer key; subject lines keep the message's own case; the How it was tested note is split into short sentences and says the 670 are the facts the AI returned. Larger small text (labels, notes, chips, the sheet), darker grey for messages not yet reached and quoted lines, a visible scroll bar on the message, larger phone arrows, and a closing line on the last message. `export.py`, `wording.json` and `sentences.json` changed after the read and are logged in `lock.json`. No number moved.
 
+### Less crowded (2026-12-02)
+
+42. **Page only, after a fresh AI reader's density review:**
+    - The first screen shows one headline (the scored result: 617 of 650 facts found, 2 wrong, as on the How it was tested sheet), one sentence, and one main view: the client's onboarding card. It holds the four-stage tracker, then the current message's facts.
+    - The eight-message list is cut; a one-line stepper moves through the messages, with Approve beside it, so Approve is on the first screen at every step.
+    - The email sits below the card, and a fact opens its source line in place.
+    - Each fact row ends with one word (Found, Waiting, To broker, Done) in place of an icon, so the legend and the stage count are gone.
+    - The follow-up panel says it is written by code, not the AI (`wording.json`, logged in `lock.json`).
+    - Table text is at least 15 px, and rows are 52 px as on the company's own card. There is 112 px above the headline, 96 px above the card and 128 px below it. The empty progress band is removed; its count stays as hidden text for assistive tools.
+    - No number changed.
+
 ### What moved
 
 - **`score.py`, the locked scorer, on the replay:** the same counts as the locked read for the AI and the keyword rules. Only "parts of answers refused" moved, 1,676 to 1,678 (a row with an unknown city is now kept, with only its state refused). On the second read, plan questions caught moved from 32 to 33 of 35 and false alarms from 3 to 2 (item 24's one-line-off fix).

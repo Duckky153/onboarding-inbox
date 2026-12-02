@@ -1,7 +1,7 @@
 {
  "note": "Every result line the page shows, picked and filled by code. Locked before the scored read; changes after it are logged in lock.json.",
  "panel": "Facts found",
- "panel_followup": "Follow-up, written by code",
+ "panel_followup": "Follow-up, written by code, not the AI",
  "broker_mark": "For the licensed broker",
  "specialist_mark": "For you",
  "problem": {

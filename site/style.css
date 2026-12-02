@@ -205,3 +205,97 @@ main { display: grid; grid-template-columns: minmax(300px, 372px) minmax(300px, 
   .foot .wait.end { margin-right: 0; }
   .row .peek { grid-column: 1 / -1; font-size: 13px; background: var(--blue); padding: 6px 8px; border-radius: 6px; margin-top: 4px; white-space: pre-wrap; }
 }
+
+/* less crowded (2026-12-02): one headline and one sentence, then one main view, the company's own onboarding card:
+   its four-stage tracker, then the current message's facts and Approve. The company's hero card has 52 px rows and
+   sits about 100 px above the next section. The email sits below the card. */
+.frame { height: auto !important; min-height: 100%; }
+.hero { padding: 48px 24px 0; max-width: 808px; }
+.hero .result { margin: 0; font-size: 30px; font-weight: 500; line-height: 1.22; letter-spacing: -0.015em; text-wrap: balance; }
+.hero .lead { margin: 10px 0 0; font-size: 17px; line-height: 1.5; color: var(--muted); max-width: 36em; text-wrap: pretty; }
+main.one { display: block; padding: 56px 24px 72px; flex: none; min-height: 0; }
+main.one .card { max-width: 760px; background: var(--white); border: 1px solid var(--hair); border-radius: 15px; overflow: hidden; }
+main.one .tracker { margin: 0; border: 0; border-radius: 0; padding: 18px 22px 0; }
+main.one .tracker .client { font-size: 17px; display: inline-block; margin-right: 12px; }
+main.one .tracker .kick { font-size: 15px; color: var(--label); display: inline-block; margin: 0 0 4px; }
+main.one .stage { padding: 0; min-height: 46px; }
+main.one .stage .sname { font-size: 16px; white-space: normal; }
+main.one .dtag { font-size: 15px; padding: 4px 10px; }
+main.one .bar { padding: 12px 22px 12px; margin: 0 -22px; flex-wrap: wrap; row-gap: 8px; }
+main.one .bar .track { min-width: 140px; }
+main.one .bar .count { font-size: 15px; }
+main.one .ikey { font-size: 15px; padding: 0; margin: 0 0 0 14px; }
+main.one .row.q { grid-template-columns: minmax(0, 1fr) 26px; }
+main.one .ctl { display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; border-top: 1px solid var(--hair); background: var(--foot); padding: 6px 16px 6px 8px; }
+main.one .stepper { display: flex; align-items: center; gap: 4px; margin: 0; padding: 0; font-size: 15px; flex: 1 1 auto; }
+main.one .ctl .foot { border: 0; background: none; padding: 0; min-height: 0; margin-left: auto; gap: 14px; }
+main.one .stepper button { min-width: 44px; min-height: 44px; font-size: 22px; text-align: center; color: var(--plum); }
+main.one .stepper button:disabled { color: var(--muted2); cursor: default; }
+main.one .facts-wrap { min-height: 0; max-height: none; border: 0; border-top: 1px solid var(--hair); border-radius: 0; }
+main.one .facts .head { padding: 14px 22px 2px; }
+main.one .facts .label { font-size: 15px; }
+main.one .facts .problem { font-size: 18px; }
+main.one .rows { padding: 4px 22px 8px; overflow: visible; }
+main.one .row { grid-template-columns: 136px minmax(0, 1fr) 26px; min-height: 44px; padding: 10px 0; }
+main.one .row .lab { font-size: 15px; }
+main.one .row .val { font-size: 16px; }
+main.one .row .peek { grid-column: 1 / -1; font-size: 15px; background: var(--blue); padding: 8px 10px; border-radius: 6px; margin-top: 6px; white-space: pre-wrap; font-weight: 400; }
+main.one .foot { padding: 12px 22px; }
+main.one .foot .wait { font-size: 15px; }
+main.one .btn { height: 40px; font-size: 15px; padding: 0 16px; }
+main.one .sheet-wrap { border-top: 1px solid var(--hair); }
+main.one .msg { max-width: 760px; margin-top: 96px; }
+main.one .msg-head { font-size: 15px; color: var(--label); margin: 0 0 10px; }
+main.one .source { overflow: visible; max-height: none; }
+main.one .source .shead { position: static; margin: 0; padding: 0 0 2px; }
+main.one .source .fade { display: none; }
+main.one .source .ln { font-size: 16px; }
+@media (max-width: 999px) {
+  .hero { padding: 28px 16px 0; }
+  .hero .result { font-size: 24px; }
+  .hero .lead { font-size: 16px; }
+  main.one { padding: 32px 12px 48px; }
+  main.one .tracker { padding: 16px 16px 0; }
+  main.one .bar { padding: 14px 16px; margin: 0 -16px; }
+  main.one .facts .head, main.one .foot { padding-left: 16px; padding-right: 16px; }
+  main.one .rows { padding: 4px 16px 8px; }
+  main.one .row { grid-template-columns: 108px minmax(0, 1fr) 26px; }
+  main.one .row.q { grid-template-columns: minmax(0, 1fr) 26px; }
+  main.one .ikey { margin: 0; width: 100%; }
+  main.one .msg { margin-top: 64px; }
+}
+main.one .row .val .was, main.one .row .val .note, main.one .row .under, main.one .row.q .qtext .note { font-size: 15px; }
+header.top .tag { font-size: 14px; }
+main.one .finishes { font-size: 15px; }
+header.top nav { font-size: 15px; }
+main.one .row .val .chip { font-size: 15px; }
+
+/* round 2 (the reader's fixes): the company's own 52 px tracker rows, wider gaps between sections, one word per fact row */
+main.one { padding-top: 96px; }
+main.one .stage { min-height: 52px; }
+main.one .msg { margin-top: 128px; }
+main.one .bar { padding: 14px 22px 16px; }
+main.one .row { grid-template-columns: 136px minmax(0, 1fr) 84px; min-height: 48px; }
+main.one .row.q { grid-template-columns: minmax(0, 1fr) 84px; }
+main.one .row.q .sw { grid-row: 1; grid-column: 2; }
+main.one .sw { font-size: 15px; font-weight: 500; text-align: right; white-space: nowrap; color: var(--label); }
+main.one .sw.done { color: var(--done); }
+main.one .sw.open, main.one .sw.broker { color: var(--accent-text); }
+main.one .ctl { padding: 8px 16px 8px 8px; }
+.hero .lead { max-width: 34em; }
+@media (max-width: 999px) {
+  main.one { padding-top: 56px; }
+  main.one .msg { margin-top: 80px; }
+  main.one .row { grid-template-columns: 96px minmax(0, 1fr) 76px; }
+  main.one .row.q { grid-template-columns: minmax(0, 1fr) 76px; }
+  main.one .ctl { padding: 8px 16px; }
+}
+
+/* round 3: the company's own space above the headline and 52 px fact rows; the stage count stays for screen readers only */
+.hero { padding-top: 112px; }
+main.one .row { min-height: 52px; }
+main.one .tracker { padding-bottom: 6px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0; }
+@media (max-width: 999px) { .hero { padding-top: 48px; } }
+main.one .source .caps { font-size: 14px; }
+main.one .source .sub, main.one .source .att { font-size: 15px; }
