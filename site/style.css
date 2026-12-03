@@ -299,3 +299,7 @@ main.one .tracker { padding-bottom: 6px; }
 @media (max-width: 999px) { .hero { padding-top: 48px; } }
 main.one .source .caps { font-size: 14px; }
 main.one .source .sub, main.one .source .att { font-size: 15px; }
+
+/* P1 (film review): a selected stage keeps its indent beside the plum mark */
+main.one .stage.sel { padding-left: 10px; }
+main.one .sw.confirm { color: var(--accent-text); }

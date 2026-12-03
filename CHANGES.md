@@ -87,6 +87,7 @@ Scoring and checks:
     - The follow-up panel says it is written by code, not the AI (`wording.json`, logged in `lock.json`).
     - Table text is at least 15 px, and rows are 52 px as on the company's own card. There is 112 px above the headline, 96 px above the card and 128 px below it. The empty progress band is removed; its count stays as hidden text for assistive tools.
     - No number changed.
+43. **Page only, after the film remake's page review (2026-12-02):** a selected stage keeps its indent beside its mark; the headline says what its counts are out of ("got 617 of 650 onboarding facts right and 2 wrong", the same scored counts); a found value still to be confirmed reads "To confirm" rather than "Waiting". No number changed.
 
 ### What moved
 

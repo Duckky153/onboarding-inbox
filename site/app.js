@@ -124,7 +124,8 @@
     return "ring";
   }
 
-  function word(st) { var w = C.status_words && C.status_words[st]; return '<span class="sw ' + st + '">' + esc(w || "") + "</span>"; }
+  // a found value still to be confirmed reads "To confirm"; a fact not given yet reads "Waiting"
+  function word(st, r) { if (st === "open" && r && r.kind !== "question" && r.chip) st = "confirm"; var w = C.status_words && C.status_words[st]; return '<span class="sw ' + st + '">' + esc(w || "") + "</span>"; }
   function rowHtml(r, i, tickUpTo) {
     var key = rowKey(r, i);
     var st = rowStatus(r);
@@ -135,7 +136,7 @@
       (r.msg ? ' data-msg="' + esc(r.msg) + '"' : "") + (away ? ' data-away="1"' : "");
     if (r.kind === "question") {
       return '<button type="button" class="row q' + (r.muted ? " muted" : "") + '"' + attrs + '><span class="lab">' + esc(r.label) +
-        "</span>" + word(st) + '<span class="qtext">' + (r.muted && !r.note ? esc(r.value) : "&ldquo;" + esc(r.value) + "&rdquo;") +
+        "</span>" + word(st, r) + '<span class="qtext">' + (r.muted && !r.note ? esc(r.value) : "&ldquo;" + esc(r.value) + "&rdquo;") +
         (r.note ? '<span class="note">' + esc(r.note) + "</span>" : "") + "</span></button>";
     }
     var val = r.chip ? '<span class="chip">' + esc(r.value) + "</span>" : esc(r.value);
@@ -147,7 +148,7 @@
       peek = '<span class="peek">' + esc(r.lines.map(function (n) { return stepData().source.lines[n - 1].text; }).join("\n")) + "</span>";
     }
     return lead + '<button type="button" class="row' + (r.muted ? " muted" : "") + (away ? " away" : "") + (r.closing ? " closing" : "") + '"' + attrs + '><span class="lab">' +
-      esc(r.label) + '</span><span class="val">' + val + "</span>" + word(st) + peek + "</button>";
+      esc(r.label) + '</span><span class="val">' + val + "</span>" + word(st, r) + peek + "</button>";
   }
 
   function facts() {

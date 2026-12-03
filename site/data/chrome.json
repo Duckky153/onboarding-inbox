@@ -27,13 +27,14 @@
  "latest": "Back to the latest",
  "finishes": "What finishes the stage",
  "end": "End of the sample. Stages 3 and 4 are not in these messages.",
- "headline": "On made-up clients it had not seen, the AI found {found} onboarding facts and got {wrong} wrong.",
+ "headline": "On made-up clients it had not seen, the AI got {found} onboarding facts right and {wrong} wrong.",
  "message_head": "The message",
  "status_words": {
   "done": "Done",
   "open": "Waiting",
   "broker": "To broker",
   "ring": "Found",
-  "muted": ""
+  "muted": "",
+  "confirm": "To confirm"
  }
 }
