@@ -1,6 +1,6 @@
 # Onboarding Inbox
 
-A new client's first messages, turned into what each onboarding stage needs.
+Onboarding Inbox reads a new client's first messages and pulls out what each of the four onboarding stages needs.
 
 **The page:** https://duckky153.github.io/onboarding-inbox/
 
@@ -8,7 +8,7 @@ A new client's first messages, turned into what each onboarding stage needs.
 
 A startup is moving its benefits to a new broker. Its kickoff email, a forwarded renewal notice, a pasted team list, the specialist's call notes and the client's replies come in one at a time. One AI step reads each message and finds the facts each of the four onboarding stages needs, each tied to the line it came from. Code writes every follow-up from fixed sentences and holds it until the specialist approves it. A question only a licensed broker should answer is set aside for the broker, in the client's words, and nothing is drafted to answer it.
 
-Spine's AI & Operations Associate posting says: "Build automations for client onboarding, document processing, meeting follow-ups, reporting, and internal operations." This is the client onboarding part, built around the four stages on Spine's startups page (Free cost audit, BOR letter signed, Carriers set up · plans live, Compliance & payroll integrated). Every company, person, plan and message here is made up.
+It covers client onboarding, built around the four stages on Spine's startups page (Free cost audit, BOR letter signed, Carriers set up · plans live, Compliance & payroll integrated). Every company, person, plan and message here is made up.
 
 On 30 made-up clients it had not seen, the AI found 617 of 650 facts, each with the line it came from, and got 2 wrong. Plain keyword rules with no AI found 582 and got 9 wrong. The AI marked 34 of the 35 plan questions for the licensed broker; the keyword rules marked 29.
 
